@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:47:58.876Z",
+  "updatedAt": "2026-11-30T07:24:08.928Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,364 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2611.36888",
+      "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+      "authors": [
+        "Maojun Sun",
+        "Jian Huang",
+        "Ruijian Han",
+        "Yancheng Yuan"
+      ],
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "upvotes": 0,
+      "keywords": [
+        "large language model (LLM)",
+        "data science agents",
+        "LLM judges",
+        "Bradley--Terry estimation",
+        "reward modeling",
+        "agent training",
+        "preference data"
+      ],
+      "categories": [
+        "LLM 에이전트",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "An online human-preference benchmark for large language model data science agents reveals leaderboard rankings and systematic differences between human and LLM-judge evaluations.",
+        "ko": "대형 언어 모델 데이터 과학 에이전트를 위한 온라인 인간 선호도 벤치마크는 리더보드 순위와 인간 및 LLM 평가자 간의 체계적인 차이를 보여줍니다."
+      },
+      "abstract": {
+        "en": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value. We introduce DSArena, an online platform for evaluating LLMs as data science agents through human preferences. Users submit their own tasks and datasets and compare two complete analyses in randomized A/B positions, with model identities hidden until voting. Applying Bradley--Terry estimation to 2,038 votes from 779 users across 12 LLMs, we find that Claude Opus 5 leads the leaderboard, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash. Analyzing both subjective voting reasons and objective execution and report features shows that users most often cite completeness, while longer runtimes and more figures and tables consistently increase the odds of preference. Comparing human votes with three LLM judges on 500 sampled pairs reveals clear differences: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, respectively, whereas LLM judges more often favor more tool calls and generated files and emphasize validation, numerical consistency, and statistical support. These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
+        "ko": "대형 언어 모델(LLM) 기반 데이터 과학 에이전트는 종단간(end-to-end) 분석 워크플로우를 자동화하는 데 강력한 잠재력을 보여주지만, 실제 세계의 문제는 개방형이고 단 하나의 정답이 존재하는 경우가 드물기 때문에 그 성능을 평가하는 것은 여전히 어렵습니다. 기존의 벤치마크는 주로 규칙 기반 검증이나 LLM 평가자에 의존하며, 사용자가 가치 있게 여기는 부분의 일부분만 포착합니다. 저희는 인간의 선호도를 통해 LLM을 데이터 과학 에이전트로 평가하기 위한 온라인 플랫폼인 DSArena를 소개합니다. 사용자는 자신의 태스크와 데이터셋을 제출하고 무작위로 배정된 A/B 위치에서 두 가지 완전한 분석을 비교하며, 투표가 완료될 때까지 모델의 정체성은 숨겨집니다. 779명의 사용자가 12개의 LLM을 대상으로 수행한 2,038개의 투표에 브래들리-테리(Bradley-Terry) 추정 기법을 적용한 결과, Claude Opus 5가 리더보드 1위를 차지했으며 GPT-5.6 Sol과 DeepSeek V4.1 Flash가 그 뒤를 이어 1위를 기록했습니다. 주관적인 투표 이유와 객관적인 실행 및 보고서 특징을 모두 분석한 결과, 사용자들은 완결성을 가장 자주 언급하는 것으로 나타났으며, 더 긴 실행 시간과 더 많은 그림 및 표는 일관되게 선호도를 높이는 것으로 나타났습니다. 샘플링된 500개의 쌍을 대상으로 인간의 투표와 세 명의 LLM 평가자를 비교한 결과 명확한 차이가 드러났습니다. 인간은 평가자 평균보다 그림과 페이지가 더 많은 보고서를 각각 13.0% 및 11.3% 더 자주 선택한 반면, LLM 평가자는 더 많은 도구 호출과 생성된 파일을 선호하고 검증, 수치적 일관성, 통계적 지원을 더 강조했습니다. 이러한 연구 결과는 인간과 AI 평가 간의 격차를 명확히 밝히고 보상 모델링 및 에이전트 학습을 위한 선호도 데이터를 제공합니다."
+      },
+      "sentences": [
+        {
+          "en": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution.",
+          "ko": "대형 언어 모델(LLM) 기반 데이터 과학 에이전트는 종단간(end-to-end) 분석 워크플로우를 자동화하는 데 강력한 잠재력을 보여주지만, 실제 세계의 문제는 개방형이고 단 하나의 정답이 존재하는 경우가 드물기 때문에 그 성능을 평가하는 것은 여전히 어렵습니다."
+        },
+        {
+          "en": "Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value.",
+          "ko": "기존의 벤치마크는 주로 규칙 기반 검증이나 LLM 평가자에 의존하며, 사용자가 가치 있게 여기는 부분의 일부분만 포착합니다."
+        },
+        {
+          "en": "We introduce DSArena, an online platform for evaluating LLMs as data science agents through human preferences.",
+          "ko": "저희는 인간의 선호도를 통해 LLM을 데이터 과학 에이전트로 평가하기 위한 온라인 플랫폼인 DSArena를 소개합니다."
+        },
+        {
+          "en": "Users submit their own tasks and datasets and compare two complete analyses in randomized A/B positions, with model identities hidden until voting.",
+          "ko": "사용자는 자신의 태스크와 데이터셋을 제출하고 무작위로 배정된 A/B 위치에서 두 가지 완전한 분석을 비교하며, 투표가 완료될 때까지 모델의 정체성은 숨겨집니다."
+        },
+        {
+          "en": "Applying Bradley--Terry estimation to 2,038 votes from 779 users across 12 LLMs, we find that Claude Opus 5 leads the leaderboard, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash.",
+          "ko": "779명의 사용자가 12개의 LLM을 대상으로 수행한 2,038개의 투표에 브래들리-테리(Bradley-Terry) 추정 기법을 적용한 결과, Claude Opus 5가 리더보드 1위를 차지했으며 GPT-5.6 Sol과 DeepSeek V4.1 Flash가 그 뒤를 이어 1위를 기록했습니다."
+        },
+        {
+          "en": "Analyzing both subjective voting reasons and objective execution and report features shows that users most often cite completeness, while longer runtimes and more figures and tables consistently increase the odds of preference.",
+          "ko": "주관적인 투표 이유와 객관적인 실행 및 보고서 특징을 모두 분석한 결과, 사용자들은 완결성을 가장 자주 언급하는 것으로 나타났으며, 더 긴 실행 시간과 더 많은 그림 및 표는 일관되게 선호도를 높이는 것으로 나타났습니다."
+        },
+        {
+          "en": "Comparing human votes with three LLM judges on 500 sampled pairs reveals clear differences: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, respectively, whereas LLM judges more often favor more tool calls and generated files and emphasize validation, numerical consistency, and statistical support.",
+          "ko": "샘플링된 500개의 쌍을 대상으로 인간의 투표와 세 명의 LLM 평가자를 비교한 결과 명확한 차이가 드러났습니다. 인간은 평가자 평균보다 그림과 페이지가 더 많은 보고서를 각각 13.0% 및 11.3% 더 자주 선택한 반면, LLM 평가자는 더 많은 도구 호출과 생성된 파일을 선호하고 검증, 수치적 일관성, 통계적 지원을 더 강조했습니다."
+        },
+        {
+          "en": "These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
+          "ko": "이러한 연구 결과는 인간과 AI 평가 간의 격차를 명확히 밝히고 보상 모델링 및 에이전트 학습을 위한 선호도 데이터를 제공합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution.",
+            "ko": "대형 언어 모델(LLM) 기반 데이터 과학 에이전트는 종단간(end-to-end) 분석 워크플로우를 자동화하는 데 강력한 잠재력을 보여주지만, 실제 세계의 문제는 개방형이고 단 하나의 정답이 존재하는 경우가 드물기 때문에 그 성능을 평가하는 것은 여전히 어렵습니다."
+          },
+          {
+            "en": "Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value.",
+            "ko": "기존의 벤치마크는 주로 규칙 기반 검증이나 LLM 평가자에 의존하며, 사용자가 가치 있게 여기는 부분의 일부분만 포착합니다."
+          },
+          {
+            "en": "Users submit their own tasks and datasets and compare two complete analyses in randomized A/B positions, with model identities hidden until voting.",
+            "ko": "사용자는 자신의 태스크와 데이터셋을 제출하고 무작위로 배정된 A/B 위치에서 두 가지 완전한 분석을 비교하며, 투표가 완료될 때까지 모델의 정체성은 숨겨집니다."
+          },
+          {
+            "en": "These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
+            "ko": "이러한 연구 결과는 인간과 AI 평가 간의 격차를 명확히 밝히고 보상 모델링 및 에이전트 학습을 위한 선호도 데이터를 제공합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce DSArena, an online platform for evaluating LLMs as data science agents through human preferences.",
+            "ko": "저희는 인간의 선호도를 통해 LLM을 데이터 과학 에이전트로 평가하기 위한 온라인 플랫폼인 DSArena를 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Applying Bradley--Terry estimation to 2,038 votes from 779 users across 12 LLMs, we find that Claude Opus 5 leads the leaderboard, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash.",
+            "ko": "779명의 사용자가 12개의 LLM을 대상으로 수행한 2,038개의 투표에 브래들리-테리(Bradley-Terry) 추정 기법을 적용한 결과, Claude Opus 5가 리더보드 1위를 차지했으며 GPT-5.6 Sol과 DeepSeek V4.1 Flash가 그 뒤를 이어 1위를 기록했습니다."
+          },
+          {
+            "en": "Analyzing both subjective voting reasons and objective execution and report features shows that users most often cite completeness, while longer runtimes and more figures and tables consistently increase the odds of preference.",
+            "ko": "주관적인 투표 이유와 객관적인 실행 및 보고서 특징을 모두 분석한 결과, 사용자들은 완결성을 가장 자주 언급하는 것으로 나타났으며, 더 긴 실행 시간과 더 많은 그림 및 표는 일관되게 선호도를 높이는 것으로 나타났습니다."
+          },
+          {
+            "en": "Comparing human votes with three LLM judges on 500 sampled pairs reveals clear differences: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, respectively, whereas LLM judges more often favor more tool calls and generated files and emphasize validation, numerical consistency, and statistical support.",
+            "ko": "샘플링된 500개의 쌍을 대상으로 인간의 투표와 세 명의 LLM 평가자를 비교한 결과 명확한 차이가 드러났습니다. 인간은 평가자 평균보다 그림과 페이지가 더 많은 보고서를 각각 13.0% 및 11.3% 더 자주 선택한 반면, LLM 평가자는 더 많은 도구 호출과 생성된 파일을 선호하고 검증, 수치적 일관성, 통계적 지원을 더 강조했습니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "preference",
+          "ko": "선호도",
+          "sentence": "Analyzing both subjective voting reasons and objective execution and report features shows that users most often cite completeness, while longer runtimes and more figures and tables consistently increase the odds of preference.",
+          "sentenceKo": "주관적인 투표 이유와 객관적인 실행 및 보고서 특징을 모두 분석한 결과, 사용자들은 완결성을 가장 자주 언급하는 것으로 나타났으며, 더 긴 실행 시간과 더 많은 그림 및 표는 일관되게 선호도를 높이는 것으로 나타났습니다."
+        },
+        {
+          "word": "estimation",
+          "ko": "추정",
+          "sentence": "Applying Bradley--Terry estimation to 2,038 votes from 779 users across 12 LLMs, we find that Claude Opus 5 leads the leaderboard, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash.",
+          "sentenceKo": "779명의 사용자가 12개의 LLM을 대상으로 수행한 2,038개의 투표에 브래들리-테리(Bradley-Terry) 추정 기법을 적용한 결과, Claude Opus 5가 리더보드 1위를 차지했으며 GPT-5.6 Sol과 DeepSeek V4.1 Flash가 그 뒤를 이어 1위를 기록했습니다."
+        },
+        {
+          "word": "science",
+          "ko": "과학",
+          "sentence": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution.",
+          "sentenceKo": "대형 언어 모델(LLM) 기반 데이터 과학 에이전트는 종단간(end-to-end) 분석 워크플로우를 자동화하는 데 강력한 잠재력을 보여주지만, 실제 세계의 문제는 개방형이고 단 하나의 정답이 존재하는 경우가 드물기 때문에 그 성능을 평가하는 것은 여전히 어렵습니다."
+        },
+        {
+          "word": "judges",
+          "ko": "평가자",
+          "sentence": "Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value.",
+          "sentenceKo": "기존의 벤치마크는 주로 규칙 기반 검증이나 LLM 평가자에 의존하며, 사용자가 가치 있게 여기는 부분의 일부분만 포착합니다."
+        },
+        {
+          "word": "language",
+          "ko": "언어",
+          "sentence": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution.",
+          "sentenceKo": "대형 언어 모델(LLM) 기반 데이터 과학 에이전트는 종단간(end-to-end) 분석 워크플로우를 자동화하는 데 강력한 잠재력을 보여주지만, 실제 세계의 문제는 개방형이고 단 하나의 정답이 존재하는 경우가 드물기 때문에 그 성능을 평가하는 것은 여전히 어렵습니다."
+        },
+        {
+          "word": "agents",
+          "ko": "에이전트",
+          "sentence": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution.",
+          "sentenceKo": "대형 언어 모델(LLM) 기반 데이터 과학 에이전트는 종단간(end-to-end) 분석 워크플로우를 자동화하는 데 강력한 잠재력을 보여주지만, 실제 세계의 문제는 개방형이고 단 하나의 정답이 존재하는 경우가 드물기 때문에 그 성능을 평가하는 것은 여전히 어렵습니다."
+        },
+        {
+          "word": "statistical",
+          "ko": "통계적인",
+          "sentence": "Comparing human votes with three LLM judges on 500 sampled pairs reveals clear differences: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, respectively, whereas LLM judges more often favor more tool calls and generated files and emphasize validation, numerical consistency, and statistical support.",
+          "sentenceKo": "샘플링된 500개의 쌍을 대상으로 인간의 투표와 세 명의 LLM 평가자를 비교한 결과 명확한 차이가 드러났습니다. 인간은 평가자 평균보다 그림과 페이지가 더 많은 보고서를 각각 13.0% 및 11.3% 더 자주 선택한 반면, LLM 평가자는 더 많은 도구 호출과 생성된 파일을 선호하고 검증, 수치적 일관성, 통계적 지원을 더 강조했습니다."
+        },
+        {
+          "word": "modeling",
+          "ko": "모델링",
+          "sentence": "These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
+          "sentenceKo": "이러한 연구 결과는 인간과 AI 평가 간의 격차를 명확히 밝히고 보상 모델링 및 에이전트 학습을 위한 선호도 데이터를 제공합니다."
+        },
+        {
+          "word": "training",
+          "ko": "학습",
+          "sentence": "These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
+          "sentenceKo": "이러한 연구 결과는 인간과 AI 평가 간의 격차를 명확히 밝히고 보상 모델링 및 에이전트 학습을 위한 선호도 데이터를 제공합니다."
+        },
+        {
+          "word": "analytical",
+          "ko": "분석적",
+          "sentence": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution.",
+          "sentenceKo": "대형 언어 모델(LLM) 기반 데이터 과학 에이전트는 종단간(end-to-end) 분석 워크플로우를 자동화하는 데 강력한 잠재력을 보여주지만, 실제 세계의 문제는 개방형이고 단 하나의 정답이 존재하는 경우가 드물기 때문에 그 성능을 평가하는 것은 여전히 어렵습니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2611.36888",
+        "arxiv": "https://arxiv.org/abs/2611.36888",
+        "pdf": "https://arxiv.org/pdf/2611.36888",
+        "github": null
+      },
+      "githubStars": null,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-11-30T07:24:08.928Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
+    {
+      "id": "2611.25214",
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "authors": [
+        "Fangxu Yu",
+        "Tao Feng",
+        "Xuying Ning",
+        "Haolin Yang",
+        "Jiaxuan You",
+        "Tianyi Zhou"
+      ],
+      "publishedAt": "2026-11-22T00:00:00.000Z",
+      "upvotes": 2,
+      "keywords": [],
+      "categories": [
+        "AI 과학자",
+        "LLM 에이전트"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions. As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation. It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence. Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that EpiCompass consistently outperforms baselines, with further analyses showing reductions in errors of unsupported claims and failures to revise beliefs. Our code is available at https://github.com/tianyi-lab/EpiCompass.",
+        "ko": "과학적 발견은 새로운 증거에 비추어 가설을 재검토하고 이미 탐구된 범위를 넘어 유망한 방향을 식별하는 것을 요구한다. 그러나 연구용 에이전트(research agent)는 종종 자신의 관찰에 의해 뒷받침되지 않는 주장을 하고, 편협한 가설 공간을 탐구하며, 상반되는 증거를 인지하고서도 신념을 유지한다. 이러한 실패는 기존 가설에 대한 신념과 추가 탐구를 위한 방향을 모두 포착하는 명시적인 인식적 상태(epistemic state)에 대한 연구의 동기를 부여한다. 이를 위해 본 연구에서는 가설, 증거, 신념,수정을 연결하는 인식적 트리(epistemic tree)를 통해 이 상태를 유지하는 플러그앤플레이(plug-and-play) 방식의 스캐폴드인 에피스믹 컴패스(Epistemic Compass, EpiCompass)를 제안한다. 조사가 진행됨에 따라 EpiCompass는 누적된 증거를 바탕으로 탐구된 가설을 재평가하고, 해결되지 않은 상반된 증거와 미탐구된 방향을 활용해 가설 생성을 유도한다. 기존 가설의 정제와 가설 공간의 확장을 모두 고려하여 예상되는 인식적 이득(epistemic gain)을 바탕으로 후보를 선정하며, 누적된 증거를 바탕으로 최종 결론을 검증한다. 3개의 과학적 발견 벤치마크와 3개의 대형 언어 모델(LLM) 백본을 사용한 실험 결과, EpiCompass는 일관되게 기존 베이스라인을 능가했으며, 추가 분석을 통해 근거 없는 주장 오류와 신념 수정 실패가 감소했음을 확인했다. 우리 코드는 https://github.com/tianyi-lab/EpiCompass 에서 사용할 수 있다."
+      },
+      "sentences": [
+        {
+          "en": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored.",
+          "ko": "과학적 발견은 새로운 증거에 비추어 가설을 재검토하고 이미 탐구된 범위를 넘어 유망한 방향을 식별하는 것을 요구한다."
+        },
+        {
+          "en": "However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence.",
+          "ko": "그러나 연구용 에이전트(research agent)는 종종 자신의 관찰에 의해 뒷받침되지 않는 주장을 하고, 편협한 가설 공간을 탐구하며, 상반되는 증거를 인지하고서도 신념을 유지한다."
+        },
+        {
+          "en": "These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration.",
+          "ko": "이러한 실패는 기존 가설에 대한 신념과 추가 탐구를 위한 방향을 모두 포착하는 명시적인 인식적 상태(epistemic state)에 대한 연구의 동기를 부여한다."
+        },
+        {
+          "en": "To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions.",
+          "ko": "이를 위해 본 연구에서는 가설, 증거, 신념,수정을 연결하는 인식적 트리(epistemic tree)를 통해 이 상태를 유지하는 플러그앤플레이(plug-and-play) 방식의 스캐폴드인 에피스믹 컴패스(Epistemic Compass, EpiCompass)를 제안한다."
+        },
+        {
+          "en": "As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation.",
+          "ko": "조사가 진행됨에 따라 EpiCompass는 누적된 증거를 바탕으로 탐구된 가설을 재평가하고, 해결되지 않은 상반된 증거와 미탐구된 방향을 활용해 가설 생성을 유도한다."
+        },
+        {
+          "en": "It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence.",
+          "ko": "기존 가설의 정제와 가설 공간의 확장을 모두 고려하여 예상되는 인식적 이득(epistemic gain)을 바탕으로 후보를 선정하며, 누적된 증거를 바탕으로 최종 결론을 검증한다."
+        },
+        {
+          "en": "Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that EpiCompass consistently outperforms baselines, with further analyses showing reductions in errors of unsupported claims and failures to revise beliefs.",
+          "ko": "3개의 과학적 발견 벤치마크와 3개의 대형 언어 모델(LLM) 백본을 사용한 실험 결과, EpiCompass는 일관되게 기존 베이스라인을 능가했으며, 추가 분석을 통해 근거 없는 주장 오류와 신념 수정 실패가 감소했음을 확인했다."
+        },
+        {
+          "en": "Our code is available at https://github.com/tianyi-lab/EpiCompass.",
+          "ko": "우리 코드는 https://github.com/tianyi-lab/EpiCompass 에서 사용할 수 있다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored.",
+            "ko": "과학적 발견은 새로운 증거에 비추어 가설을 재검토하고 이미 탐구된 범위를 넘어 유망한 방향을 식별하는 것을 요구한다."
+          },
+          {
+            "en": "However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence.",
+            "ko": "그러나 연구용 에이전트(research agent)는 종종 자신의 관찰에 의해 뒷받침되지 않는 주장을 하고, 편협한 가설 공간을 탐구하며, 상반되는 증거를 인지하고서도 신념을 유지한다."
+          },
+          {
+            "en": "These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration.",
+            "ko": "이러한 실패는 기존 가설에 대한 신념과 추가 탐구를 위한 방향을 모두 포착하는 명시적인 인식적 상태(epistemic state)에 대한 연구의 동기를 부여한다."
+          },
+          {
+            "en": "As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation.",
+            "ko": "조사가 진행됨에 따라 EpiCompass는 누적된 증거를 바탕으로 탐구된 가설을 재평가하고, 해결되지 않은 상반된 증거와 미탐구된 방향을 활용해 가설 생성을 유도한다."
+          },
+          {
+            "en": "It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence.",
+            "ko": "기존 가설의 정제와 가설 공간의 확장을 모두 고려하여 예상되는 인식적 이득(epistemic gain)을 바탕으로 후보를 선정하며, 누적된 증거를 바탕으로 최종 결론을 검증한다."
+          },
+          {
+            "en": "Our code is available at https://github.com/tianyi-lab/EpiCompass.",
+            "ko": "우리 코드는 https://github.com/tianyi-lab/EpiCompass 에서 사용할 수 있다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions.",
+            "ko": "이를 위해 본 연구에서는 가설, 증거, 신념,수정을 연결하는 인식적 트리(epistemic tree)를 통해 이 상태를 유지하는 플러그앤플레이(plug-and-play) 방식의 스캐폴드인 에피스믹 컴패스(Epistemic Compass, EpiCompass)를 제안한다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that EpiCompass consistently outperforms baselines, with further analyses showing reductions in errors of unsupported claims and failures to revise beliefs.",
+            "ko": "3개의 과학적 발견 벤치마크와 3개의 대형 언어 모델(LLM) 백본을 사용한 실험 결과, EpiCompass는 일관되게 기존 베이스라인을 능가했으며, 추가 분석을 통해 근거 없는 주장 오류와 신념 수정 실패가 감소했음을 확인했다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "evidence",
+          "ko": "증거",
+          "sentence": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored.",
+          "sentenceKo": "과학적 발견은 새로운 증거에 비추어 가설을 재검토하고 이미 탐구된 범위를 넘어 유망한 방향을 식별하는 것을 요구한다."
+        },
+        {
+          "word": "hypotheses",
+          "ko": "가설",
+          "sentence": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored.",
+          "sentenceKo": "과학적 발견은 새로운 증거에 비추어 가설을 재검토하고 이미 탐구된 범위를 넘어 유망한 방향을 식별하는 것을 요구한다."
+        },
+        {
+          "word": "investigation",
+          "ko": "조사",
+          "sentence": "As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation.",
+          "sentenceKo": "조사가 진행됨에 따라 EpiCompass는 누적된 증거를 바탕으로 탐구된 가설을 재평가하고, 해결되지 않은 상반된 증거와 미탐구된 방향을 활용해 가설 생성을 유도한다."
+        },
+        {
+          "word": "epistemic",
+          "ko": "인식적",
+          "sentence": "These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration.",
+          "sentenceKo": "이러한 실패는 기존 가설에 대한 신념과 추가 탐구를 위한 방향을 모두 포착하는 명시적인 인식적 상태(epistemic state)에 대한 연구의 동기를 부여한다."
+        },
+        {
+          "word": "compass",
+          "ko": "나침반",
+          "sentence": "To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions.",
+          "sentenceKo": "이를 위해 본 연구에서는 가설, 증거, 신념,수정을 연결하는 인식적 트리(epistemic tree)를 통해 이 상태를 유지하는 플러그앤플레이(plug-and-play) 방식의 스캐폴드인 에피스믹 컴패스(Epistemic Compass, EpiCompass)를 제안한다."
+        },
+        {
+          "word": "directions",
+          "ko": "방향",
+          "sentence": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored.",
+          "sentenceKo": "과학적 발견은 새로운 증거에 비추어 가설을 재검토하고 이미 탐구된 범위를 넘어 유망한 방향을 식별하는 것을 요구한다."
+        },
+        {
+          "word": "exploration",
+          "ko": "탐구",
+          "sentence": "These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration.",
+          "sentenceKo": "이러한 실패는 기존 가설에 대한 신념과 추가 탐구를 위한 방향을 모두 포착하는 명시적인 인식적 상태(epistemic state)에 대한 연구의 동기를 부여한다."
+        },
+        {
+          "word": "beliefs",
+          "ko": "신념",
+          "sentence": "However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence.",
+          "sentenceKo": "그러나 연구용 에이전트(research agent)는 종종 자신의 관찰에 의해 뒷받침되지 않는 주장을 하고, 편협한 가설 공간을 탐구하며, 상반되는 증거를 인지하고서도 신념을 유지한다."
+        },
+        {
+          "word": "accumulated",
+          "ko": "누적된",
+          "sentence": "As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation.",
+          "sentenceKo": "조사가 진행됨에 따라 EpiCompass는 누적된 증거를 바탕으로 탐구된 가설을 재평가하고, 해결되지 않은 상반된 증거와 미탐구된 방향을 활용해 가설 생성을 유도한다."
+        },
+        {
+          "word": "generation",
+          "ko": "생성",
+          "sentence": "As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation.",
+          "sentenceKo": "조사가 진행됨에 따라 EpiCompass는 누적된 증거를 바탕으로 탐구된 가설을 재평가하고, 해결되지 않은 상반된 증거와 미탐구된 방향을 활용해 가설 생성을 유도한다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2611.25214",
+        "arxiv": "https://arxiv.org/abs/2611.25214",
+        "pdf": "https://arxiv.org/pdf/2611.25214",
+        "github": "https://github.com/tianyi-lab/EpiCompass"
+      },
+      "githubStars": 1,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-11-30T07:24:08.928Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2611.34852",
       "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
@@ -197,7 +555,7 @@
         "pdf": "https://arxiv.org/pdf/2611.34852",
         "github": "https://github.com/ZJU-REAL/DRBenchPro"
       },
-      "githubStars": 22,
+      "githubStars": 25,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
@@ -419,7 +777,7 @@
         "Simon See"
       ],
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "keywords": [
         "autoresearch agents",
         "harness design",
@@ -784,7 +1142,7 @@
         "Tao Yu"
       ],
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "upvotes": 145,
+      "upvotes": 146,
       "keywords": [
         "agentic robotics",
         "foundation model",
@@ -7370,7 +7728,7 @@
         "pdf": "https://arxiv.org/pdf/2610.35385",
         "github": "https://github.com/HexaFuture/EmbodiedLab"
       },
-      "githubStars": 25,
+      "githubStars": 45,
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
@@ -8826,7 +9184,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 214,
+      "githubStars": 215,
       "translatedBy": "gemini",
       "citations": {
         "count": 5,
