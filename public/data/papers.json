@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:47:21.335Z",
+  "updatedAt": "2026-12-01T15:18:43.698Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,229 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2611.39431",
+      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      "authors": [
+        "Jingxiang Guo",
+        "Jiaqi Bai",
+        "Weize Li",
+        "Yujie Zang",
+        "Haoyuan Deng",
+        "Haichao Liu",
+        "Puming Jiang",
+        "Huang Huang",
+        "Peiqi Yu",
+        "Zihan Ding",
+        "Quanyi Li",
+        "Zeyi Li",
+        "Jiayi Li",
+        "Yanzhe Chen",
+        "Yiyuan Pan",
+        "Shangtao Li",
+        "Siyuan Cen",
+        "Haoyi Duan",
+        "Chen Gao",
+        "Jindou Jia",
+        "Jiachen Li",
+        "Zhigen Zhao",
+        "Kaixin Li",
+        "Kevin Qinghong Lin",
+        "Kevin Yuchen Ma",
+        "Anxing Xiao",
+        "Cunjun Yu",
+        "Kaiyuan Chen",
+        "Yongxi Lai",
+        "Shuangyu Xie",
+        "Xiaopan Zhang",
+        "Haoyu Zhao",
+        "Uksang Yoo",
+        "Zehao Wang",
+        "Yuhang Zheng",
+        "Xinyue Zhu",
+        "Kaichen Zhou",
+        "Zhenyu Wei",
+        "Mike Zheng Shou",
+        "Ziwei Wang",
+        "Yan Wu",
+        "Mingyu Ding",
+        "Zhuo Xu",
+        "Jiachen Li",
+        "Yilun Du",
+        "Yuke Zhu",
+        "Jiajun Wu",
+        "David Hsu",
+        "Ken Goldberg",
+        "Jianfei Yang",
+        "Shuicheng Yan"
+      ],
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "upvotes": 10,
+      "keywords": [
+        "foundation models",
+        "agentic robotics",
+        "coding agents",
+        "Agent as Actor",
+        "Agent as Infrastructure",
+        "Agent as Evolver",
+        "observation access",
+        "action authority",
+        "execution reuse",
+        "online adaptation"
+      ],
+      "categories": [
+        "LLM 에이전트"
+      ],
+      "aiSummary": {
+        "en": "A taxonomy and open research platform organize coding agents in robotics into actor, infrastructure, and evolver roles, highlighting design trade-offs and future directions for agentic robotics.",
+        "ko": "분류 체계와 오픈 연구 플랫폼은 로봇공학의 코딩 에이전트를 행동자, 인프라, 진화자 역할로 체계화하며, 에이전틱 로보틱스를 위한 설계 트레이드오프와 미래 방향을 강조합니다."
+      },
+      "abstract": {
+        "en": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how their decisions affect robot performance. We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback. We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse. Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs. We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision. We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research.",
+        "ko": "파운데이션 모델(Foundation model)은 로봇 지능의 범위를 작업 실행을 넘어 로봇 코드 및 역량의 개발과 개선으로 확장하고 있습니다. 코딩 에이전트가 로봇을 위한 코드를 작성하고 개선하는 이러한 새로운 패러다임은 에이전틱 로보틱스(agentic robotics)라고 불리며, 에이전트가 무엇을 결정하고 그 결정이 로봇 성능에 어떤 영향을 미치는지에 대한 통합된 설명을 요구합니다. 저희는 상호 보완적인 세 가지 역할을 중심으로 구성된 분류 체계(taxonomy)를 소개합니다: 로봇의 행동을 지시하는 '행동자로서의 에이전트(Agent as Actor)', 리소스를 구축하고 개발 워크플로를 지시하는 '인프라로서의 에이전트(Agent as Infrastructure)', 그리고 피드백을 통해 시스템 변경 사항을 수정하고 유지하는 '진화자로서의 에이전트(Agent as Evolver)'입니다. 관찰 접근 권한, 행동 권한, 그리고 실행 결과를 재사용할 수 있는 요소를 검토함으로써 이러한 역할 전반의 설계 트레이드오프를 종합합니다. 모델 연산을 개발 영역으로 이동하면 온라인 적응과 준비 비용 간의 균형이 바뀌며, 유지되는 프로그램, 메모리, 컴포넌트의 가치는 그것들이 이후의 실행에 미치는 영향에 따라 달라집니다. 로봇 실행, 메모리 재사용, 피드백 기반 소프트웨어 수정을 기록하는 오픈 연구 플랫폼인 RoboAgentLab을 소개합니다. 효율적인 에이전틱 의사결정, 유지된 개선 사항의 신뢰할 수 있는 평가, 그리고 로봇공학 연구를 지속하도록 에이전트를 훈련하는 것에서의 미래 방향을 파악합니다."
+      },
+      "sentences": [
+        {
+          "en": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities.",
+          "ko": "파운데이션 모델(Foundation model)은 로봇 지능의 범위를 작업 실행을 넘어 로봇 코드 및 역량의 개발과 개선으로 확장하고 있습니다."
+        },
+        {
+          "en": "This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how their decisions affect robot performance.",
+          "ko": "코딩 에이전트가 로봇을 위한 코드를 작성하고 개선하는 이러한 새로운 패러다임은 에이전틱 로보틱스(agentic robotics)라고 불리며, 에이전트가 무엇을 결정하고 그 결정이 로봇 성능에 어떤 영향을 미치는지에 대한 통합된 설명을 요구합니다."
+        },
+        {
+          "en": "We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback.",
+          "ko": "저희는 상호 보완적인 세 가지 역할을 중심으로 구성된 분류 체계(taxonomy)를 소개합니다: 로봇의 행동을 지시하는 '행동자로서의 에이전트(Agent as Actor)', 리소스를 구축하고 개발 워크플로를 지시하는 '인프라로서의 에이전트(Agent as Infrastructure)', 그리고 피드백을 통해 시스템 변경 사항을 수정하고 유지하는 '진화자로서의 에이전트(Agent as Evolver)'입니다."
+        },
+        {
+          "en": "We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse.",
+          "ko": "관찰 접근 권한, 행동 권한, 그리고 실행 결과를 재사용할 수 있는 요소를 검토함으로써 이러한 역할 전반의 설계 트레이드오프를 종합합니다."
+        },
+        {
+          "en": "Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs.",
+          "ko": "모델 연산을 개발 영역으로 이동하면 온라인 적응과 준비 비용 간의 균형이 바뀌며, 유지되는 프로그램, 메모리, 컴포넌트의 가치는 그것들이 이후의 실행에 미치는 영향에 따라 달라집니다."
+        },
+        {
+          "en": "We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision.",
+          "ko": "로봇 실행, 메모리 재사용, 피드백 기반 소프트웨어 수정을 기록하는 오픈 연구 플랫폼인 RoboAgentLab을 소개합니다."
+        },
+        {
+          "en": "We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research.",
+          "ko": "효율적인 에이전틱 의사결정, 유지된 개선 사항의 신뢰할 수 있는 평가, 그리고 로봇공학 연구를 지속하도록 에이전트를 훈련하는 것에서의 미래 방향을 파악합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how their decisions affect robot performance.",
+            "ko": "코딩 에이전트가 로봇을 위한 코드를 작성하고 개선하는 이러한 새로운 패러다임은 에이전틱 로보틱스(agentic robotics)라고 불리며, 에이전트가 무엇을 결정하고 그 결정이 로봇 성능에 어떤 영향을 미치는지에 대한 통합된 설명을 요구합니다."
+          },
+          {
+            "en": "We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse.",
+            "ko": "관찰 접근 권한, 행동 권한, 그리고 실행 결과를 재사용할 수 있는 요소를 검토함으로써 이러한 역할 전반의 설계 트레이드오프를 종합합니다."
+          },
+          {
+            "en": "Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs.",
+            "ko": "모델 연산을 개발 영역으로 이동하면 온라인 적응과 준비 비용 간의 균형이 바뀌며, 유지되는 프로그램, 메모리, 컴포넌트의 가치는 그것들이 이후의 실행에 미치는 영향에 따라 달라집니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback.",
+            "ko": "저희는 상호 보완적인 세 가지 역할을 중심으로 구성된 분류 체계(taxonomy)를 소개합니다: 로봇의 행동을 지시하는 '행동자로서의 에이전트(Agent as Actor)', 리소스를 구축하고 개발 워크플로를 지시하는 '인프라로서의 에이전트(Agent as Infrastructure)', 그리고 피드백을 통해 시스템 변경 사항을 수정하고 유지하는 '진화자로서의 에이전트(Agent as Evolver)'입니다."
+          },
+          {
+            "en": "We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision.",
+            "ko": "로봇 실행, 메모리 재사용, 피드백 기반 소프트웨어 수정을 기록하는 오픈 연구 플랫폼인 RoboAgentLab을 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities.",
+            "ko": "파운데이션 모델(Foundation model)은 로봇 지능의 범위를 작업 실행을 넘어 로봇 코드 및 역량의 개발과 개선으로 확장하고 있습니다."
+          },
+          {
+            "en": "We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research.",
+            "ko": "효율적인 에이전틱 의사결정, 유지된 개선 사항의 신뢰할 수 있는 평가, 그리고 로봇공학 연구를 지속하도록 에이전트를 훈련하는 것에서의 미래 방향을 파악합니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "execution",
+          "ko": "실행",
+          "sentence": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities.",
+          "sentenceKo": "파운데이션 모델(Foundation model)은 로봇 지능의 범위를 작업 실행을 넘어 로봇 코드 및 역량의 개발과 개선으로 확장하고 있습니다."
+        },
+        {
+          "word": "observation",
+          "ko": "관찰",
+          "sentence": "We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse.",
+          "sentenceKo": "관찰 접근 권한, 행동 권한, 그리고 실행 결과를 재사용할 수 있는 요소를 검토함으로써 이러한 역할 전반의 설계 트레이드오프를 종합합니다."
+        },
+        {
+          "word": "preparation",
+          "ko": "준비",
+          "sentence": "Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs.",
+          "sentenceKo": "모델 연산을 개발 영역으로 이동하면 온라인 적응과 준비 비용 간의 균형이 바뀌며, 유지되는 프로그램, 메모리, 컴포넌트의 가치는 그것들이 이후의 실행에 미치는 영향에 따라 달라집니다."
+        },
+        {
+          "word": "foundation",
+          "ko": "기반",
+          "sentence": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities.",
+          "sentenceKo": "파운데이션 모델(Foundation model)은 로봇 지능의 범위를 작업 실행을 넘어 로봇 코드 및 역량의 개발과 개선으로 확장하고 있습니다."
+        },
+        {
+          "word": "infrastructure",
+          "ko": "인프라",
+          "sentence": "We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback.",
+          "sentenceKo": "저희는 상호 보완적인 세 가지 역할을 중심으로 구성된 분류 체계(taxonomy)를 소개합니다: 로봇의 행동을 지시하는 '행동자로서의 에이전트(Agent as Actor)', 리소스를 구축하고 개발 워크플로를 지시하는 '인프라로서의 에이전트(Agent as Infrastructure)', 그리고 피드백을 통해 시스템 변경 사항을 수정하고 유지하는 '진화자로서의 에이전트(Agent as Evolver)'입니다."
+        },
+        {
+          "word": "adaptation",
+          "ko": "적응",
+          "sentence": "Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs.",
+          "sentenceKo": "모델 연산을 개발 영역으로 이동하면 온라인 적응과 준비 비용 간의 균형이 바뀌며, 유지되는 프로그램, 메모리, 컴포넌트의 가치는 그것들이 이후의 실행에 미치는 영향에 따라 달라집니다."
+        },
+        {
+          "word": "evaluation",
+          "ko": "평가",
+          "sentence": "We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research.",
+          "sentenceKo": "효율적인 에이전틱 의사결정, 유지된 개선 사항의 신뢰할 수 있는 평가, 그리고 로봇공학 연구를 지속하도록 에이전트를 훈련하는 것에서의 미래 방향을 파악합니다."
+        },
+        {
+          "word": "development",
+          "ko": "개발",
+          "sentence": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities.",
+          "sentenceKo": "파운데이션 모델(Foundation model)은 로봇 지능의 범위를 작업 실행을 넘어 로봇 코드 및 역량의 개발과 개선으로 확장하고 있습니다."
+        },
+        {
+          "word": "authority",
+          "ko": "권한",
+          "sentence": "We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse.",
+          "sentenceKo": "관찰 접근 권한, 행동 권한, 그리고 실행 결과를 재사용할 수 있는 요소를 검토함으로써 이러한 역할 전반의 설계 트레이드오프를 종합합니다."
+        },
+        {
+          "word": "improvements",
+          "ko": "개선",
+          "sentence": "We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research.",
+          "sentenceKo": "효율적인 에이전틱 의사결정, 유지된 개선 사항의 신뢰할 수 있는 평가, 그리고 로봇공학 연구를 지속하도록 에이전트를 훈련하는 것에서의 미래 방향을 파악합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2611.39431",
+        "arxiv": "https://arxiv.org/abs/2611.39431",
+        "pdf": "https://arxiv.org/pdf/2611.39431",
+        "github": "https://github.com/RoboAgentLab/awesome-agentic-robotics"
+      },
+      "githubStars": 5,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-01T15:18:43.698Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
     {
       "id": "2611.36888",
       "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
@@ -383,7 +606,7 @@
         "Yongliang Shen"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 22,
+      "upvotes": 23,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -555,7 +778,7 @@
         "pdf": "https://arxiv.org/pdf/2611.34852",
         "github": "https://github.com/ZJU-REAL/DRBenchPro"
       },
-      "githubStars": 26,
+      "githubStars": 27,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
@@ -589,7 +812,7 @@
         "Weihao Xuan"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 30,
+      "upvotes": 36,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -752,7 +975,7 @@
         "pdf": "https://arxiv.org/pdf/2611.34646",
         "github": null
       },
-      "githubStars": 1,
+      "githubStars": 2,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
@@ -7319,7 +7542,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "OpenAlex"
       }
     },
@@ -7728,7 +7951,7 @@
         "pdf": "https://arxiv.org/pdf/2610.35385",
         "github": "https://github.com/HexaFuture/EmbodiedLab"
       },
-      "githubStars": 45,
+      "githubStars": 74,
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
@@ -9184,7 +9407,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 215,
+      "githubStars": 220,
       "translatedBy": "gemini",
       "citations": {
         "count": 5,
