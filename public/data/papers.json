@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:24:08.928Z",
+  "updatedAt": "2026-12-01T00:47:21.335Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -21,7 +21,7 @@
         "Yancheng Yuan"
       ],
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 5,
       "keywords": [
         "large language model (LLM)",
         "data science agents",
@@ -189,8 +189,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -361,7 +361,7 @@
         "pdf": "https://arxiv.org/pdf/2611.25214",
         "github": "https://github.com/tianyi-lab/EpiCompass"
       },
-      "githubStars": 1,
+      "githubStars": 2,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
@@ -383,7 +383,7 @@
         "Yongliang Shen"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 21,
+      "upvotes": 22,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -555,7 +555,7 @@
         "pdf": "https://arxiv.org/pdf/2611.34852",
         "github": "https://github.com/ZJU-REAL/DRBenchPro"
       },
-      "githubStars": 25,
+      "githubStars": 26,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
@@ -589,7 +589,7 @@
         "Weihao Xuan"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 30,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -752,7 +752,7 @@
         "pdf": "https://arxiv.org/pdf/2611.34646",
         "github": null
       },
-      "githubStars": null,
+      "githubStars": 1,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
@@ -2383,7 +2383,7 @@
         "pdf": "https://arxiv.org/pdf/2611.08922",
         "github": null
       },
-      "githubStars": 36,
+      "githubStars": 37,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
@@ -2400,7 +2400,7 @@
         "Zhuang Liu"
       ],
       "publishedAt": "2026-11-05T18:58:17.000Z",
-      "upvotes": 0,
+      "upvotes": 1,
       "keywords": [],
       "categories": [
         "기타"
@@ -8135,7 +8135,7 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 2,
+        "count": 3,
         "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
@@ -8349,7 +8349,7 @@
         "Shiyu Chang"
       ],
       "publishedAt": "2026-10-20T00:00:00.000Z",
-      "upvotes": 19,
+      "upvotes": 20,
       "keywords": [],
       "categories": [
         "AI 과학자"
