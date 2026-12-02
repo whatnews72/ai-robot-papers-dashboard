@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:55:49.383Z",
+  "updatedAt": "2026-12-02T20:58:42.578Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,167 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.00750",
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "authors": [
+        "Sixue Xing",
+        "Kerui Wu",
+        "Haoyu He",
+        "Yipin Guo",
+        "Yiyu Shi"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "upvotes": 8,
+      "keywords": [],
+      "categories": [
+        "AI 과학자",
+        "멀티 에이전트",
+        "LLM 에이전트",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result. Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of mathcal{O}(nT) and passed the Lean kernel check. This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery. Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours. The code of this paper is available at https://github.com/xingsixue123/Group-Evolution",
+        "ko": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다. 공개 API를 통해 이용 가능한 모델 기반의 10개 에이전트를 사용하여, 그룹 에볼루션은 이론 컴퓨터과학 연구 벤치마크인 TCSExam-Lite에서 1위를 차지했으며, 기존에 발표된 최고 결과보다 메이크스팬(makespan)이 더 짧은 트랜잭션 스케줄링 프로그램을 찾아냈습니다. 벤치마크를 넘어, 그룹 에볼루션은 다항로그(polylogarithmic) 메모리를 가진 적대적 밴딧(adversarial bandits)을 위한 알고리즘을 설계하여 $\\mathcal{O}(nT)$의 최적에 가까운(다항로그 인수 제외) 기대 후회(expected regret)를 달성하고 Lean 커널 검증을 통과했습니다. 이는 SODA 2026에 등재된 최전선 학습 이론 미해결 문제를 직접적으로 해결하며, 실제 과학적 발견의 최전선을 개척할 잠재력을 입증합니다. 기존 베이스라인과 비교했을 때, 우리의 시스템은 15.6시간의 단 한 번 실행으로 이 미해결 문제를 해결한 반면, Codex를 탑재한 GPT-6 Astra와 같은 프런티어 에이전트를 포함한 어떠한 베이스라인도 24시간 이내에 이 한계에 도달하지 못했습니다. 본 논문의 코드는 https://github.com/xingsixue123/Group-Evolution 에서 확인할 수 있습니다."
+      },
+      "sentences": [
+        {
+          "en": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+          "ko": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+        },
+        {
+          "en": "With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result.",
+          "ko": "공개 API를 통해 이용 가능한 모델 기반의 10개 에이전트를 사용하여, 그룹 에볼루션은 이론 컴퓨터과학 연구 벤치마크인 TCSExam-Lite에서 1위를 차지했으며, 기존에 발표된 최고 결과보다 메이크스팬(makespan)이 더 짧은 트랜잭션 스케줄링 프로그램을 찾아냈습니다."
+        },
+        {
+          "en": "Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of mathcal{O}(nT) and passed the Lean kernel check.",
+          "ko": "벤치마크를 넘어, 그룹 에볼루션은 다항로그(polylogarithmic) 메모리를 가진 적대적 밴딧(adversarial bandits)을 위한 알고리즘을 설계하여 $\\mathcal{O}(nT)$의 최적에 가까운(다항로그 인수 제외) 기대 후회(expected regret)를 달성하고 Lean 커널 검증을 통과했습니다."
+        },
+        {
+          "en": "This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery.",
+          "ko": "이는 SODA 2026에 등재된 최전선 학습 이론 미해결 문제를 직접적으로 해결하며, 실제 과학적 발견의 최전선을 개척할 잠재력을 입증합니다."
+        },
+        {
+          "en": "Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours.",
+          "ko": "기존 베이스라인과 비교했을 때, 우리의 시스템은 15.6시간의 단 한 번 실행으로 이 미해결 문제를 해결한 반면, Codex를 탑재한 GPT-6 Astra와 같은 프런티어 에이전트를 포함한 어떠한 베이스라인도 24시간 이내에 이 한계에 도달하지 못했습니다."
+        },
+        {
+          "en": "The code of this paper is available at https://github.com/xingsixue123/Group-Evolution",
+          "ko": "본 논문의 코드는 https://github.com/xingsixue123/Group-Evolution 에서 확인할 수 있습니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result.",
+            "ko": "공개 API를 통해 이용 가능한 모델 기반의 10개 에이전트를 사용하여, 그룹 에볼루션은 이론 컴퓨터과학 연구 벤치마크인 TCSExam-Lite에서 1위를 차지했으며, 기존에 발표된 최고 결과보다 메이크스팬(makespan)이 더 짧은 트랜잭션 스케줄링 프로그램을 찾아냈습니다."
+          },
+          {
+            "en": "The code of this paper is available at https://github.com/xingsixue123/Group-Evolution",
+            "ko": "본 논문의 코드는 https://github.com/xingsixue123/Group-Evolution 에서 확인할 수 있습니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+            "ko": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+          },
+          {
+            "en": "Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of mathcal{O}(nT) and passed the Lean kernel check.",
+            "ko": "벤치마크를 넘어, 그룹 에볼루션은 다항로그(polylogarithmic) 메모리를 가진 적대적 밴딧(adversarial bandits)을 위한 알고리즘을 설계하여 $\\mathcal{O}(nT)$의 최적에 가까운(다항로그 인수 제외) 기대 후회(expected regret)를 달성하고 Lean 커널 검증을 통과했습니다."
+          },
+          {
+            "en": "Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours.",
+            "ko": "기존 베이스라인과 비교했을 때, 우리의 시스템은 15.6시간의 단 한 번 실행으로 이 미해결 문제를 해결한 반면, Codex를 탑재한 GPT-6 Astra와 같은 프런티어 에이전트를 포함한 어떠한 베이스라인도 24시간 이내에 이 한계에 도달하지 못했습니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery.",
+            "ko": "이는 SODA 2026에 등재된 최전선 학습 이론 미해결 문제를 직접적으로 해결하며, 실제 과학적 발견의 최전선을 개척할 잠재력을 입증합니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "evolution",
+          "ko": "진화",
+          "sentence": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+          "sentenceKo": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+        },
+        {
+          "word": "polylogarithmic",
+          "ko": "다항로그의",
+          "sentence": "Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of mathcal{O}(nT) and passed the Lean kernel check.",
+          "sentenceKo": "벤치마크를 넘어, 그룹 에볼루션은 다항로그(polylogarithmic) 메모리를 가진 적대적 밴딧(adversarial bandits)을 위한 알고리즘을 설계하여 $\\mathcal{O}(nT)$의 최적에 가까운(다항로그 인수 제외) 기대 후회(expected regret)를 달성하고 Lean 커널 검증을 통과했습니다."
+        },
+        {
+          "word": "frontier",
+          "ko": "최전선",
+          "sentence": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+          "sentenceKo": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+        },
+        {
+          "word": "theoretical",
+          "ko": "이론적인",
+          "sentence": "With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result.",
+          "sentenceKo": "공개 API를 통해 이용 가능한 모델 기반의 10개 에이전트를 사용하여, 그룹 에볼루션은 이론 컴퓨터과학 연구 벤치마크인 TCSExam-Lite에서 1위를 차지했으며, 기존에 발표된 최고 결과보다 메이크스팬(makespan)이 더 짧은 트랜잭션 스케줄링 프로그램을 찾아냈습니다."
+        },
+        {
+          "word": "transaction",
+          "ko": "트랜잭션",
+          "sentence": "With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result.",
+          "sentenceKo": "공개 API를 통해 이용 가능한 모델 기반의 10개 에이전트를 사용하여, 그룹 에볼루션은 이론 컴퓨터과학 연구 벤치마크인 TCSExam-Lite에서 1위를 차지했으며, 기존에 발표된 최고 결과보다 메이크스팬(makespan)이 더 짧은 트랜잭션 스케줄링 프로그램을 찾아냈습니다."
+        },
+        {
+          "word": "demonstrating",
+          "ko": "입증하는",
+          "sentence": "This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery.",
+          "sentenceKo": "이는 SODA 2026에 등재된 최전선 학습 이론 미해결 문제를 직접적으로 해결하며, 실제 과학적 발견의 최전선을 개척할 잠재력을 입증합니다."
+        },
+        {
+          "word": "scientific",
+          "ko": "과학적인",
+          "sentence": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+          "sentenceKo": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+        },
+        {
+          "word": "objection",
+          "ko": "이의",
+          "sentence": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+          "sentenceKo": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+        },
+        {
+          "word": "multi-agent",
+          "ko": "다중 에이전트",
+          "sentence": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+          "sentenceKo": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+        },
+        {
+          "word": "discovery",
+          "ko": "발견",
+          "sentence": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on.",
+          "sentenceKo": "우리는 동료 평가를 통한 최전선 과학적 발견을 위한 다중 에이전트(multi-agent) 시스템인 '그룹 에볼루션(Group Evolution)'을 소개합니다. 모든 에이전트는 결과를 제안하고 동료의 결과를 평가하며, 제안된 결과 하나는 기계 검증과 세 명의 블라인드 에이전트 검토자(주장의 내용과 증거를 대조하여 테스트함)를 통과해야 합니다. 검증 가능한 증거가 뒷받침된 이의 제기는 이를 차단하며, 승인된 결과는 모든 에이전트가 발전시켜 나가는 라이브러리에 등록됩니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.00750",
+        "arxiv": "https://arxiv.org/abs/2612.00750",
+        "pdf": "https://arxiv.org/pdf/2612.00750",
+        "github": "https://github.com/xingsixue123/Group-Evolution"
+      },
+      "githubStars": 2,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-02T20:58:42.578Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2611.40962",
       "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
@@ -34,7 +195,7 @@
         "Huan-ang Gao"
       ],
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -188,7 +349,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 52,
+      "githubStars": 67,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -363,7 +524,7 @@
         "pdf": "https://arxiv.org/pdf/2611.03617",
         "github": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms"
       },
-      "githubStars": 3,
+      "githubStars": 4,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -586,7 +747,7 @@
         "pdf": "https://arxiv.org/pdf/2611.39431",
         "github": "https://github.com/RoboAgentLab/awesome-agentic-robotics"
       },
-      "githubStars": 8,
+      "githubStars": 12,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
@@ -1138,7 +1299,7 @@
         "pdf": "https://arxiv.org/pdf/2611.34852",
         "github": "https://github.com/ZJU-REAL/DRBenchPro"
       },
-      "githubStars": 28,
+      "githubStars": 29,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
@@ -2966,7 +3127,7 @@
         "pdf": "https://arxiv.org/pdf/2611.08922",
         "github": null
       },
-      "githubStars": 37,
+      "githubStars": 39,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
@@ -9767,7 +9928,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 220,
+      "githubStars": 222,
       "translatedBy": "gemini",
       "citations": {
         "count": 6,
@@ -9979,7 +10140,7 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 5,
+        "count": 6,
         "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
