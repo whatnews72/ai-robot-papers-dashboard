@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:58:42.578Z",
+  "updatedAt": "2026-12-03T14:17:53.114Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -22,7 +22,7 @@
         "Yiyu Shi"
       ],
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 14,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -164,7 +164,7 @@
         "pdf": "https://arxiv.org/pdf/2612.00750",
         "github": "https://github.com/xingsixue123/Group-Evolution"
       },
-      "githubStars": 2,
+      "githubStars": 5,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
@@ -349,7 +349,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 67,
+      "githubStars": 72,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -589,7 +589,7 @@
         "Shuicheng Yan"
       ],
       "publishedAt": "2026-11-29T00:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 11,
       "keywords": [
         "foundation models",
         "agentic robotics",
@@ -747,7 +747,7 @@
         "pdf": "https://arxiv.org/pdf/2611.39431",
         "github": "https://github.com/RoboAgentLab/awesome-agentic-robotics"
       },
-      "githubStars": 12,
+      "githubStars": 16,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
@@ -1496,7 +1496,7 @@
         "pdf": "https://arxiv.org/pdf/2611.34646",
         "github": null
       },
-      "githubStars": 3,
+      "githubStars": 4,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
@@ -8472,7 +8472,7 @@
         "pdf": "https://arxiv.org/pdf/2610.35385",
         "github": "https://github.com/HexaFuture/EmbodiedLab"
       },
-      "githubStars": 75,
+      "githubStars": 76,
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
@@ -9928,7 +9928,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 222,
+      "githubStars": 224,
       "translatedBy": "gemini",
       "citations": {
         "count": 6,
