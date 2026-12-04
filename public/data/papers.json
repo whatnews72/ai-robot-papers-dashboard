@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:37:53.284Z",
+  "updatedAt": "2026-12-04T20:11:31.578Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,187 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.02821",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "authors": [
+        "Zijian Chen",
+        "Gonçalo Faria",
+        "Jingming Zhuo",
+        "Rulin Shao",
+        "Shashank Gupta",
+        "Dongfu Jiang",
+        "Luke Zettlemoyer",
+        "Pang Wei Koh",
+        "Noah A. Smith",
+        "Faeze Brahman",
+        "Pradeep Dasigi",
+        "Akari Asai"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "upvotes": 21,
+      "keywords": [],
+      "categories": [
+        "AI 과학자"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.",
+        "ko": "심층 연구(Deep Research) 에이전트를 위한 장기(long-horizon) 강화학습(RL)은 규모 확장(scaling)이 어렵습니다. 반복적인 라이브 웹 검색 API 호출은 긴 롤아웃(rollout)을 느리고 비용이 많이 들게 만들며, 개체 중심의 웹 질문을 넘어선 현실적인 태스크를 합성하는 것은 여전히 어렵습니다. 코딩 에이전트를 위한 자동 환경 구축에서 영감을 받아, 저희는 장기 강화학습을 위해 연구 태스크와 시뮬레이션된 검색 환경을 공동 설계하는 프레임워크인 DR-Anything을 소개합니다. 문서 컬렉션과 소수의 시드(seed)가 주어지면, DR-Anything은 심층 연구 에이전트를 사용하여 해당 컬렉션에 기반한 질문과 검증기를 합성하고, 에이전트가 쿼리를 발행할 가능성이 높은 웹페이지들로 로컬 검색 말뭉치(corpus)를 확장합니다. 저희는 DR-Anything을 사용하여 일반 웹 검색, 금융, 과학 분야의 학습 환경을 구축합니다. 로컬 검색은 롤아웃당 검색 대기 시간을 233배 단축하여, 쿼리당 API 비용 없이 실질적으로 더 높은 학습 처리량(throughput)을 가능하게 합니다. 세 가지 도메인 모두에서 심-투-리얼 격차(sim-to-real gap)가 관찰되지 않았으며, 시뮬레이션에서 학습된 에이전트는 라이브 검색을 사용하여 학습된 에이전트의 성능과 일치했습니다. 이러한 시뮬레이션 환경에서 전적으로 학습된 저희 모델 DR-Tulu2-4B는 10개의 다양한 벤치마크 중 9개에서 오픈 소스 심층 연구 에이전트 중 새로운 SOTA(state of the art)를 달성했으며, 크기가 거의 10배에 달하는 특화 에이전트를 능가하고 크기가 거의 100배에 달하는 일반 모델과 동등한 성능을 보였습니다."
+      },
+      "sentences": [
+        {
+          "en": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.",
+          "ko": "심층 연구(Deep Research) 에이전트를 위한 장기(long-horizon) 강화학습(RL)은 규모 확장(scaling)이 어렵습니다."
+        },
+        {
+          "en": "Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
+          "ko": "반복적인 라이브 웹 검색 API 호출은 긴 롤아웃(rollout)을 느리고 비용이 많이 들게 만들며, 개체 중심의 웹 질문을 넘어선 현실적인 태스크를 합성하는 것은 여전히 어렵습니다."
+        },
+        {
+          "en": "Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL.",
+          "ko": "코딩 에이전트를 위한 자동 환경 구축에서 영감을 받아, 저희는 장기 강화학습을 위해 연구 태스크와 시뮬레이션된 검색 환경을 공동 설계하는 프레임워크인 DR-Anything을 소개합니다."
+        },
+        {
+          "en": "Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for.",
+          "ko": "문서 컬렉션과 소수의 시드(seed)가 주어지면, DR-Anything은 심층 연구 에이전트를 사용하여 해당 컬렉션에 기반한 질문과 검증기를 합성하고, 에이전트가 쿼리를 발행할 가능성이 높은 웹페이지들로 로컬 검색 말뭉치(corpus)를 확장합니다."
+        },
+        {
+          "en": "We use DR-Anything to construct training environments for general web search, finance, and science.",
+          "ko": "저희는 DR-Anything을 사용하여 일반 웹 검색, 금융, 과학 분야의 학습 환경을 구축합니다."
+        },
+        {
+          "en": "Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees.",
+          "ko": "로컬 검색은 롤아웃당 검색 대기 시간을 233배 단축하여, 쿼리당 API 비용 없이 실질적으로 더 높은 학습 처리량(throughput)을 가능하게 합니다."
+        },
+        {
+          "en": "We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search.",
+          "ko": "세 가지 도메인 모두에서 심-투-리얼 격차(sim-to-real gap)가 관찰되지 않았으며, 시뮬레이션에서 학습된 에이전트는 라이브 검색을 사용하여 학습된 에이전트의 성능과 일치했습니다."
+        },
+        {
+          "en": "Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.",
+          "ko": "이러한 시뮬레이션 환경에서 전적으로 학습된 저희 모델 DR-Tulu2-4B는 10개의 다양한 벤치마크 중 9개에서 오픈 소스 심층 연구 에이전트 중 새로운 SOTA(state of the art)를 달성했으며, 크기가 거의 10배에 달하는 특화 에이전트를 능가하고 크기가 거의 100배에 달하는 일반 모델과 동등한 성능을 보였습니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.",
+            "ko": "심층 연구(Deep Research) 에이전트를 위한 장기(long-horizon) 강화학습(RL)은 규모 확장(scaling)이 어렵습니다."
+          },
+          {
+            "en": "Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
+            "ko": "반복적인 라이브 웹 검색 API 호출은 긴 롤아웃(rollout)을 느리고 비용이 많이 들게 만들며, 개체 중심의 웹 질문을 넘어선 현실적인 태스크를 합성하는 것은 여전히 어렵습니다."
+          },
+          {
+            "en": "Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for.",
+            "ko": "문서 컬렉션과 소수의 시드(seed)가 주어지면, DR-Anything은 심층 연구 에이전트를 사용하여 해당 컬렉션에 기반한 질문과 검증기를 합성하고, 에이전트가 쿼리를 발행할 가능성이 높은 웹페이지들로 로컬 검색 말뭉치(corpus)를 확장합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL.",
+            "ko": "코딩 에이전트를 위한 자동 환경 구축에서 영감을 받아, 저희는 장기 강화학습을 위해 연구 태스크와 시뮬레이션된 검색 환경을 공동 설계하는 프레임워크인 DR-Anything을 소개합니다."
+          },
+          {
+            "en": "We use DR-Anything to construct training environments for general web search, finance, and science.",
+            "ko": "저희는 DR-Anything을 사용하여 일반 웹 검색, 금융, 과학 분야의 학습 환경을 구축합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees.",
+            "ko": "로컬 검색은 롤아웃당 검색 대기 시간을 233배 단축하여, 쿼리당 API 비용 없이 실질적으로 더 높은 학습 처리량(throughput)을 가능하게 합니다."
+          },
+          {
+            "en": "We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search.",
+            "ko": "세 가지 도메인 모두에서 심-투-리얼 격차(sim-to-real gap)가 관찰되지 않았으며, 시뮬레이션에서 학습된 에이전트는 라이브 검색을 사용하여 학습된 에이전트의 성능과 일치했습니다."
+          },
+          {
+            "en": "Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.",
+            "ko": "이러한 시뮬레이션 환경에서 전적으로 학습된 저희 모델 DR-Tulu2-4B는 10개의 다양한 벤치마크 중 9개에서 오픈 소스 심층 연구 에이전트 중 새로운 SOTA(state of the art)를 달성했으며, 크기가 거의 10배에 달하는 특화 에이전트를 능가하고 크기가 거의 100배에 달하는 일반 모델과 동등한 성능을 보였습니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "reinforcement",
+          "ko": "강화학습",
+          "sentence": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.",
+          "sentenceKo": "심층 연구(Deep Research) 에이전트를 위한 장기(long-horizon) 강화학습(RL)은 규모 확장(scaling)이 어렵습니다."
+        },
+        {
+          "word": "search",
+          "ko": "검색",
+          "sentence": "Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
+          "sentenceKo": "반복적인 라이브 웹 검색 API 호출은 긴 롤아웃(rollout)을 느리고 비용이 많이 들게 만들며, 개체 중심의 웹 질문을 넘어선 현실적인 태스크를 합성하는 것은 여전히 어렵습니다."
+        },
+        {
+          "word": "environments",
+          "ko": "환경",
+          "sentence": "Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL.",
+          "sentenceKo": "코딩 에이전트를 위한 자동 환경 구축에서 영감을 받아, 저희는 장기 강화학습을 위해 연구 태스크와 시뮬레이션된 검색 환경을 공동 설계하는 프레임워크인 DR-Anything을 소개합니다."
+        },
+        {
+          "word": "construction",
+          "ko": "구축",
+          "sentence": "Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL.",
+          "sentenceKo": "코딩 에이전트를 위한 자동 환경 구축에서 영감을 받아, 저희는 장기 강화학습을 위해 연구 태스크와 시뮬레이션된 검색 환경을 공동 설계하는 프레임워크인 DR-Anything을 소개합니다."
+        },
+        {
+          "word": "collection",
+          "ko": "컬렉션",
+          "sentence": "Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for.",
+          "sentenceKo": "문서 컬렉션과 소수의 시드(seed)가 주어지면, DR-Anything은 심층 연구 에이전트를 사용하여 해당 컬렉션에 기반한 질문과 검증기를 합성하고, 에이전트가 쿼리를 발행할 가능성이 높은 웹페이지들로 로컬 검색 말뭉치(corpus)를 확장합니다."
+        },
+        {
+          "word": "long-horizon",
+          "ko": "장기(long-horizon)",
+          "sentence": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.",
+          "sentenceKo": "심층 연구(Deep Research) 에이전트를 위한 장기(long-horizon) 강화학습(RL)은 규모 확장(scaling)이 어렵습니다."
+        },
+        {
+          "word": "agents",
+          "ko": "에이전트",
+          "sentence": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale.",
+          "sentenceKo": "심층 연구(Deep Research) 에이전트를 위한 장기(long-horizon) 강화학습(RL)은 규모 확장(scaling)이 어렵습니다."
+        },
+        {
+          "word": "entity-centric",
+          "ko": "개체 중심의",
+          "sentence": "Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
+          "sentenceKo": "반복적인 라이브 웹 검색 API 호출은 긴 롤아웃(rollout)을 느리고 비용이 많이 들게 만들며, 개체 중심의 웹 질문을 넘어선 현실적인 태스크를 합성하는 것은 여전히 어렵습니다."
+        },
+        {
+          "word": "synthesize",
+          "ko": "합성하다",
+          "sentence": "Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for.",
+          "sentenceKo": "문서 컬렉션과 소수의 시드(seed)가 주어지면, DR-Anything은 심층 연구 에이전트를 사용하여 해당 컬렉션에 기반한 질문과 검증기를 합성하고, 에이전트가 쿼리를 발행할 가능성이 높은 웹페이지들로 로컬 검색 말뭉치(corpus)를 확장합니다."
+        },
+        {
+          "word": "substantially",
+          "ko": "실질적으로",
+          "sentence": "Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees.",
+          "sentenceKo": "로컬 검색은 롤아웃당 검색 대기 시간을 233배 단축하여, 쿼리당 API 비용 없이 실질적으로 더 높은 학습 처리량(throughput)을 가능하게 합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.02821",
+        "arxiv": "https://arxiv.org/abs/2612.02821",
+        "pdf": "https://arxiv.org/pdf/2612.02821",
+        "github": "https://github.com/allenai/dr-tulu2"
+      },
+      "githubStars": 76,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-04T20:11:31.578Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2612.00750",
       "title": "Agentic Group Evolution For Frontier Scientific Discovery",
@@ -195,7 +376,7 @@
         "Huan-ang Gao"
       ],
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 21,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -349,7 +530,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 78,
+      "githubStars": 93,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -589,7 +770,7 @@
         "Shuicheng Yan"
       ],
       "publishedAt": "2026-11-29T00:00:00.000Z",
-      "upvotes": 11,
+      "upvotes": 12,
       "keywords": [
         "foundation models",
         "agentic robotics",
@@ -1105,7 +1286,7 @@
         "pdf": "https://arxiv.org/pdf/2611.25214",
         "github": "https://github.com/tianyi-lab/EpiCompass"
       },
-      "githubStars": 2,
+      "githubStars": 3,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
@@ -3127,7 +3308,7 @@
         "pdf": "https://arxiv.org/pdf/2611.08922",
         "github": null
       },
-      "githubStars": 39,
+      "githubStars": 40,
       "translatedBy": "gemini",
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
@@ -9928,7 +10109,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 227,
+      "githubStars": 228,
       "translatedBy": "gemini",
       "citations": {
         "count": 6,
