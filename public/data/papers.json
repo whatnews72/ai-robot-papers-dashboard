@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:58:39.511Z",
+  "updatedAt": "2026-12-05T19:44:24.284Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,219 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2610.36592",
+      "title": "LabWorld: Learning Interactive 4D Worlds for Scientific Experimentation",
+      "authors": [
+        "Suozhi Huang",
+        "Kelsey Fu",
+        "Binxu Li",
+        "Luna Lyu",
+        "Lezhi Tan",
+        "Kaize Wu",
+        "Wenbo Lu",
+        "David Smerkous",
+        "Jiahan Li",
+        "Siqi Zhu",
+        "Zhizhou Sha",
+        "Jiacheng Guo",
+        "Zhixuan Liang",
+        "Shilong Liu",
+        "Le Cong",
+        "Mengdi Wang"
+      ],
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "upvotes": 0,
+      "keywords": [
+        "autonomous scientific agents",
+        "Real2Sim",
+        "monocular RGB video",
+        "4D laboratory worlds",
+        "reusable 3D assets",
+        "metric scene",
+        "time-varying object states",
+        "procedure events",
+        "multi-frame observations",
+        "motion reconstruction"
+      ],
+      "categories": [
+        "로봇 조작",
+        "LLM 에이전트"
+      ],
+      "aiSummary": {
+        "en": "LabWorld reconstructs interactive 4D laboratory worlds from monocular RGB video by recovering reusable 3D assets, metric scenes, time-varying object states, and procedure events, enabling explicit editable state for replay and embodied scientific systems.",
+        "ko": "LabWorld는 재사용 가능한 3D 에셋, 미터법 기반 장면, 시간에 따라 변화하는 객체 상태, 절차 이벤트를 복원함으로써 단안 RGB 비디오로부터 상호작용 가능한 4D 실험실 세계를 재구성하며, 재생 및 체화된 과학 시스템을 위한 명시적이고 편집 가능한 상태를 가능하게 합니다."
+      },
+      "abstract": {
+        "en": "Autonomous scientific agents must not only reason about experiments but also interact with the physical environments in which they are executed. Existing laboratory simulators typically rely on manually constructed assets and predefined procedures, while laboratory videos capture real equipment, layouts, and interactions but leave this information implicit in pixels. We introduce LabWorld, an agent-driven Real2Sim framework for reconstructing interactive 4D laboratory worlds from monocular RGB video. LabWorld recovers reusable 3D assets, a metric scene, time-varying object states, and procedure events. Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions. We evaluate LabWorld on real pipetting and vortexing videos collected in our laboratory against general-purpose agentic and dedicated reconstruction baselines. For pipetting, LabWorld achieves a mean Mask IoU of 0.501, exceeding the strongest baseline by 0.033. For vortexing, it achieves a mean Tube-Length-Normalized PCK-AUC of 0.638, exceeding the strongest baseline by 0.035. On five pipetting videos, event-conditioned reconstruction increases the fraction of modeled physical constraints satisfied from 14.3% (5/35) to 100% (35/35). The resulting worlds expose geometry, motion, articulation, and events as explicit, editable state for replay, inspection, and future embodied scientific systems.",
+        "ko": "자율적인(autonomous) 과학 에이전트는 실험에 대해 추론할 뿐만 아니라 실험이 실행되는 물리적 환경과 상호작용해야 합니다. 기존의 실험실 시뮬레이터는 일반적으로 수동으로 구축된 에셋과 미리 정의된 절차에 의존하는 반면, 실험실 비디오는 실제 장비, 배치, 상호작용을 포착하지만 이 정보를 픽셀 속에 암시적으로 남겨둡니다. 저희는 단안 RGB 비디오로부터 상호작용 가능한 4차원(4D) 실험실 세계를 재구성하기 위한 에이전트 기반 Real2Sim 프레임워크인 LabWorld를 소개합니다. LabWorld는 재사용 가능한 3D 에셋, 미터법 기반(metric) 장면, 시간에 따라 변화하는 객체 상태, 그리고 절차 이벤트를 복원합니다. 다중 프레임 관측은 에셋 및 장면 재구성을 위한 상호 보완적 증거를 제공하며, 모션 재구성은 시각적 및 기하학적 관측을 실험실 상호작용의 공간적·시간적 요구사항을 부과하는 이벤트 제약 조건과 결합합니다. 저희는 범용 에이전트 및 전용 재구성 베이스라인과 비교하여, 실험실에서 수집한 실제 피펫팅 및 볼텍싱(vortexing) 비디오를 바탕으로 LabWorld를 평가합니다. 피펫팅의 경우, LabWorld는 0.501의 평균 마스크 IoU(Mask IoU)를 달성하여 가장 강력한 베이스라인을 0.033 초과합니다. 볼텍싱의 경우, 0.638의 평균 튜브 길이 정규화 PCK-AUC(Tube-Length-Normalized PCK-AUC)를 달성하여 가장 강력한 베이스라인을 0.035 초과합니다. 5개의 피펫팅 비디오에서, 이벤트 조건부 재구성은 만족된 물리적 제약 조건의 비율을 14.3%(5/35)에서 100%(35/35)로 증가시킵니다. 결과로 생성된 세계는 재생, 검사, 그리고 미래의 체화된(embodied) 과학 시스템을 위해 지오메트리, 모션, 관절 운동(articulation), 그리고 이벤트를 명시적이고 편집 가능한 상태로 제공합니다."
+      },
+      "sentences": [
+        {
+          "en": "Autonomous scientific agents must not only reason about experiments but also interact with the physical environments in which they are executed.",
+          "ko": "자율적인(autonomous) 과학 에이전트는 실험에 대해 추론할 뿐만 아니라 실험이 실행되는 물리적 환경과 상호작용해야 합니다."
+        },
+        {
+          "en": "Existing laboratory simulators typically rely on manually constructed assets and predefined procedures, while laboratory videos capture real equipment, layouts, and interactions but leave this information implicit in pixels.",
+          "ko": "기존의 실험실 시뮬레이터는 일반적으로 수동으로 구축된 에셋과 미리 정의된 절차에 의존하는 반면, 실험실 비디오는 실제 장비, 배치, 상호작용을 포착하지만 이 정보를 픽셀 속에 암시적으로 남겨둡니다."
+        },
+        {
+          "en": "We introduce LabWorld, an agent-driven Real2Sim framework for reconstructing interactive 4D laboratory worlds from monocular RGB video.",
+          "ko": "저희는 단안 RGB 비디오로부터 상호작용 가능한 4차원(4D) 실험실 세계를 재구성하기 위한 에이전트 기반 Real2Sim 프레임워크인 LabWorld를 소개합니다."
+        },
+        {
+          "en": "LabWorld recovers reusable 3D assets, a metric scene, time-varying object states, and procedure events.",
+          "ko": "LabWorld는 재사용 가능한 3D 에셋, 미터법 기반(metric) 장면, 시간에 따라 변화하는 객체 상태, 그리고 절차 이벤트를 복원합니다."
+        },
+        {
+          "en": "Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions.",
+          "ko": "다중 프레임 관측은 에셋 및 장면 재구성을 위한 상호 보완적 증거를 제공하며, 모션 재구성은 시각적 및 기하학적 관측을 실험실 상호작용의 공간적·시간적 요구사항을 부과하는 이벤트 제약 조건과 결합합니다."
+        },
+        {
+          "en": "We evaluate LabWorld on real pipetting and vortexing videos collected in our laboratory against general-purpose agentic and dedicated reconstruction baselines.",
+          "ko": "저희는 범용 에이전트 및 전용 재구성 베이스라인과 비교하여, 실험실에서 수집한 실제 피펫팅 및 볼텍싱(vortexing) 비디오를 바탕으로 LabWorld를 평가합니다."
+        },
+        {
+          "en": "For pipetting, LabWorld achieves a mean Mask IoU of 0.501, exceeding the strongest baseline by 0.033.",
+          "ko": "피펫팅의 경우, LabWorld는 0.501의 평균 마스크 IoU(Mask IoU)를 달성하여 가장 강력한 베이스라인을 0.033 초과합니다."
+        },
+        {
+          "en": "For vortexing, it achieves a mean Tube-Length-Normalized PCK-AUC of 0.638, exceeding the strongest baseline by 0.035.",
+          "ko": "볼텍싱의 경우, 0.638의 평균 튜브 길이 정규화 PCK-AUC(Tube-Length-Normalized PCK-AUC)를 달성하여 가장 강력한 베이스라인을 0.035 초과합니다."
+        },
+        {
+          "en": "On five pipetting videos, event-conditioned reconstruction increases the fraction of modeled physical constraints satisfied from 14.3% (5/35) to 100% (35/35).",
+          "ko": "5개의 피펫팅 비디오에서, 이벤트 조건부 재구성은 만족된 물리적 제약 조건의 비율을 14.3%(5/35)에서 100%(35/35)로 증가시킵니다."
+        },
+        {
+          "en": "The resulting worlds expose geometry, motion, articulation, and events as explicit, editable state for replay, inspection, and future embodied scientific systems.",
+          "ko": "결과로 생성된 세계는 재생, 검사, 그리고 미래의 체화된(embodied) 과학 시스템을 위해 지오메트리, 모션, 관절 운동(articulation), 그리고 이벤트를 명시적이고 편집 가능한 상태로 제공합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Autonomous scientific agents must not only reason about experiments but also interact with the physical environments in which they are executed.",
+            "ko": "자율적인(autonomous) 과학 에이전트는 실험에 대해 추론할 뿐만 아니라 실험이 실행되는 물리적 환경과 상호작용해야 합니다."
+          },
+          {
+            "en": "Existing laboratory simulators typically rely on manually constructed assets and predefined procedures, while laboratory videos capture real equipment, layouts, and interactions but leave this information implicit in pixels.",
+            "ko": "기존의 실험실 시뮬레이터는 일반적으로 수동으로 구축된 에셋과 미리 정의된 절차에 의존하는 반면, 실험실 비디오는 실제 장비, 배치, 상호작용을 포착하지만 이 정보를 픽셀 속에 암시적으로 남겨둡니다."
+          },
+          {
+            "en": "LabWorld recovers reusable 3D assets, a metric scene, time-varying object states, and procedure events.",
+            "ko": "LabWorld는 재사용 가능한 3D 에셋, 미터법 기반(metric) 장면, 시간에 따라 변화하는 객체 상태, 그리고 절차 이벤트를 복원합니다."
+          },
+          {
+            "en": "Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions.",
+            "ko": "다중 프레임 관측은 에셋 및 장면 재구성을 위한 상호 보완적 증거를 제공하며, 모션 재구성은 시각적 및 기하학적 관측을 실험실 상호작용의 공간적·시간적 요구사항을 부과하는 이벤트 제약 조건과 결합합니다."
+          },
+          {
+            "en": "We evaluate LabWorld on real pipetting and vortexing videos collected in our laboratory against general-purpose agentic and dedicated reconstruction baselines.",
+            "ko": "저희는 범용 에이전트 및 전용 재구성 베이스라인과 비교하여, 실험실에서 수집한 실제 피펫팅 및 볼텍싱(vortexing) 비디오를 바탕으로 LabWorld를 평가합니다."
+          },
+          {
+            "en": "The resulting worlds expose geometry, motion, articulation, and events as explicit, editable state for replay, inspection, and future embodied scientific systems.",
+            "ko": "결과로 생성된 세계는 재생, 검사, 그리고 미래의 체화된(embodied) 과학 시스템을 위해 지오메트리, 모션, 관절 운동(articulation), 그리고 이벤트를 명시적이고 편집 가능한 상태로 제공합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce LabWorld, an agent-driven Real2Sim framework for reconstructing interactive 4D laboratory worlds from monocular RGB video.",
+            "ko": "저희는 단안 RGB 비디오로부터 상호작용 가능한 4차원(4D) 실험실 세계를 재구성하기 위한 에이전트 기반 Real2Sim 프레임워크인 LabWorld를 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "For pipetting, LabWorld achieves a mean Mask IoU of 0.501, exceeding the strongest baseline by 0.033.",
+            "ko": "피펫팅의 경우, LabWorld는 0.501의 평균 마스크 IoU(Mask IoU)를 달성하여 가장 강력한 베이스라인을 0.033 초과합니다."
+          },
+          {
+            "en": "For vortexing, it achieves a mean Tube-Length-Normalized PCK-AUC of 0.638, exceeding the strongest baseline by 0.035.",
+            "ko": "볼텍싱의 경우, 0.638의 평균 튜브 길이 정규화 PCK-AUC(Tube-Length-Normalized PCK-AUC)를 달성하여 가장 강력한 베이스라인을 0.035 초과합니다."
+          },
+          {
+            "en": "On five pipetting videos, event-conditioned reconstruction increases the fraction of modeled physical constraints satisfied from 14.3% (5/35) to 100% (35/35).",
+            "ko": "5개의 피펫팅 비디오에서, 이벤트 조건부 재구성은 만족된 물리적 제약 조건의 비율을 14.3%(5/35)에서 100%(35/35)로 증가시킵니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "reconstruction",
+          "ko": "재구성",
+          "sentence": "Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions.",
+          "sentenceKo": "다중 프레임 관측은 에셋 및 장면 재구성을 위한 상호 보완적 증거를 제공하며, 모션 재구성은 시각적 및 기하학적 관측을 실험실 상호작용의 공간적·시간적 요구사항을 부과하는 이벤트 제약 조건과 결합합니다."
+        },
+        {
+          "word": "laboratory",
+          "ko": "실험실",
+          "sentence": "Existing laboratory simulators typically rely on manually constructed assets and predefined procedures, while laboratory videos capture real equipment, layouts, and interactions but leave this information implicit in pixels.",
+          "sentenceKo": "기존의 실험실 시뮬레이터는 일반적으로 수동으로 구축된 에셋과 미리 정의된 절차에 의존하는 반면, 실험실 비디오는 실제 장비, 배치, 상호작용을 포착하지만 이 정보를 픽셀 속에 암시적으로 남겨둡니다."
+        },
+        {
+          "word": "observations",
+          "ko": "관측",
+          "sentence": "Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions.",
+          "sentenceKo": "다중 프레임 관측은 에셋 및 장면 재구성을 위한 상호 보완적 증거를 제공하며, 모션 재구성은 시각적 및 기하학적 관측을 실험실 상호작용의 공간적·시간적 요구사항을 부과하는 이벤트 제약 조건과 결합합니다."
+        },
+        {
+          "word": "autonomous",
+          "ko": "자율적인",
+          "sentence": "Autonomous scientific agents must not only reason about experiments but also interact with the physical environments in which they are executed.",
+          "sentenceKo": "자율적인(autonomous) 과학 에이전트는 실험에 대해 추론할 뿐만 아니라 실험이 실행되는 물리적 환경과 상호작용해야 합니다."
+        },
+        {
+          "word": "constraints",
+          "ko": "제약 조건",
+          "sentence": "Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions.",
+          "sentenceKo": "다중 프레임 관측은 에셋 및 장면 재구성을 위한 상호 보완적 증거를 제공하며, 모션 재구성은 시각적 및 기하학적 관측을 실험실 상호작용의 공간적·시간적 요구사항을 부과하는 이벤트 제약 조건과 결합합니다."
+        },
+        {
+          "word": "scientific",
+          "ko": "과학의",
+          "sentence": "Autonomous scientific agents must not only reason about experiments but also interact with the physical environments in which they are executed.",
+          "sentenceKo": "자율적인(autonomous) 과학 에이전트는 실험에 대해 추론할 뿐만 아니라 실험이 실행되는 물리적 환경과 상호작용해야 합니다."
+        },
+        {
+          "word": "motion",
+          "ko": "모션",
+          "sentence": "Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions.",
+          "sentenceKo": "다중 프레임 관측은 에셋 및 장면 재구성을 위한 상호 보완적 증거를 제공하며, 모션 재구성은 시각적 및 기하학적 관측을 실험실 상호작용의 공간적·시간적 요구사항을 부과하는 이벤트 제약 조건과 결합합니다."
+        },
+        {
+          "word": "normalized",
+          "ko": "정규화된",
+          "sentence": "For vortexing, it achieves a mean Tube-Length-Normalized PCK-AUC of 0.638, exceeding the strongest baseline by 0.035.",
+          "sentenceKo": "볼텍싱의 경우, 0.638의 평균 튜브 길이 정규화 PCK-AUC(Tube-Length-Normalized PCK-AUC)를 달성하여 가장 강력한 베이스라인을 0.035 초과합니다."
+        },
+        {
+          "word": "monocular",
+          "ko": "단안의",
+          "sentence": "We introduce LabWorld, an agent-driven Real2Sim framework for reconstructing interactive 4D laboratory worlds from monocular RGB video.",
+          "sentenceKo": "저희는 단안 RGB 비디오로부터 상호작용 가능한 4차원(4D) 실험실 세계를 재구성하기 위한 에이전트 기반 Real2Sim 프레임워크인 LabWorld를 소개합니다."
+        },
+        {
+          "word": "procedure",
+          "ko": "절차",
+          "sentence": "LabWorld recovers reusable 3D assets, a metric scene, time-varying object states, and procedure events.",
+          "sentenceKo": "LabWorld는 재사용 가능한 3D 에셋, 미터법 기반(metric) 장면, 시간에 따라 변화하는 객체 상태, 그리고 절차 이벤트를 복원합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2610.36592",
+        "arxiv": "https://arxiv.org/abs/2610.36592",
+        "pdf": "https://arxiv.org/pdf/2610.36592",
+        "github": null
+      },
+      "githubStars": null,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-05T19:44:24.284Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2612.04936",
       "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
@@ -24,7 +237,7 @@
         "Xu Chen"
       ],
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 2,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -214,7 +427,7 @@
         "Akari Asai"
       ],
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "upvotes": 25,
+      "upvotes": 26,
       "keywords": [],
       "categories": [
         "AI 과학자"
@@ -369,7 +582,7 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 78,
+      "githubStars": 80,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
@@ -388,7 +601,7 @@
         "Yiyu Shi"
       ],
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "upvotes": 17,
+      "upvotes": 18,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -715,7 +928,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 98,
+      "githubStars": 102,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -890,7 +1103,7 @@
         "pdf": "https://arxiv.org/pdf/2611.03617",
         "github": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms"
       },
-      "githubStars": 4,
+      "githubStars": 5,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -9905,7 +10118,7 @@
         "pdf": "https://arxiv.org/pdf/2610.28578",
         "github": "https://github.com/InternScience/Agents-A1"
       },
-      "githubStars": 610,
+      "githubStars": 609,
       "translatedBy": "gemini",
       "citations": {
         "count": 1,
@@ -10294,7 +10507,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 228,
+      "githubStars": 229,
       "translatedBy": "gemini",
       "citations": {
         "count": 7,
