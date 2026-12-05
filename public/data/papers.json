@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:11:31.578Z",
+  "updatedAt": "2026-12-05T06:58:39.511Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,191 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.04936",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "authors": [
+        "Xiaohe Bo",
+        "Ruifeng Hu",
+        "Jianxun Lian",
+        "Haotian Li",
+        "Ji Zhu",
+        "Hao Liao",
+        "Xu Chen"
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "upvotes": 0,
+      "keywords": [],
+      "categories": [
+        "AI 과학자",
+        "LLM 에이전트"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+        "ko": "자율 연구(autonomous research)는 과학적 발견과 AI 연구 개발을 가속화하는 데 있어 유망한 진전을 보이며 점점 더 큰 관심을 받고 있습니다. 그러나 현재의 시스템은 국소적 탐색(local exploration)에 정체되거나 환각(hallucinated) 또는 불충분하게 검증된 결과를 생성할 수 있습니다. 또한 이들의 확장되는 연구 궤적은 연구자가 진척도를 평가하고, 증거를 면밀히 검토하며, 효과적으로 개입하는 것을 어렵게 만듭니다. 이러한 과제를 해결하기 위해, 저희는 신뢰할 수 있는 자율 연구(Trustworthy Auto-Research)를 위한 세 가지 핵심 원칙, 즉 자기 개선(Self-Improvement), 감사 가능성(Auditability), 그리고 인간 주체성(Human Agency)을 제안합니다. 이러한 원칙에 따라, 저희는 자율적 탐색과 효과적이고 간헐적인 인간의 참여를 결합한 AI 연구 에이전트인 '코패니언(Copanion)'을 소개합니다. Copanion은 경험 기반 방법론 발전, 구조화된 증거 계약(structured evidence contracts), 대화형 생성형 UI 보고서(Generative-UI Reports)를 능동적 및 반응적 인간 조율(steering) 및 예산 인식 실행과 함께 통합합니다. 개방형 과학 연구, ML 엔지니어링, LLM 사후 학습(post-training) 작업 전반에서, Copanion은 가장 강력한 베이스라인 대비 논문 심사 점수를 7.0% 향상시키고, 인간이 설계한 SOTA 및 Codex 개발 방법론을 능가하는 추천 모델을 개발하며, 사후 학습에서 Codex보다 25% 더 높은 추론 정확도를 달성합니다. 증거 감사에 따르면 최고의 베이스라인에 비해 주장당 파일 읽기 횟수가 51.7% 적으면서도 아티팩트 완전성이 더 높았으며, 사례 연구는 인간의 조율이 목표 표류(goal drift)를 바로잡고 정체된 탐색을 갱신하는 방법을 보여줍니다. Copanion은 지속적인 과학적 진보와 감사 가능한 증거, 그리고 인간 주체성을 결합하여 신뢰할 수 있는 자율 연구를 위한 실용적인 기반을 제공합니다."
+      },
+      "sentences": [
+        {
+          "en": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
+          "ko": "자율 연구(autonomous research)는 과학적 발견과 AI 연구 개발을 가속화하는 데 있어 유망한 진전을 보이며 점점 더 큰 관심을 받고 있습니다."
+        },
+        {
+          "en": "However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings.",
+          "ko": "그러나 현재의 시스템은 국소적 탐색(local exploration)에 정체되거나 환각(hallucinated) 또는 불충분하게 검증된 결과를 생성할 수 있습니다."
+        },
+        {
+          "en": "Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively.",
+          "ko": "또한 이들의 확장되는 연구 궤적은 연구자가 진척도를 평가하고, 증거를 면밀히 검토하며, 효과적으로 개입하는 것을 어렵게 만듭니다."
+        },
+        {
+          "en": "To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency.",
+          "ko": "이러한 과제를 해결하기 위해, 저희는 신뢰할 수 있는 자율 연구(Trustworthy Auto-Research)를 위한 세 가지 핵심 원칙, 즉 자기 개선(Self-Improvement), 감사 가능성(Auditability), 그리고 인간 주체성(Human Agency)을 제안합니다."
+        },
+        {
+          "en": "Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation.",
+          "ko": "이러한 원칙에 따라, 저희는 자율적 탐색과 효과적이고 간헐적인 인간의 참여를 결합한 AI 연구 에이전트인 '코패니언(Copanion)'을 소개합니다."
+        },
+        {
+          "en": "Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution.",
+          "ko": "Copanion은 경험 기반 방법론 발전, 구조화된 증거 계약(structured evidence contracts), 대화형 생성형 UI 보고서(Generative-UI Reports)를 능동적 및 반응적 인간 조율(steering) 및 예산 인식 실행과 함께 통합합니다."
+        },
+        {
+          "en": "Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training.",
+          "ko": "개방형 과학 연구, ML 엔지니어링, LLM 사후 학습(post-training) 작업 전반에서, Copanion은 가장 강력한 베이스라인 대비 논문 심사 점수를 7.0% 향상시키고, 인간이 설계한 SOTA 및 Codex 개발 방법론을 능가하는 추천 모델을 개발하며, 사후 학습에서 Codex보다 25% 더 높은 추론 정확도를 달성합니다."
+        },
+        {
+          "en": "Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration.",
+          "ko": "증거 감사에 따르면 최고의 베이스라인에 비해 주장당 파일 읽기 횟수가 51.7% 적으면서도 아티팩트 완전성이 더 높았으며, 사례 연구는 인간의 조율이 목표 표류(goal drift)를 바로잡고 정체된 탐색을 갱신하는 방법을 보여줍니다."
+        },
+        {
+          "en": "Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+          "ko": "Copanion은 지속적인 과학적 진보와 감사 가능한 증거, 그리고 인간 주체성을 결합하여 신뢰할 수 있는 자율 연구를 위한 실용적인 기반을 제공합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
+            "ko": "자율 연구(autonomous research)는 과학적 발견과 AI 연구 개발을 가속화하는 데 있어 유망한 진전을 보이며 점점 더 큰 관심을 받고 있습니다."
+          },
+          {
+            "en": "However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings.",
+            "ko": "그러나 현재의 시스템은 국소적 탐색(local exploration)에 정체되거나 환각(hallucinated) 또는 불충분하게 검증된 결과를 생성할 수 있습니다."
+          },
+          {
+            "en": "Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively.",
+            "ko": "또한 이들의 확장되는 연구 궤적은 연구자가 진척도를 평가하고, 증거를 면밀히 검토하며, 효과적으로 개입하는 것을 어렵게 만듭니다."
+          },
+          {
+            "en": "Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+            "ko": "Copanion은 지속적인 과학적 진보와 감사 가능한 증거, 그리고 인간 주체성을 결합하여 신뢰할 수 있는 자율 연구를 위한 실용적인 기반을 제공합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency.",
+            "ko": "이러한 과제를 해결하기 위해, 저희는 신뢰할 수 있는 자율 연구(Trustworthy Auto-Research)를 위한 세 가지 핵심 원칙, 즉 자기 개선(Self-Improvement), 감사 가능성(Auditability), 그리고 인간 주체성(Human Agency)을 제안합니다."
+          },
+          {
+            "en": "Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation.",
+            "ko": "이러한 원칙에 따라, 저희는 자율적 탐색과 효과적이고 간헐적인 인간의 참여를 결합한 AI 연구 에이전트인 '코패니언(Copanion)'을 소개합니다."
+          },
+          {
+            "en": "Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution.",
+            "ko": "Copanion은 경험 기반 방법론 발전, 구조화된 증거 계약(structured evidence contracts), 대화형 생성형 UI 보고서(Generative-UI Reports)를 능동적 및 반응적 인간 조율(steering) 및 예산 인식 실행과 함께 통합합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training.",
+            "ko": "개방형 과학 연구, ML 엔지니어링, LLM 사후 학습(post-training) 작업 전반에서, Copanion은 가장 강력한 베이스라인 대비 논문 심사 점수를 7.0% 향상시키고, 인간이 설계한 SOTA 및 Codex 개발 방법론을 능가하는 추천 모델을 개발하며, 사후 학습에서 Codex보다 25% 더 높은 추론 정확도를 달성합니다."
+          },
+          {
+            "en": "Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration.",
+            "ko": "증거 감사에 따르면 최고의 베이스라인에 비해 주장당 파일 읽기 횟수가 51.7% 적으면서도 아티팩트 완전성이 더 높았으며, 사례 연구는 인간의 조율이 목표 표류(goal drift)를 바로잡고 정체된 탐색을 갱신하는 방법을 보여줍니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "exploration",
+          "ko": "탐색",
+          "sentence": "However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings.",
+          "sentenceKo": "그러나 현재의 시스템은 국소적 탐색(local exploration)에 정체되거나 환각(hallucinated) 또는 불충분하게 검증된 결과를 생성할 수 있습니다."
+        },
+        {
+          "word": "autonomous",
+          "ko": "자율적인",
+          "sentence": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
+          "sentenceKo": "자율 연구(autonomous research)는 과학적 발견과 AI 연구 개발을 가속화하는 데 있어 유망한 진전을 보이며 점점 더 큰 관심을 받고 있습니다."
+        },
+        {
+          "word": "evidence",
+          "ko": "증거",
+          "sentence": "Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively.",
+          "sentenceKo": "또한 이들의 확장되는 연구 궤적은 연구자가 진척도를 평가하고, 증거를 면밀히 검토하며, 효과적으로 개입하는 것을 어렵게 만듭니다."
+        },
+        {
+          "word": "participation",
+          "ko": "참여",
+          "sentence": "Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation.",
+          "sentenceKo": "이러한 원칙에 따라, 저희는 자율적 탐색과 효과적이고 간헐적인 인간의 참여를 결합한 AI 연구 에이전트인 '코패니언(Copanion)'을 소개합니다."
+        },
+        {
+          "word": "auditability",
+          "ko": "감사 가능성",
+          "sentence": "To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency.",
+          "sentenceKo": "이러한 과제를 해결하기 위해, 저희는 신뢰할 수 있는 자율 연구(Trustworthy Auto-Research)를 위한 세 가지 핵심 원칙, 즉 자기 개선(Self-Improvement), 감사 가능성(Auditability), 그리고 인간 주체성(Human Agency)을 제안합니다."
+        },
+        {
+          "word": "post-training",
+          "ko": "사후 학습",
+          "sentence": "Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training.",
+          "sentenceKo": "개방형 과학 연구, ML 엔지니어링, LLM 사후 학습(post-training) 작업 전반에서, Copanion은 가장 강력한 베이스라인 대비 논문 심사 점수를 7.0% 향상시키고, 인간이 설계한 SOTA 및 Codex 개발 방법론을 능가하는 추천 모델을 개발하며, 사후 학습에서 Codex보다 25% 더 높은 추론 정확도를 달성합니다."
+        },
+        {
+          "word": "scientific",
+          "ko": "과학적",
+          "sentence": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
+          "sentenceKo": "자율 연구(autonomous research)는 과학적 발견과 AI 연구 개발을 가속화하는 데 있어 유망한 진전을 보이며 점점 더 큰 관심을 받고 있습니다."
+        },
+        {
+          "word": "development",
+          "ko": "개발",
+          "sentence": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
+          "sentenceKo": "자율 연구(autonomous research)는 과학적 발견과 AI 연구 개발을 가속화하는 데 있어 유망한 진전을 보이며 점점 더 큰 관심을 받고 있습니다."
+        },
+        {
+          "word": "improvement",
+          "ko": "개선",
+          "sentence": "To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency.",
+          "sentenceKo": "이러한 과제를 해결하기 위해, 저희는 신뢰할 수 있는 자율 연구(Trustworthy Auto-Research)를 위한 세 가지 핵심 원칙, 즉 자기 개선(Self-Improvement), 감사 가능성(Auditability), 그리고 인간 주체성(Human Agency)을 제안합니다."
+        },
+        {
+          "word": "copanion",
+          "ko": "코패니언",
+          "sentence": "Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation.",
+          "sentenceKo": "이러한 원칙에 따라, 저희는 자율적 탐색과 효과적이고 간헐적인 인간의 참여를 결합한 AI 연구 에이전트인 '코패니언(Copanion)'을 소개합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.04936",
+        "arxiv": "https://arxiv.org/abs/2612.04936",
+        "pdf": "https://arxiv.org/pdf/2612.04936",
+        "github": null
+      },
+      "githubStars": null,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-05T06:58:39.511Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2612.02821",
       "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
@@ -29,7 +214,7 @@
         "Akari Asai"
       ],
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "upvotes": 21,
+      "upvotes": 25,
       "keywords": [],
       "categories": [
         "AI 과학자"
@@ -184,7 +369,7 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 76,
+      "githubStars": 78,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
@@ -530,7 +715,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 93,
+      "githubStars": 98,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -2255,7 +2440,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 1,
+        "count": 2,
         "source": "Semantic Scholar"
       }
     },
@@ -3877,7 +4062,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -10112,7 +10297,7 @@
       "githubStars": 228,
       "translatedBy": "gemini",
       "citations": {
-        "count": 6,
+        "count": 7,
         "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
