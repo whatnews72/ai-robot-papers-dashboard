@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:20:00.380Z",
+  "updatedAt": "2026-12-08T01:03:28.905Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -237,7 +237,7 @@
         "Xu Chen"
       ],
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "upvotes": 24,
+      "upvotes": 26,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -582,7 +582,7 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 92,
+      "githubStars": 97,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
@@ -743,7 +743,7 @@
         "pdf": "https://arxiv.org/pdf/2612.00750",
         "github": "https://github.com/xingsixue123/Group-Evolution"
       },
-      "githubStars": 7,
+      "githubStars": 8,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
@@ -774,7 +774,7 @@
         "Huan-ang Gao"
       ],
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "upvotes": 22,
+      "upvotes": 17,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -928,7 +928,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 109,
+      "githubStars": 111,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -1326,7 +1326,7 @@
         "pdf": "https://arxiv.org/pdf/2611.39431",
         "github": "https://github.com/RoboAgentLab/awesome-agentic-robotics"
       },
-      "githubStars": 20,
+      "githubStars": 21,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
@@ -1912,7 +1912,7 @@
         "Weihao Xuan"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 37,
+      "upvotes": 36,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -2100,7 +2100,7 @@
         "Simon See"
       ],
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 13,
       "keywords": [
         "autoresearch agents",
         "harness design",
@@ -2653,7 +2653,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 2,
+        "count": 3,
         "source": "Semantic Scholar"
       }
     },
@@ -9252,7 +9252,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 3,
+        "count": 4,
         "source": "Semantic Scholar"
       }
     },
@@ -10507,10 +10507,10 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 232,
+      "githubStars": 237,
       "translatedBy": "gemini",
       "citations": {
-        "count": 8,
+        "count": 9,
         "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
