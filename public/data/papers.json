@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:54:15.818Z",
+  "updatedAt": "2026-12-09T10:39:24.898Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,187 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.10395",
+      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "authors": [
+        "Jianbiao He",
+        "Dawei Wang",
+        "Ruofeng Yang",
+        "Haoyuan Hu",
+        "Mengru Wang",
+        "Haifeng Bai",
+        "Lei Yang",
+        "Linyi Yang"
+      ],
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "upvotes": 1,
+      "keywords": [],
+      "categories": [
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs. Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores. Where scores were comparable, the leading framework varied by task and model. An audit of one run uncovered an unsupported sensitivity claim and a change to the final estimator with no recorded retest. Separate measurement audits found that trajectory metrics were sensitive to logging choices and that agreement between two judges varied by process dimension. Code and benchmark results are available in the GitHub repository and on the live leaderboard.",
+        "ko": "AutoResearch Arena는 각 에이전트 프레임워크의 고유한 워크플로를 보존하는 공유 태스크 명세와 어댑터를 사용하여 엔드투엔드(end-to-end) 컴퓨팅 연구를 벤치마킹합니다. 고정된 베이스라인에 크게 의존하는 기존 평가와 달리, 당사의 벤치마크 스위트는 4개의 제로베이스(from-scratch) 태스크와 PPO 스타터 코드가 포함된 1개의 태스크를 포함하며, 각 프레임워크의 고유한 워크플로를 보존합니다. 이 벤치마크는 최종 결과물(final-artifact) 점수, 기록된 측정값의 궤적(trajectories), 그리고 계획, 실험 추적(experiment traces), 보고서, 실행 로그를 기반으로 한 6차원(six-dimensional) 프로세스 평가를 보고합니다. 7개의 프레임워크와 4개의 모델 구성에 걸쳐, 140개의 평가 조건 중 125개가 유효한 태스크 점수를 산출했습니다. 점수가 비교 가능한 경우, 선두 프레임워크는 태스크와 모델에 따라 달랐습니다. 한 번의 실행에 대한 감사 결과, 근거 없는 민감도 주장과 재테스트 기록이 없는 최종 추정기 변경 사항이 발견되었습니다. 별도의 측정 감사에 따르면, 궤적 지표는 로깅 선택에 민감하며 두 평가자 간의 일치도는 프로세스 차원에 따라 다른 것으로 나타났습니다. 코드와 벤치마크 결과는 GitHub 저장소와 실시간 리더보드에서 확인할 수 있습니다."
+      },
+      "sentences": [
+        {
+          "en": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow.",
+          "ko": "AutoResearch Arena는 각 에이전트 프레임워크의 고유한 워크플로를 보존하는 공유 태스크 명세와 어댑터를 사용하여 엔드투엔드(end-to-end) 컴퓨팅 연구를 벤치마킹합니다."
+        },
+        {
+          "en": "Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow.",
+          "ko": "고정된 베이스라인에 크게 의존하는 기존 평가와 달리, 당사의 벤치마크 스위트는 4개의 제로베이스(from-scratch) 태스크와 PPO 스타터 코드가 포함된 1개의 태스크를 포함하며, 각 프레임워크의 고유한 워크플로를 보존합니다."
+        },
+        {
+          "en": "The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs.",
+          "ko": "이 벤치마크는 최종 결과물(final-artifact) 점수, 기록된 측정값의 궤적(trajectories), 그리고 계획, 실험 추적(experiment traces), 보고서, 실행 로그를 기반으로 한 6차원(six-dimensional) 프로세스 평가를 보고합니다."
+        },
+        {
+          "en": "Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores.",
+          "ko": "7개의 프레임워크와 4개의 모델 구성에 걸쳐, 140개의 평가 조건 중 125개가 유효한 태스크 점수를 산출했습니다."
+        },
+        {
+          "en": "Where scores were comparable, the leading framework varied by task and model.",
+          "ko": "점수가 비교 가능한 경우, 선두 프레임워크는 태스크와 모델에 따라 달랐습니다."
+        },
+        {
+          "en": "An audit of one run uncovered an unsupported sensitivity claim and a change to the final estimator with no recorded retest.",
+          "ko": "한 번의 실행에 대한 감사 결과, 근거 없는 민감도 주장과 재테스트 기록이 없는 최종 추정기 변경 사항이 발견되었습니다."
+        },
+        {
+          "en": "Separate measurement audits found that trajectory metrics were sensitive to logging choices and that agreement between two judges varied by process dimension.",
+          "ko": "별도의 측정 감사에 따르면, 궤적 지표는 로깅 선택에 민감하며 두 평가자 간의 일치도는 프로세스 차원에 따라 다른 것으로 나타났습니다."
+        },
+        {
+          "en": "Code and benchmark results are available in the GitHub repository and on the live leaderboard.",
+          "ko": "코드와 벤치마크 결과는 GitHub 저장소와 실시간 리더보드에서 확인할 수 있습니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs.",
+            "ko": "이 벤치마크는 최종 결과물(final-artifact) 점수, 기록된 측정값의 궤적(trajectories), 그리고 계획, 실험 추적(experiment traces), 보고서, 실행 로그를 기반으로 한 6차원(six-dimensional) 프로세스 평가를 보고합니다."
+          },
+          {
+            "en": "An audit of one run uncovered an unsupported sensitivity claim and a change to the final estimator with no recorded retest.",
+            "ko": "한 번의 실행에 대한 감사 결과, 근거 없는 민감도 주장과 재테스트 기록이 없는 최종 추정기 변경 사항이 발견되었습니다."
+          },
+          {
+            "en": "Separate measurement audits found that trajectory metrics were sensitive to logging choices and that agreement between two judges varied by process dimension.",
+            "ko": "별도의 측정 감사에 따르면, 궤적 지표는 로깅 선택에 민감하며 두 평가자 간의 일치도는 프로세스 차원에 따라 다른 것으로 나타났습니다."
+          },
+          {
+            "en": "Code and benchmark results are available in the GitHub repository and on the live leaderboard.",
+            "ko": "코드와 벤치마크 결과는 GitHub 저장소와 실시간 리더보드에서 확인할 수 있습니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow.",
+            "ko": "AutoResearch Arena는 각 에이전트 프레임워크의 고유한 워크플로를 보존하는 공유 태스크 명세와 어댑터를 사용하여 엔드투엔드(end-to-end) 컴퓨팅 연구를 벤치마킹합니다."
+          },
+          {
+            "en": "Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow.",
+            "ko": "고정된 베이스라인에 크게 의존하는 기존 평가와 달리, 당사의 벤치마크 스위트는 4개의 제로베이스(from-scratch) 태스크와 PPO 스타터 코드가 포함된 1개의 태스크를 포함하며, 각 프레임워크의 고유한 워크플로를 보존합니다."
+          },
+          {
+            "en": "Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores.",
+            "ko": "7개의 프레임워크와 4개의 모델 구성에 걸쳐, 140개의 평가 조건 중 125개가 유효한 태스크 점수를 산출했습니다."
+          },
+          {
+            "en": "Where scores were comparable, the leading framework varied by task and model.",
+            "ko": "점수가 비교 가능한 경우, 선두 프레임워크는 태스크와 모델에 따라 달랐습니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Code and benchmark results are available in the GitHub repository and on the live leaderboard.",
+            "ko": "코드와 벤치마크 결과는 GitHub 저장소와 실시간 리더보드에서 확인할 수 있습니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "sensitivity",
+          "ko": "민감도",
+          "sentence": "An audit of one run uncovered an unsupported sensitivity claim and a change to the final estimator with no recorded retest.",
+          "sentenceKo": "한 번의 실행에 대한 감사 결과, 근거 없는 민감도 주장과 재테스트 기록이 없는 최종 추정기 변경 사항이 발견되었습니다."
+        },
+        {
+          "word": "measurement",
+          "ko": "측정",
+          "sentence": "Separate measurement audits found that trajectory metrics were sensitive to logging choices and that agreement between two judges varied by process dimension.",
+          "sentenceKo": "별도의 측정 감사에 따르면, 궤적 지표는 로깅 선택에 민감하며 두 평가자 간의 일치도는 프로세스 차원에 따라 다른 것으로 나타났습니다."
+        },
+        {
+          "word": "computational",
+          "ko": "컴퓨팅의",
+          "sentence": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow.",
+          "sentenceKo": "AutoResearch Arena는 각 에이전트 프레임워크의 고유한 워크플로를 보존하는 공유 태스크 명세와 어댑터를 사용하여 엔드투엔드(end-to-end) 컴퓨팅 연구를 벤치마킹합니다."
+        },
+        {
+          "word": "specifications",
+          "ko": "명세",
+          "sentence": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow.",
+          "sentenceKo": "AutoResearch Arena는 각 에이전트 프레임워크의 고유한 워크플로를 보존하는 공유 태스크 명세와 어댑터를 사용하여 엔드투엔드(end-to-end) 컴퓨팅 연구를 벤치마킹합니다."
+        },
+        {
+          "word": "framework",
+          "ko": "프레임워크",
+          "sentence": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow.",
+          "sentenceKo": "AutoResearch Arena는 각 에이전트 프레임워크의 고유한 워크플로를 보존하는 공유 태스크 명세와 어댑터를 사용하여 엔드투엔드(end-to-end) 컴퓨팅 연구를 벤치마킹합니다."
+        },
+        {
+          "word": "final-artifact",
+          "ko": "최종 결과물",
+          "sentence": "The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs.",
+          "sentenceKo": "이 벤치마크는 최종 결과물(final-artifact) 점수, 기록된 측정값의 궤적(trajectories), 그리고 계획, 실험 추적(experiment traces), 보고서, 실행 로그를 기반으로 한 6차원(six-dimensional) 프로세스 평가를 보고합니다."
+        },
+        {
+          "word": "six-dimensional",
+          "ko": "6차원의",
+          "sentence": "The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs.",
+          "sentenceKo": "이 벤치마크는 최종 결과물(final-artifact) 점수, 기록된 측정값의 궤적(trajectories), 그리고 계획, 실험 추적(experiment traces), 보고서, 실행 로그를 기반으로 한 6차원(six-dimensional) 프로세스 평가를 보고합니다."
+        },
+        {
+          "word": "experiment",
+          "ko": "실험",
+          "sentence": "The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs.",
+          "sentenceKo": "이 벤치마크는 최종 결과물(final-artifact) 점수, 기록된 측정값의 궤적(trajectories), 그리고 계획, 실험 추적(experiment traces), 보고서, 실행 로그를 기반으로 한 6차원(six-dimensional) 프로세스 평가를 보고합니다."
+        },
+        {
+          "word": "configurations",
+          "ko": "구성",
+          "sentence": "Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores.",
+          "sentenceKo": "7개의 프레임워크와 4개의 모델 구성에 걸쳐, 140개의 평가 조건 중 125개가 유효한 태스크 점수를 산출했습니다."
+        },
+        {
+          "word": "evaluation",
+          "ko": "평가",
+          "sentence": "Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores.",
+          "sentenceKo": "7개의 프레임워크와 4개의 모델 구성에 걸쳐, 140개의 평가 조건 중 125개가 유효한 태스크 점수를 산출했습니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.10395",
+        "arxiv": "https://arxiv.org/abs/2612.10395",
+        "pdf": "https://arxiv.org/pdf/2612.10395",
+        "github": "https://github.com/agentos-openlab/researchclaweval-arena"
+      },
+      "githubStars": 2,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-09T10:39:24.898Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2610.36592",
       "title": "LabWorld: Learning Interactive 4D Worlds for Scientific Experimentation",
@@ -427,7 +608,7 @@
         "Akari Asai"
       ],
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "upvotes": 32,
+      "upvotes": 33,
       "keywords": [],
       "categories": [
         "AI 과학자"
@@ -582,7 +763,7 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 99,
+      "githubStars": 101,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
@@ -743,7 +924,7 @@
         "pdf": "https://arxiv.org/pdf/2612.00750",
         "github": "https://github.com/xingsixue123/Group-Evolution"
       },
-      "githubStars": 8,
+      "githubStars": 9,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
@@ -774,7 +955,7 @@
         "Huan-ang Gao"
       ],
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "upvotes": 17,
+      "upvotes": 18,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -928,7 +1109,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 111,
+      "githubStars": 112,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -1326,7 +1507,7 @@
         "pdf": "https://arxiv.org/pdf/2611.39431",
         "github": "https://github.com/RoboAgentLab/awesome-agentic-robotics"
       },
-      "githubStars": 21,
+      "githubStars": 22,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
@@ -3214,7 +3395,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -5075,7 +5256,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 1,
+        "count": 2,
         "source": "Semantic Scholar"
       }
     },
@@ -7142,7 +7323,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -10507,7 +10688,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 239,
+      "githubStars": 240,
       "translatedBy": "gemini",
       "citations": {
         "count": 9,
