@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:04:43.514Z",
+  "updatedAt": "2026-12-10T13:55:18.821Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,193 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.13082",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "authors": [
+        "Hongjin Qian",
+        "Jingsong Gao",
+        "Lei Xiong",
+        "Yuyang Hu",
+        "Guanting Dong",
+        "Yutao Zhu",
+        "Zhicheng Dou",
+        "Zheng Liu"
+      ],
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "upvotes": 41,
+      "keywords": [
+        "large language models",
+        "LLM agents",
+        "reasoning",
+        "agentic capabilities",
+        "closed-weight LLMs",
+        "open-weight LLMs",
+        "LLM judge",
+        "open-weight models"
+      ],
+      "categories": [
+        "LLM 에이전트",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "An interactive benchmark simulates tabletop optics with realistic imperfections to test whether large language model agents can perform laboratory experiments, revealing that even top models solve only about half of tasks under strict calibration and fail on complex setups.",
+        "ko": "대형 언어 모델 에이전트가 실험실 실험을 수행할 수 있는지 테스트하기 위해 현실적인 불완전성을 가진 탁상용 광학계를 시뮬레이션하는 대화형 벤치마크는, 최고 모델조차도 엄격한 보정 하에서 작업의 약 절반만 해결하고 복잡한 설정에서는 실패한다는 것을 보여줍니다."
+      },
+      "abstract": {
+        "en": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage. Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge. Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances. We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement. Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+        "ko": "추론 및 에이전트 능력의 급격한 발전은 대형 언어 모델(LLM)을 과학의 최전선으로 밀어붙이고 있으며, Navier-Stokes 및 Riemann 가설과 같은 밀레니엄 문제에 대한 AI 기반 해결책이라는 주장까지 촉발하고 있습니다. 그러나 실험 과학에서 건전한 논증만으로는 충분하지 않습니다. 해답은 유한한 예산 하에서 노이즈가 많고 불완전한 장비를 통해 벤치 위에서 얻어져야 하며, 진실을 포괄하는 오차 범한과 함께 보고되어야 합니다. 평가를 추론에서 직접 실험으로 확장하기 위해, 우리는 LLM 에이전트가 실험실 실험을 수행할 수 있는지 테스트하는 대화형 벤치마크인 OpticsLab을 소개합니다. OpticsLab은 기하학적 경로 설정, 파동 전파, 빛-물질 상호작용 및 검출을 다루는 빠른 4계층 순방향 물리 엔진을 통해 탁상용 광학계를 시뮬레이션하는 동시에, 제작 공차, 마운트 오프셋, 액추에이터 백래시, 열 표류, 검출기 노이즈, 비가역적 광학 손상이라는 6가지 클래스의 실제 불완전성을 주입합니다. 출판된 실험, 모노그래프, 계측 표준을 바탕으로 한 20개의 실험실 주제에 걸쳐, 이 벤치마크는 검증 가능한 정답(ground truth)으로 직접 작용하는 숨겨진 물리적 상태 하에서 절차적으로 작업을 인스턴스화하여 LLM 평가자 없이도 결정론적 채점을 가능하게 합니다. 광학 전문가가 검토한 전문가 프로토콜은 각 주제 인스턴스의 92~100%를 해결합니다. 우리는 실제 실험실 데이터를 통해 시뮬레이터를 추가로 검증합니다. 하나의 측정값으로 보정된 시뮬레이터는 따로 보관된 두 번째 측정값을 정확하게 예측합니다. 18개의 폐쇄형 및 개방형 가중치 LLM을 평가한 결과, 실험실 실험 실행은 아직 해결과는 거리가 멀다는 것을 보여줍니다. 우리가 평가한 최고의 성능을 가진 모델인 Claude Opus-5.5조차도 엄격한 보정 하에서 작업의 약 절반만 통과하며, 가장 어려운 주제에서 처음부터 복잡한 설정을 조립할 때는 0점을 기록했고, 더 작은 개방형 가중치 모델들은 거의 성공하지 못했습니다."
+      },
+      "sentences": [
+        {
+          "en": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis.",
+          "ko": "추론 및 에이전트 능력의 급격한 발전은 대형 언어 모델(LLM)을 과학의 최전선으로 밀어붙이고 있으며, Navier-Stokes 및 Riemann 가설과 같은 밀레니엄 문제에 대한 AI 기반 해결책이라는 주장까지 촉발하고 있습니다."
+        },
+        {
+          "en": "Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth.",
+          "ko": "그러나 실험 과학에서 건전한 논증만으로는 충분하지 않습니다. 해답은 유한한 예산 하에서 노이즈가 많고 불완전한 장비를 통해 벤치 위에서 얻어져야 하며, 진실을 포괄하는 오차 범한과 함께 보고되어야 합니다."
+        },
+        {
+          "en": "Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments.",
+          "ko": "평가를 추론에서 직접 실험으로 확장하기 위해, 우리는 LLM 에이전트가 실험실 실험을 수행할 수 있는지 테스트하는 대화형 벤치마크인 OpticsLab을 소개합니다."
+        },
+        {
+          "en": "OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage.",
+          "ko": "OpticsLab은 기하학적 경로 설정, 파동 전파, 빛-물질 상호작용 및 검출을 다루는 빠른 4계층 순방향 물리 엔진을 통해 탁상용 광학계를 시뮬레이션하는 동시에, 제작 공차, 마운트 오프셋, 액추에이터 백래시, 열 표류, 검출기 노이즈, 비가역적 광학 손상이라는 6가지 클래스의 실제 불완전성을 주입합니다."
+        },
+        {
+          "en": "Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge.",
+          "ko": "출판된 실험, 모노그래프, 계측 표준을 바탕으로 한 20개의 실험실 주제에 걸쳐, 이 벤치마크는 검증 가능한 정답(ground truth)으로 직접 작용하는 숨겨진 물리적 상태 하에서 절차적으로 작업을 인스턴스화하여 LLM 평가자 없이도 결정론적 채점을 가능하게 합니다."
+        },
+        {
+          "en": "Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances.",
+          "ko": "광학 전문가가 검토한 전문가 프로토콜은 각 주제 인스턴스의 92~100%를 해결합니다."
+        },
+        {
+          "en": "We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement.",
+          "ko": "우리는 실제 실험실 데이터를 통해 시뮬레이터를 추가로 검증합니다. 하나의 측정값으로 보정된 시뮬레이터는 따로 보관된 두 번째 측정값을 정확하게 예측합니다."
+        },
+        {
+          "en": "Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+          "ko": "18개의 폐쇄형 및 개방형 가중치 LLM을 평가한 결과, 실험실 실험 실행은 아직 해결과는 거리가 멀다는 것을 보여줍니다. 우리가 평가한 최고의 성능을 가진 모델인 Claude Opus-5.5조차도 엄격한 보정 하에서 작업의 약 절반만 통과하며, 가장 어려운 주제에서 처음부터 복잡한 설정을 조립할 때는 0점을 기록했고, 더 작은 개방형 가중치 모델들은 거의 성공하지 못했습니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis.",
+            "ko": "추론 및 에이전트 능력의 급격한 발전은 대형 언어 모델(LLM)을 과학의 최전선으로 밀어붙이고 있으며, Navier-Stokes 및 Riemann 가설과 같은 밀레니엄 문제에 대한 AI 기반 해결책이라는 주장까지 촉발하고 있습니다."
+          },
+          {
+            "en": "Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth.",
+            "ko": "그러나 실험 과학에서 건전한 논증만으로는 충분하지 않습니다. 해답은 유한한 예산 하에서 노이즈가 많고 불완전한 장비를 통해 벤치 위에서 얻어져야 하며, 진실을 포괄하는 오차 범한과 함께 보고되어야 합니다."
+          },
+          {
+            "en": "OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage.",
+            "ko": "OpticsLab은 기하학적 경로 설정, 파동 전파, 빛-물질 상호작용 및 검출을 다루는 빠른 4계층 순방향 물리 엔진을 통해 탁상용 광학계를 시뮬레이션하는 동시에, 제작 공차, 마운트 오프셋, 액추에이터 백래시, 열 표류, 검출기 노이즈, 비가역적 광학 손상이라는 6가지 클래스의 실제 불완전성을 주입합니다."
+          },
+          {
+            "en": "Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge.",
+            "ko": "출판된 실험, 모노그래프, 계측 표준을 바탕으로 한 20개의 실험실 주제에 걸쳐, 이 벤치마크는 검증 가능한 정답(ground truth)으로 직접 작용하는 숨겨진 물리적 상태 하에서 절차적으로 작업을 인스턴스화하여 LLM 평가자 없이도 결정론적 채점을 가능하게 합니다."
+          },
+          {
+            "en": "We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement.",
+            "ko": "우리는 실제 실험실 데이터를 통해 시뮬레이터를 추가로 검증합니다. 하나의 측정값으로 보정된 시뮬레이터는 따로 보관된 두 번째 측정값을 정확하게 예측합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments.",
+            "ko": "평가를 추론에서 직접 실험으로 확장하기 위해, 우리는 LLM 에이전트가 실험실 실험을 수행할 수 있는지 테스트하는 대화형 벤치마크인 OpticsLab을 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances.",
+            "ko": "광학 전문가가 검토한 전문가 프로토콜은 각 주제 인스턴스의 92~100%를 해결합니다."
+          },
+          {
+            "en": "Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+            "ko": "18개의 폐쇄형 및 개방형 가중치 LLM을 평가한 결과, 실험실 실험 실행은 아직 해결과는 거리가 멀다는 것을 보여줍니다. 우리가 평가한 최고의 성능을 가진 모델인 Claude Opus-5.5조차도 엄격한 보정 하에서 작업의 약 절반만 통과하며, 가장 어려운 주제에서 처음부터 복잡한 설정을 조립할 때는 0점을 기록했고, 더 작은 개방형 가중치 모델들은 거의 성공하지 못했습니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "capabilities",
+          "ko": "능력",
+          "sentence": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis.",
+          "sentenceKo": "추론 및 에이전트 능력의 급격한 발전은 대형 언어 모델(LLM)을 과학의 최전선으로 밀어붙이고 있으며, Navier-Stokes 및 Riemann 가설과 같은 밀레니엄 문제에 대한 AI 기반 해결책이라는 주장까지 촉발하고 있습니다."
+        },
+        {
+          "word": "reasoning",
+          "ko": "추론",
+          "sentence": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis.",
+          "sentenceKo": "추론 및 에이전트 능력의 급격한 발전은 대형 언어 모델(LLM)을 과학의 최전선으로 밀어붙이고 있으며, Navier-Stokes 및 Riemann 가설과 같은 밀레니엄 문제에 대한 AI 기반 해결책이라는 주장까지 촉발하고 있습니다."
+        },
+        {
+          "word": "experimentation",
+          "ko": "실험",
+          "sentence": "Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments.",
+          "sentenceKo": "평가를 추론에서 직접 실험으로 확장하기 위해, 우리는 LLM 에이전트가 실험실 실험을 수행할 수 있는지 테스트하는 대화형 벤치마크인 OpticsLab을 소개합니다."
+        },
+        {
+          "word": "laboratory",
+          "ko": "실험실",
+          "sentence": "Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments.",
+          "sentenceKo": "평가를 추론에서 직접 실험으로 확장하기 위해, 우리는 LLM 에이전트가 실험실 실험을 수행할 수 있는지 테스트하는 대화형 벤치마크인 OpticsLab을 소개합니다."
+        },
+        {
+          "word": "measurement",
+          "ko": "측정",
+          "sentence": "We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement.",
+          "sentenceKo": "우리는 실제 실험실 데이터를 통해 시뮬레이터를 추가로 검증합니다. 하나의 측정값으로 보정된 시뮬레이터는 따로 보관된 두 번째 측정값을 정확하게 예측합니다."
+        },
+        {
+          "word": "language",
+          "ko": "언어",
+          "sentence": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis.",
+          "sentenceKo": "추론 및 에이전트 능력의 급격한 발전은 대형 언어 모델(LLM)을 과학의 최전선으로 밀어붙이고 있으며, Navier-Stokes 및 Riemann 가설과 같은 밀레니엄 문제에 대한 AI 기반 해결책이라는 주장까지 촉발하고 있습니다."
+        },
+        {
+          "word": "interactive",
+          "ko": "대화형의",
+          "sentence": "Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments.",
+          "sentenceKo": "평가를 추론에서 직접 실험으로 확장하기 위해, 우리는 LLM 에이전트가 실험실 실험을 수행할 수 있는지 테스트하는 대화형 벤치마크인 OpticsLab을 소개합니다."
+        },
+        {
+          "word": "propagation",
+          "ko": "전파",
+          "sentence": "OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage.",
+          "sentenceKo": "OpticsLab은 기하학적 경로 설정, 파동 전파, 빛-물질 상호작용 및 검출을 다루는 빠른 4계층 순방향 물리 엔진을 통해 탁상용 광학계를 시뮬레이션하는 동시에, 제작 공차, 마운트 오프셋, 액추에이터 백래시, 열 표류, 검출기 노이즈, 비가역적 광학 손상이라는 6가지 클래스의 실제 불완전성을 주입합니다."
+        },
+        {
+          "word": "fabrication",
+          "ko": "제작",
+          "sentence": "OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage.",
+          "sentenceKo": "OpticsLab은 기하학적 경로 설정, 파동 전파, 빛-물질 상호작용 및 검출을 다루는 빠른 4계층 순방향 물리 엔진을 통해 탁상용 광학계를 시뮬레이션하는 동시에, 제작 공차, 마운트 오프셋, 액추에이터 백래시, 열 표류, 검출기 노이즈, 비가역적 광학 손상이라는 6가지 클래스의 실제 불완전성을 주입합니다."
+        },
+        {
+          "word": "calibration",
+          "ko": "보정",
+          "sentence": "Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+          "sentenceKo": "18개의 폐쇄형 및 개방형 가중치 LLM을 평가한 결과, 실험실 실험 실행은 아직 해결과는 거리가 멀다는 것을 보여줍니다. 우리가 평가한 최고의 성능을 가진 모델인 Claude Opus-5.5조차도 엄격한 보정 하에서 작업의 약 절반만 통과하며, 가장 어려운 주제에서 처음부터 복잡한 설정을 조립할 때는 0점을 기록했고, 더 작은 개방형 가중치 모델들은 거의 성공하지 못했습니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.13082",
+        "arxiv": "https://arxiv.org/abs/2612.13082",
+        "pdf": "https://arxiv.org/pdf/2612.13082",
+        "github": "https://github.com/qhjqhj00/OpticsLab"
+      },
+      "githubStars": 19,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-10T13:55:18.821Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2612.12957",
       "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
@@ -201,7 +388,7 @@
         "Linyi Yang"
       ],
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 18,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -939,7 +1126,7 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 104,
+      "githubStars": 105,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
@@ -2269,7 +2456,7 @@
         "Weihao Xuan"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 36,
+      "upvotes": 32,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -10864,7 +11051,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 240,
+      "githubStars": 241,
       "translatedBy": "gemini",
       "citations": {
         "count": 9,
