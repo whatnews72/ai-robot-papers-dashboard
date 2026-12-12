@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:55:58.258Z",
+  "updatedAt": "2026-12-12T14:19:06.365Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -195,7 +195,7 @@
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -371,7 +371,7 @@
       "collectedAt": "2026-12-10T02:04:43.514Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -388,7 +388,7 @@
         "Linyi Yang"
       ],
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "upvotes": 24,
+      "upvotes": 25,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -547,12 +547,12 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 13,
+      "githubStars": 14,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -765,7 +765,7 @@
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -950,7 +950,7 @@
       "collectedAt": "2026-12-05T06:58:39.511Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1126,12 +1126,12 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 108,
+      "githubStars": 109,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1292,7 +1292,7 @@
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1472,12 +1472,12 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 114,
+      "githubStars": 116,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1652,7 +1652,7 @@
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1875,7 +1875,7 @@
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2057,7 +2057,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2233,7 +2233,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2427,7 +2427,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2624,7 +2624,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2815,7 +2815,7 @@
       "collectedAt": "2026-11-26T20:46:42.366Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2987,7 +2987,7 @@
       "collectedAt": "2026-11-20T19:29:13.158Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3198,7 +3198,7 @@
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
         "count": 3,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3375,7 +3375,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3550,7 +3550,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3759,7 +3759,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4011,7 +4011,7 @@
       "collectedAt": "2026-11-10T19:10:09.558Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4255,7 +4255,7 @@
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4434,8 +4434,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4633,7 +4633,7 @@
       "collectedAt": "2026-11-05T19:19:31.559Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4820,7 +4820,7 @@
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5019,7 +5019,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5197,7 +5197,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5393,7 +5393,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5620,7 +5620,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5833,7 +5833,7 @@
       "collectedAt": "2026-11-02T05:23:15.084Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6056,7 +6056,7 @@
       "collectedAt": "2026-11-01T05:24:05.713Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6258,8 +6258,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6457,7 +6457,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6650,8 +6650,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 0,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6869,8 +6869,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 3,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7045,7 +7045,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7256,8 +7256,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 10,
-        "source": "OpenAlex"
+        "count": 6,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7505,8 +7505,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 3,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7687,7 +7687,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7880,7 +7880,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8062,7 +8062,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8245,7 +8245,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8426,7 +8426,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8621,7 +8621,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8802,7 +8802,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8995,7 +8995,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 5,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9385,7 +9385,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9599,8 +9599,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 5,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9796,8 +9796,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10002,8 +10002,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 12,
-        "source": "OpenAlex"
+        "count": 9,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
     },
@@ -10198,7 +10198,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-26T04:08:48.950Z"
     },
@@ -10391,7 +10391,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -10665,8 +10665,8 @@
       "githubStars": 608,
       "translatedBy": "gemini",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -10845,7 +10845,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11054,8 +11054,8 @@
       "githubStars": 243,
       "translatedBy": "gemini",
       "citations": {
-        "count": 11,
-        "source": "OpenAlex"
+        "count": 9,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11263,8 +11263,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 10,
-        "source": "OpenAlex"
+        "count": 7,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     }
