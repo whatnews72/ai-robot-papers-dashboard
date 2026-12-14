@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:01:48.093Z",
+  "updatedAt": "2026-12-14T13:23:33.970Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,192 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.18769",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "authors": [
+        "Lucian Gu",
+        "Hugo Liu",
+        "Phoenix Yang",
+        "Qianjun Pan",
+        "Harold Liu",
+        "Daniel Zhao",
+        "Tong Li",
+        "Bob Ye",
+        "Cyrus Lin",
+        "Gilfoyle Xu",
+        "Yan Qiao",
+        "Orleans Ou",
+        "Kai Chen"
+      ],
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "upvotes": 15,
+      "keywords": [
+        "recursive self-improvement",
+        "self-improvement",
+        "autonomous research",
+        "self-evolution paradigms",
+        "outer-loop self-improvement",
+        "negative transfer",
+        "long-horizon research",
+        "frontier research systems",
+        "leakage-free controls",
+        "self-improving agents"
+      ],
+      "categories": [
+        "AI 과학자",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "RSI-Compass is an open evaluation framework and benchmark suite that measures autonomous research, self-improvement, and recursive self-improvement under leakage-free controls, revealing that outer-loop self-improvement can boost long-horizon research but naive evolution is brittle.",
+        "ko": "RSI-Compass는 데이터 유출이 없는 통제 환경에서 자율 연구, 자기 개선, 재귀적 자기 개선을 측정하는 개방형 평가 프레임워크 및 벤치마크 스위트로, 외부 루프 자기 개선은 장기 연구를 촉진할 수 있지만 순진한 진화는 취약하다는 점을 밝혀냅니다."
+      },
+      "abstract": {
+        "en": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
+        "ko": "인공지능(AI) 시스템이 자체적인 연구 경험으로부터 학습하여 더 강력한 연구자가 되고, 궁극적으로 스스로의 성능 향상을 가속화할 수 있는지는 이 분야의 핵심적인 미해결 난제 중 하나입니다. 최첨단 에이전트들이 장기적인(long-horizon) 머신러닝 및 과학적 워크플로를 수행하기 시작함에 따라, 자기 개선(self-improvement, SI)과 재귀적 자기 개선(recursive self-improvement, RSI)을 추측의 영역에서 경험적 과학의 영역으로 전환하는 것이 핵심 과제가 되었습니다. 그러나 기존의 평가는 커다란 사각지대를 남기고 있습니다. 자율 연구 벤치마크는 에이전트를 고정한 채 단일 작업 결과만 채점하는 반면, 에이전트 자기 진화 벤치마크는 실제 연구의 복잡성을 반영하지도 못하고 성능 향상이 전이되거나 누적되는지 검증하지도 못하는 짧고 단순화된 작업에 의존합니다. 저희는 데이터 유출이 없는(leakage-free) 통제 환경 하에서 자율 연구, 자기 개선, 재귀적 자기 개선을 측정하기 위한 개방적이고 확장 가능한 평가 프레임워크이자 벤치마크 스위트인 RSI-Compass를 소개합니다. 6개의 최첨단 연구 시스템과 3가지 서로 다른 자기 진화 패러다임을 평가한 결과, 세 가지 주요 사실이 밝혀졌습니다. (i) 단일 최첨단 시스템이 AI 시스템과 과학적 발견 전반을 지배하지 못하며; (ii) 외부 루프(outer-loop) 자기 개선은 장기 연구를 신뢰성 있게 촉진하여 중급 수준의 에이전트가 더 강력한 정적 최첨단 시스템과 필적하거나 이를 능가할 수 있게 하지만; (iii) 순진한(naive) 진화는 취약한데, 이는 공격적인 업데이트가 목표 모델이 확장될 때 부정적 전이(negative transfer)를 유발하고 환경 간의 성능 향상 효과가 약화되기 때문입니다. 플러그앤플레이(plug-and-play) 방식이자 알고리즘에 구애받지 않도록 구축된 RSI-Compass는 차세대 자기 개선 에이전트를 구축하고 벤치마킹하는 연구자들을 위해 개방형 작업, 검증 가능한 컨테이너, 그리고 실시간 리더보드를 제공합니다. 코드: https://github.com/hypervolve-ai/rsi-compass"
+      },
+      "sentences": [
+        {
+          "en": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field.",
+          "ko": "인공지능(AI) 시스템이 자체적인 연구 경험으로부터 학습하여 더 강력한 연구자가 되고, 궁극적으로 스스로의 성능 향상을 가속화할 수 있는지는 이 분야의 핵심적인 미해결 난제 중 하나입니다."
+        },
+        {
+          "en": "As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge.",
+          "ko": "최첨단 에이전트들이 장기적인(long-horizon) 머신러닝 및 과학적 워크플로를 수행하기 시작함에 따라, 자기 개선(self-improvement, SI)과 재귀적 자기 개선(recursive self-improvement, RSI)을 추측의 영역에서 경험적 과학의 영역으로 전환하는 것이 핵심 과제가 되었습니다."
+        },
+        {
+          "en": "Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound.",
+          "ko": "그러나 기존의 평가는 커다란 사각지대를 남기고 있습니다. 자율 연구 벤치마크는 에이전트를 고정한 채 단일 작업 결과만 채점하는 반면, 에이전트 자기 진화 벤치마크는 실제 연구의 복잡성을 반영하지도 못하고 성능 향상이 전이되거나 누적되는지 검증하지도 못하는 짧고 단순화된 작업에 의존합니다."
+        },
+        {
+          "en": "We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls.",
+          "ko": "저희는 데이터 유출이 없는(leakage-free) 통제 환경 하에서 자율 연구, 자기 개선, 재귀적 자기 개선을 측정하기 위한 개방적이고 확장 가능한 평가 프레임워크이자 벤치마크 스위트인 RSI-Compass를 소개합니다."
+        },
+        {
+          "en": "Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments.",
+          "ko": "6개의 최첨단 연구 시스템과 3가지 서로 다른 자기 진화 패러다임을 평가한 결과, 세 가지 주요 사실이 밝혀졌습니다. (i) 단일 최첨단 시스템이 AI 시스템과 과학적 발견 전반을 지배하지 못하며; (ii) 외부 루프(outer-loop) 자기 개선은 장기 연구를 신뢰성 있게 촉진하여 중급 수준의 에이전트가 더 강력한 정적 최첨단 시스템과 필적하거나 이를 능가할 수 있게 하지만; (iii) 순진한(naive) 진화는 취약한데, 이는 공격적인 업데이트가 목표 모델이 확장될 때 부정적 전이(negative transfer)를 유발하고 환경 간의 성능 향상 효과가 약화되기 때문입니다."
+        },
+        {
+          "en": "Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents.",
+          "ko": "플러그앤플레이(plug-and-play) 방식이자 알고리즘에 구애받지 않도록 구축된 RSI-Compass는 차세대 자기 개선 에이전트를 구축하고 벤치마킹하는 연구자들을 위해 개방형 작업, 검증 가능한 컨테이너, 그리고 실시간 리더보드를 제공합니다."
+        },
+        {
+          "en": "Code: https://github.com/hypervolve-ai/rsi-compass",
+          "ko": "코드: https://github.com/hypervolve-ai/rsi-compass"
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound.",
+            "ko": "그러나 기존의 평가는 커다란 사각지대를 남기고 있습니다. 자율 연구 벤치마크는 에이전트를 고정한 채 단일 작업 결과만 채점하는 반면, 에이전트 자기 진화 벤치마크는 실제 연구의 복잡성을 반영하지도 못하고 성능 향상이 전이되거나 누적되는지 검증하지도 못하는 짧고 단순화된 작업에 의존합니다."
+          },
+          {
+            "en": "Code: https://github.com/hypervolve-ai/rsi-compass",
+            "ko": "코드: https://github.com/hypervolve-ai/rsi-compass"
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls.",
+            "ko": "저희는 데이터 유출이 없는(leakage-free) 통제 환경 하에서 자율 연구, 자기 개선, 재귀적 자기 개선을 측정하기 위한 개방적이고 확장 가능한 평가 프레임워크이자 벤치마크 스위트인 RSI-Compass를 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field.",
+            "ko": "인공지능(AI) 시스템이 자체적인 연구 경험으로부터 학습하여 더 강력한 연구자가 되고, 궁극적으로 스스로의 성능 향상을 가속화할 수 있는지는 이 분야의 핵심적인 미해결 난제 중 하나입니다."
+          },
+          {
+            "en": "As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge.",
+            "ko": "최첨단 에이전트들이 장기적인(long-horizon) 머신러닝 및 과학적 워크플로를 수행하기 시작함에 따라, 자기 개선(self-improvement, SI)과 재귀적 자기 개선(recursive self-improvement, RSI)을 추측의 영역에서 경험적 과학의 영역으로 전환하는 것이 핵심 과제가 되었습니다."
+          },
+          {
+            "en": "Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments.",
+            "ko": "6개의 최첨단 연구 시스템과 3가지 서로 다른 자기 진화 패러다임을 평가한 결과, 세 가지 주요 사실이 밝혀졌습니다. (i) 단일 최첨단 시스템이 AI 시스템과 과학적 발견 전반을 지배하지 못하며; (ii) 외부 루프(outer-loop) 자기 개선은 장기 연구를 신뢰성 있게 촉진하여 중급 수준의 에이전트가 더 강력한 정적 최첨단 시스템과 필적하거나 이를 능가할 수 있게 하지만; (iii) 순진한(naive) 진화는 취약한데, 이는 공격적인 업데이트가 목표 모델이 확장될 때 부정적 전이(negative transfer)를 유발하고 환경 간의 성능 향상 효과가 약화되기 때문입니다."
+          },
+          {
+            "en": "Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents.",
+            "ko": "플러그앤플레이(plug-and-play) 방식이자 알고리즘에 구애받지 않도록 구축된 RSI-Compass는 차세대 자기 개선 에이전트를 구축하고 벤치마킹하는 연구자들을 위해 개방형 작업, 검증 가능한 컨테이너, 그리고 실시간 리더보드를 제공합니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "self-improvement",
+          "ko": "자기 개선",
+          "sentence": "As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge.",
+          "sentenceKo": "최첨단 에이전트들이 장기적인(long-horizon) 머신러닝 및 과학적 워크플로를 수행하기 시작함에 따라, 자기 개선(self-improvement, SI)과 재귀적 자기 개선(recursive self-improvement, RSI)을 추측의 영역에서 경험적 과학의 영역으로 전환하는 것이 핵심 과제가 되었습니다."
+        },
+        {
+          "word": "autonomous",
+          "ko": "자율적인",
+          "sentence": "Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound.",
+          "sentenceKo": "그러나 기존의 평가는 커다란 사각지대를 남기고 있습니다. 자율 연구 벤치마크는 에이전트를 고정한 채 단일 작업 결과만 채점하는 반면, 에이전트 자기 진화 벤치마크는 실제 연구의 복잡성을 반영하지도 못하고 성능 향상이 전이되거나 누적되는지 검증하지도 못하는 짧고 단순화된 작업에 의존합니다."
+        },
+        {
+          "word": "improvement",
+          "ko": "향상",
+          "sentence": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field.",
+          "sentenceKo": "인공지능(AI) 시스템이 자체적인 연구 경험으로부터 학습하여 더 강력한 연구자가 되고, 궁극적으로 스스로의 성능 향상을 가속화할 수 있는지는 이 분야의 핵심적인 미해결 난제 중 하나입니다."
+        },
+        {
+          "word": "frontier",
+          "ko": "최첨단의",
+          "sentence": "As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge.",
+          "sentenceKo": "최첨단 에이전트들이 장기적인(long-horizon) 머신러닝 및 과학적 워크플로를 수행하기 시작함에 따라, 자기 개선(self-improvement, SI)과 재귀적 자기 개선(recursive self-improvement, RSI)을 추측의 영역에서 경험적 과학의 영역으로 전환하는 것이 핵심 과제가 되었습니다."
+        },
+        {
+          "word": "recursive",
+          "ko": "재귀적인",
+          "sentence": "As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge.",
+          "sentenceKo": "최첨단 에이전트들이 장기적인(long-horizon) 머신러닝 및 과학적 워크플로를 수행하기 시작함에 따라, 자기 개선(self-improvement, SI)과 재귀적 자기 개선(recursive self-improvement, RSI)을 추측의 영역에서 경험적 과학의 영역으로 전환하는 것이 핵심 과제가 되었습니다."
+        },
+        {
+          "word": "self-evolution",
+          "ko": "자기 진화",
+          "sentence": "Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound.",
+          "sentenceKo": "그러나 기존의 평가는 커다란 사각지대를 남기고 있습니다. 자율 연구 벤치마크는 에이전트를 고정한 채 단일 작업 결과만 채점하는 반면, 에이전트 자기 진화 벤치마크는 실제 연구의 복잡성을 반영하지도 못하고 성능 향상이 전이되거나 누적되는지 검증하지도 못하는 짧고 단순화된 작업에 의존합니다."
+        },
+        {
+          "word": "evolution",
+          "ko": "진화",
+          "sentence": "Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments.",
+          "sentenceKo": "6개의 최첨단 연구 시스템과 3가지 서로 다른 자기 진화 패러다임을 평가한 결과, 세 가지 주요 사실이 밝혀졌습니다. (i) 단일 최첨단 시스템이 AI 시스템과 과학적 발견 전반을 지배하지 못하며; (ii) 외부 루프(outer-loop) 자기 개선은 장기 연구를 신뢰성 있게 촉진하여 중급 수준의 에이전트가 더 강력한 정적 최첨단 시스템과 필적하거나 이를 능가할 수 있게 하지만; (iii) 순진한(naive) 진화는 취약한데, 이는 공격적인 업데이트가 목표 모델이 확장될 때 부정적 전이(negative transfer)를 유발하고 환경 간의 성능 향상 효과가 약화되기 때문입니다."
+        },
+        {
+          "word": "negative",
+          "ko": "부정적인",
+          "sentence": "Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments.",
+          "sentenceKo": "6개의 최첨단 연구 시스템과 3가지 서로 다른 자기 진화 패러다임을 평가한 결과, 세 가지 주요 사실이 밝혀졌습니다. (i) 단일 최첨단 시스템이 AI 시스템과 과학적 발견 전반을 지배하지 못하며; (ii) 외부 루프(outer-loop) 자기 개선은 장기 연구를 신뢰성 있게 촉진하여 중급 수준의 에이전트가 더 강력한 정적 최첨단 시스템과 필적하거나 이를 능가할 수 있게 하지만; (iii) 순진한(naive) 진화는 취약한데, 이는 공격적인 업데이트가 목표 모델이 확장될 때 부정적 전이(negative transfer)를 유발하고 환경 간의 성능 향상 효과가 약화되기 때문입니다."
+        },
+        {
+          "word": "transfer",
+          "ko": "전이",
+          "sentence": "Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound.",
+          "sentenceKo": "그러나 기존의 평가는 커다란 사각지대를 남기고 있습니다. 자율 연구 벤치마크는 에이전트를 고정한 채 단일 작업 결과만 채점하는 반면, 에이전트 자기 진화 벤치마크는 실제 연구의 복잡성을 반영하지도 못하고 성능 향상이 전이되거나 누적되는지 검증하지도 못하는 짧고 단순화된 작업에 의존합니다."
+        },
+        {
+          "word": "intelligence",
+          "ko": "지능",
+          "sentence": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field.",
+          "sentenceKo": "인공지능(AI) 시스템이 자체적인 연구 경험으로부터 학습하여 더 강력한 연구자가 되고, 궁극적으로 스스로의 성능 향상을 가속화할 수 있는지는 이 분야의 핵심적인 미해결 난제 중 하나입니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.18769",
+        "arxiv": "https://arxiv.org/abs/2612.18769",
+        "pdf": "https://arxiv.org/pdf/2612.18769",
+        "github": "https://github.com/hypervolve-ai/rsi-compass"
+      },
+      "githubStars": 15,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-14T13:23:33.970Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
     {
       "id": "2612.13082",
       "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
@@ -1126,7 +1312,7 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 111,
+      "githubStars": 114,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
@@ -2456,7 +2642,7 @@
         "Weihao Xuan"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 33,
+      "upvotes": 31,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -9186,7 +9372,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 1,
+        "count": 2,
         "source": "OpenAlex"
       }
     },
@@ -11051,7 +11237,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 246,
+      "githubStars": 247,
       "translatedBy": "gemini",
       "citations": {
         "count": 9,
