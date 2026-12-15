@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:23:33.970Z",
+  "updatedAt": "2026-12-15T09:17:03.393Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,231 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.21234",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "authors": [
+        "Shrey Pandit",
+        "Yang Li",
+        "Yiran Zhao",
+        "Jiayu Wang",
+        "Shafiq Joty"
+      ],
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "upvotes": 4,
+      "keywords": [
+        "LLM judges",
+        "autonomous coding agents",
+        "research agents",
+        "iterative experimentation",
+        "pointwise prediction",
+        "pairwise prediction",
+        "listwise protocols",
+        "AUROC",
+        "in-loop reviewer",
+        "code diffs"
+      ],
+      "categories": [
+        "LLM 에이전트"
+      ],
+      "aiSummary": {
+        "en": "LLM judges can predict above chance whether proposed code changes improve target metrics when given implementation plans, but pairwise comparisons, biases, and execution costs limit their practical benefit for autonomous experimentation.",
+        "ko": "LLM 평가기는 구현 계획이 주어졌을 때 제안된 코드 변경이 목표 지표를 향상시키는지 우연보다 높게 예측할 수 있지만, 쌍별 비교, 편향, 그리고 실행 비용으로 인해 자율적 실험에서의 실용적 이점이 제한됩니다."
+      },
+      "abstract": {
+        "en": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization. We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs. Given plans, eleven judges perform above chance in pointwise prediction (within-task AUROC: 0.602-0.728). The two strongest outperform the agent's in-loop reviewer (0.609), which sees only ideas, but neither surpasses it when given the same information. Pairwise prediction proves harder: distinguishing gains from regressions yields accuracies of 0.608-0.649 with plans and up to 0.753 with diffs. Including near-ties further reduces accuracy to 0.514-0.575 with plans and at most 0.671 with diffs. We also uncover a systematic bias toward later changes: all twelve judges favor changes building on earlier accepted improvements, even when the earlier changes are better. Providing measured task history mitigates this bias for the three judges tested. Increased reasoning effort, web search, and unweighted judge ensembles yield no statistically significant improvements. Finally, using recorded execution times, we find that ranking five candidate plans or diffs fails to reduce time per successful improvement, while pointwise filtering helps only when replacement ideas are sufficiently cheap to generate. Together, these findings reveal both the promise and limitations of LLM judges for improving the efficiency of autonomous experimentation",
+        "ko": "자율 코딩 및 연구 에이전트는 반복적인 실험을 통해 프로그램을 개선하지만, 제안된 변경 사항의 대부분은 목표 지표를 향상시키는 데 실패합니다. 저희는 LLM 평가기(LLM judge)가 비용이 많이 드는 실행 전에 이러한 변경의 결과를 예측할 수 있는지 조사합니다. 성능 공학, 기계학습, GPU 커널 최적화 분야의 62개 작업에 걸쳐 최첨단 에이전트가 제안, 계획, 구현 및 평가한 448개의 변경 사항으로 구성된 PREMORTEM을 소개합니다. 개선 아이디어, 구현 계획 또는 코드 diff에 대한 접근 권한을 바탕으로, 점수별(pointwise), 쌍별(pairwise), 목록별(listwise) 프로토콜에 따라 12개의 LLM 평가기를 평가합니다. 계획이 주어졌을 때, 11개의 평가기는 점수별 예측에서 우연보다 높은 성능을 보입니다 (태스크 내 AUROC: 0.602-0.728). 가장 성능이 뛰어난 두 평가는 아이디어만 볼 수 있는 에이전트의 내부 루프 검토자(0.609)를 능가하지만, 동일한 정보가 주어졌을 때는 둘 다 이를 능가하지 못합니다. 쌍별 예측은 더 어려운 것으로 판명되었습니다. 이득과 회귀를 구별하는 것은 계획의 경우 0.608-0.649, diff의 경우 최대 0.753의 정확도를 나타냅니다. 거의 동등한 경우(near-ties)를 포함하면 정확도는 계획의 경우 0.514-0.575로, diff의 경우 최대 0.671로 더욱 감소합니다. 또한 저희는 후속 변경에 대한 체계적인 편향을 발견했습니다. 12개의 평가기 모두 이전의 변경 사항이 더 나을 때조차도, 이전에 채택된 개선 사항을 기반으로 하는 변경을 선호합니다. 측정된 작업 이력을 제공하면 테스트된 세 가지 평가기의 이러한 편향이 완화됩니다. 증가된 추론 노력, 웹 검색, 그리고 가중치가 부여되지 않은 평가기 앙상블은 통계적으로 유의미한 개선을 가져오지 않습니다. 마지막으로, 기록된 실행 시간을 사용하여 5개의 후보 계획 또는 diff를 순위 매기는 것은 성공적인 개선당 소요 시간을 줄이지 못하는 반면, 점수별 필터링은 대체 아이디어를 생성하는 비용이 충분히 저렴할 때만 도움이 된다는 것을 발견했습니다. 종합, 이러한 발견은 자율적 실험의 효율성을 향상시키기 위한 LLM 평가기의 가능성과 한계 모두를 드러냅니다."
+      },
+      "sentences": [
+        {
+          "en": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric.",
+          "ko": "자율 코딩 및 연구 에이전트는 반복적인 실험을 통해 프로그램을 개선하지만, 제안된 변경 사항의 대부분은 목표 지표를 향상시키는 데 실패합니다."
+        },
+        {
+          "en": "We investigate whether LLM judges can predict the outcomes of these changes before costly execution.",
+          "ko": "저희는 LLM 평가기(LLM judge)가 비용이 많이 드는 실행 전에 이러한 변경의 결과를 예측할 수 있는지 조사합니다."
+        },
+        {
+          "en": "We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization.",
+          "ko": "성능 공학, 기계학습, GPU 커널 최적화 분야의 62개 작업에 걸쳐 최첨단 에이전트가 제안, 계획, 구현 및 평가한 448개의 변경 사항으로 구성된 PREMORTEM을 소개합니다."
+        },
+        {
+          "en": "We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs.",
+          "ko": "개선 아이디어, 구현 계획 또는 코드 diff에 대한 접근 권한을 바탕으로, 점수별(pointwise), 쌍별(pairwise), 목록별(listwise) 프로토콜에 따라 12개의 LLM 평가기를 평가합니다."
+        },
+        {
+          "en": "Given plans, eleven judges perform above chance in pointwise prediction (within-task AUROC: 0.602-0.728).",
+          "ko": "계획이 주어졌을 때, 11개의 평가기는 점수별 예측에서 우연보다 높은 성능을 보입니다 (태스크 내 AUROC: 0.602-0.728)."
+        },
+        {
+          "en": "The two strongest outperform the agent's in-loop reviewer (0.609), which sees only ideas, but neither surpasses it when given the same information.",
+          "ko": "가장 성능이 뛰어난 두 평가는 아이디어만 볼 수 있는 에이전트의 내부 루프 검토자(0.609)를 능가하지만, 동일한 정보가 주어졌을 때는 둘 다 이를 능가하지 못합니다."
+        },
+        {
+          "en": "Pairwise prediction proves harder: distinguishing gains from regressions yields accuracies of 0.608-0.649 with plans and up to 0.753 with diffs.",
+          "ko": "쌍별 예측은 더 어려운 것으로 판명되었습니다. 이득과 회귀를 구별하는 것은 계획의 경우 0.608-0.649, diff의 경우 최대 0.753의 정확도를 나타냅니다."
+        },
+        {
+          "en": "Including near-ties further reduces accuracy to 0.514-0.575 with plans and at most 0.671 with diffs.",
+          "ko": "거의 동등한 경우(near-ties)를 포함하면 정확도는 계획의 경우 0.514-0.575로, diff의 경우 최대 0.671로 더욱 감소합니다."
+        },
+        {
+          "en": "We also uncover a systematic bias toward later changes: all twelve judges favor changes building on earlier accepted improvements, even when the earlier changes are better.",
+          "ko": "또한 저희는 후속 변경에 대한 체계적인 편향을 발견했습니다. 12개의 평가기 모두 이전의 변경 사항이 더 나을 때조차도, 이전에 채택된 개선 사항을 기반으로 하는 변경을 선호합니다."
+        },
+        {
+          "en": "Providing measured task history mitigates this bias for the three judges tested.",
+          "ko": "측정된 작업 이력을 제공하면 테스트된 세 가지 평가기의 이러한 편향이 완화됩니다."
+        },
+        {
+          "en": "Increased reasoning effort, web search, and unweighted judge ensembles yield no statistically significant improvements.",
+          "ko": "증가된 추론 노력, 웹 검색, 그리고 가중치가 부여되지 않은 평가기 앙상블은 통계적으로 유의미한 개선을 가져오지 않습니다."
+        },
+        {
+          "en": "Finally, using recorded execution times, we find that ranking five candidate plans or diffs fails to reduce time per successful improvement, while pointwise filtering helps only when replacement ideas are sufficiently cheap to generate.",
+          "ko": "마지막으로, 기록된 실행 시간을 사용하여 5개의 후보 계획 또는 diff를 순위 매기는 것은 성공적인 개선당 소요 시간을 줄이지 못하는 반면, 점수별 필터링은 대체 아이디어를 생성하는 비용이 충분히 저렴할 때만 도움이 된다는 것을 발견했습니다."
+        },
+        {
+          "en": "Together, these findings reveal both the promise and limitations of LLM judges for improving the efficiency of autonomous experimentation",
+          "ko": "종합, 이러한 발견은 자율적 실험의 효율성을 향상시키기 위한 LLM 평가기의 가능성과 한계 모두를 드러냅니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "We investigate whether LLM judges can predict the outcomes of these changes before costly execution.",
+            "ko": "저희는 LLM 평가기(LLM judge)가 비용이 많이 드는 실행 전에 이러한 변경의 결과를 예측할 수 있는지 조사합니다."
+          },
+          {
+            "en": "Given plans, eleven judges perform above chance in pointwise prediction (within-task AUROC: 0.602-0.728).",
+            "ko": "계획이 주어졌을 때, 11개의 평가기는 점수별 예측에서 우연보다 높은 성능을 보입니다 (태스크 내 AUROC: 0.602-0.728)."
+          },
+          {
+            "en": "Pairwise prediction proves harder: distinguishing gains from regressions yields accuracies of 0.608-0.649 with plans and up to 0.753 with diffs.",
+            "ko": "쌍별 예측은 더 어려운 것으로 판명되었습니다. 이득과 회귀를 구별하는 것은 계획의 경우 0.608-0.649, diff의 경우 최대 0.753의 정확도를 나타냅니다."
+          },
+          {
+            "en": "Providing measured task history mitigates this bias for the three judges tested.",
+            "ko": "측정된 작업 이력을 제공하면 테스트된 세 가지 평가기의 이러한 편향이 완화됩니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization.",
+            "ko": "성능 공학, 기계학습, GPU 커널 최적화 분야의 62개 작업에 걸쳐 최첨단 에이전트가 제안, 계획, 구현 및 평가한 448개의 변경 사항으로 구성된 PREMORTEM을 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric.",
+            "ko": "자율 코딩 및 연구 에이전트는 반복적인 실험을 통해 프로그램을 개선하지만, 제안된 변경 사항의 대부분은 목표 지표를 향상시키는 데 실패합니다."
+          },
+          {
+            "en": "We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs.",
+            "ko": "개선 아이디어, 구현 계획 또는 코드 diff에 대한 접근 권한을 바탕으로, 점수별(pointwise), 쌍별(pairwise), 목록별(listwise) 프로토콜에 따라 12개의 LLM 평가기를 평가합니다."
+          },
+          {
+            "en": "The two strongest outperform the agent's in-loop reviewer (0.609), which sees only ideas, but neither surpasses it when given the same information.",
+            "ko": "가장 성능이 뛰어난 두 평가는 아이디어만 볼 수 있는 에이전트의 내부 루프 검토자(0.609)를 능가하지만, 동일한 정보가 주어졌을 때는 둘 다 이를 능가하지 못합니다."
+          },
+          {
+            "en": "Including near-ties further reduces accuracy to 0.514-0.575 with plans and at most 0.671 with diffs.",
+            "ko": "거의 동등한 경우(near-ties)를 포함하면 정확도는 계획의 경우 0.514-0.575로, diff의 경우 최대 0.671로 더욱 감소합니다."
+          },
+          {
+            "en": "We also uncover a systematic bias toward later changes: all twelve judges favor changes building on earlier accepted improvements, even when the earlier changes are better.",
+            "ko": "또한 저희는 후속 변경에 대한 체계적인 편향을 발견했습니다. 12개의 평가기 모두 이전의 변경 사항이 더 나을 때조차도, 이전에 채택된 개선 사항을 기반으로 하는 변경을 선호합니다."
+          },
+          {
+            "en": "Increased reasoning effort, web search, and unweighted judge ensembles yield no statistically significant improvements.",
+            "ko": "증가된 추론 노력, 웹 검색, 그리고 가중치가 부여되지 않은 평가기 앙상블은 통계적으로 유의미한 개선을 가져오지 않습니다."
+          },
+          {
+            "en": "Finally, using recorded execution times, we find that ranking five candidate plans or diffs fails to reduce time per successful improvement, while pointwise filtering helps only when replacement ideas are sufficiently cheap to generate.",
+            "ko": "마지막으로, 기록된 실행 시간을 사용하여 5개의 후보 계획 또는 diff를 순위 매기는 것은 성공적인 개선당 소요 시간을 줄이지 못하는 반면, 점수별 필터링은 대체 아이디어를 생성하는 비용이 충분히 저렴할 때만 도움이 된다는 것을 발견했습니다."
+          },
+          {
+            "en": "Together, these findings reveal both the promise and limitations of LLM judges for improving the efficiency of autonomous experimentation",
+            "ko": "종합, 이러한 발견은 자율적 실험의 효율성을 향상시키기 위한 LLM 평가기의 가능성과 한계 모두를 드러냅니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "experimentation",
+          "ko": "실험",
+          "sentence": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric.",
+          "sentenceKo": "자율 코딩 및 연구 에이전트는 반복적인 실험을 통해 프로그램을 개선하지만, 제안된 변경 사항의 대부분은 목표 지표를 향상시키는 데 실패합니다."
+        },
+        {
+          "word": "judges",
+          "ko": "평가기",
+          "sentence": "We investigate whether LLM judges can predict the outcomes of these changes before costly execution.",
+          "sentenceKo": "저희는 LLM 평가기(LLM judge)가 비용이 많이 드는 실행 전에 이러한 변경의 결과를 예측할 수 있는지 조사합니다."
+        },
+        {
+          "word": "pointwise",
+          "ko": "점수별",
+          "sentence": "We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs.",
+          "sentenceKo": "개선 아이디어, 구현 계획 또는 코드 diff에 대한 접근 권한을 바탕으로, 점수별(pointwise), 쌍별(pairwise), 목록별(listwise) 프로토콜에 따라 12개의 LLM 평가기를 평가합니다."
+        },
+        {
+          "word": "improvement",
+          "ko": "개선",
+          "sentence": "We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs.",
+          "sentenceKo": "개선 아이디어, 구현 계획 또는 코드 diff에 대한 접근 권한을 바탕으로, 점수별(pointwise), 쌍별(pairwise), 목록별(listwise) 프로토콜에 따라 12개의 LLM 평가기를 평가합니다."
+        },
+        {
+          "word": "implementation",
+          "ko": "구현",
+          "sentence": "We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs.",
+          "sentenceKo": "개선 아이디어, 구현 계획 또는 코드 diff에 대한 접근 권한을 바탕으로, 점수별(pointwise), 쌍별(pairwise), 목록별(listwise) 프로토콜에 따라 12개의 LLM 평가기를 평가합니다."
+        },
+        {
+          "word": "autonomous",
+          "ko": "자율적인",
+          "sentence": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric.",
+          "sentenceKo": "자율 코딩 및 연구 에이전트는 반복적인 실험을 통해 프로그램을 개선하지만, 제안된 변경 사항의 대부분은 목표 지표를 향상시키는 데 실패합니다."
+        },
+        {
+          "word": "optimization",
+          "ko": "최적화",
+          "sentence": "We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization.",
+          "sentenceKo": "성능 공학, 기계학습, GPU 커널 최적화 분야의 62개 작업에 걸쳐 최첨단 에이전트가 제안, 계획, 구현 및 평가한 448개의 변경 사항으로 구성된 PREMORTEM을 소개합니다."
+        },
+        {
+          "word": "prediction",
+          "ko": "예측",
+          "sentence": "Given plans, eleven judges perform above chance in pointwise prediction (within-task AUROC: 0.602-0.728).",
+          "sentenceKo": "계획이 주어졌을 때, 11개의 평가기는 점수별 예측에서 우연보다 높은 성능을 보입니다 (태스크 내 AUROC: 0.602-0.728)."
+        },
+        {
+          "word": "pairwise",
+          "ko": "쌍별",
+          "sentence": "We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs.",
+          "sentenceKo": "개선 아이디어, 구현 계획 또는 코드 diff에 대한 접근 권한을 바탕으로, 점수별(pointwise), 쌍별(pairwise), 목록별(listwise) 프로토콜에 따라 12개의 LLM 평가기를 평가합니다."
+        },
+        {
+          "word": "iterative",
+          "ko": "반복적인",
+          "sentence": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric.",
+          "sentenceKo": "자율 코딩 및 연구 에이전트는 반복적인 실험을 통해 프로그램을 개선하지만, 제안된 변경 사항의 대부분은 목표 지표를 향상시키는 데 실패합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.21234",
+        "arxiv": "https://arxiv.org/abs/2612.21234",
+        "pdf": "https://arxiv.org/pdf/2612.21234",
+        "github": null
+      },
+      "githubStars": null,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-15T09:17:03.393Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
     {
       "id": "2612.18769",
       "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
@@ -30,7 +255,7 @@
         "Kai Chen"
       ],
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 18,
       "keywords": [
         "recursive self-improvement",
         "self-improvement",
@@ -189,12 +414,12 @@
         "pdf": "https://arxiv.org/pdf/2612.18769",
         "github": "https://github.com/hypervolve-ai/rsi-compass"
       },
-      "githubStars": 15,
+      "githubStars": 20,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -376,7 +601,7 @@
         "pdf": "https://arxiv.org/pdf/2612.13082",
         "github": "https://github.com/qhjqhj00/OpticsLab"
       },
-      "githubStars": 41,
+      "githubStars": 42,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
@@ -574,7 +799,7 @@
         "Linyi Yang"
       ],
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "upvotes": 25,
+      "upvotes": 26,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -733,7 +958,7 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 14,
+      "githubStars": 19,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
@@ -967,7 +1192,7 @@
         "Xu Chen"
       ],
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "upvotes": 27,
+      "upvotes": 28,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -1658,7 +1883,7 @@
         "pdf": "https://arxiv.org/pdf/2611.40962",
         "github": "https://github.com/Einsia/InsightPro"
       },
-      "githubStars": 122,
+      "githubStars": 125,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
@@ -7872,7 +8097,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 1,
+        "count": 2,
         "source": "Semantic Scholar"
       }
     },
@@ -8065,7 +8290,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -9785,7 +10010,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 1,
+        "count": 2,
         "source": "Semantic Scholar"
       }
     },
