@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:28:54.043Z",
+  "updatedAt": "2026-12-16T20:39:45.072Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -26,7 +26,7 @@
         "Ji-Rong Wen"
       ],
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "upvotes": 16,
+      "upvotes": 19,
       "keywords": [],
       "categories": [
         "기타"
@@ -181,12 +181,12 @@
         "pdf": "https://arxiv.org/pdf/2612.23625",
         "github": "https://github.com/Jeryi-Sun/ai-science-navigator"
       },
-      "githubStars": 0,
+      "githubStars": 1,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-16T11:28:54.043Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -211,7 +211,7 @@
         "Linfeng Zhang"
       ],
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "upvotes": 30,
+      "upvotes": 34,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -377,7 +377,7 @@
         "pdf": "https://arxiv.org/pdf/2612.21257",
         "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness"
       },
-      "githubStars": 3,
+      "githubStars": 6,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-16T05:27:48.320Z",
       "citations": {
@@ -810,7 +810,7 @@
         "Zheng Liu"
       ],
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "upvotes": 48,
+      "upvotes": 49,
       "keywords": [
         "large language models",
         "LLM agents",
@@ -1332,7 +1332,7 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 29,
+      "githubStars": 32,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
@@ -1911,7 +1911,7 @@
         "pdf": "https://arxiv.org/pdf/2612.02821",
         "github": "https://github.com/allenai/dr-tulu2"
       },
-      "githubStars": 114,
+      "githubStars": 115,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
@@ -3982,7 +3982,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 4,
+        "count": 5,
         "source": "Semantic Scholar"
       }
     },
@@ -7654,7 +7654,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 1,
+        "count": 2,
         "source": "Semantic Scholar"
       }
     },
@@ -10787,7 +10787,7 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 9,
+        "count": 10,
         "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
@@ -11836,7 +11836,7 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 247,
+      "githubStars": 249,
       "translatedBy": "gemini",
       "citations": {
         "count": 10,
