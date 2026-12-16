@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:27:48.320Z",
+  "updatedAt": "2026-12-16T11:28:54.043Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,184 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.23625",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "authors": [
+        "Zhongxiang Sun",
+        "Jiahao Zhao",
+        "Haolang Lu",
+        "Jiayuan Ding",
+        "Qi Li",
+        "Liang Pang",
+        "Kun Wang",
+        "Jun Xu",
+        "Ji-Rong Wen"
+      ],
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "upvotes": 16,
+      "keywords": [],
+      "categories": [
+        "기타"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+        "ko": "인공지능(AI)은 주로 사전에 정의된 작업을 해결함으로써 과학을 발전시켜 왔지만, AI가 과학적 지식을 더욱 발전시킬 수 있는 영역을 찾아내는 것은 여전히 어려운 과제로 남아 있습니다. 우리는 과학 문헌에서 연구 기회를 식별하기 위해 AI 사이언스 내비게이터(AI Science Navigator)를 개발했습니다. 24개 분야의 24,349개 질문 기록을 분석한 결과, 대부분의 연구 계획은 학습 및 검증을 위한 조건 확립을 우선시했습니다. AI 준비도(readiness) 기준을 충족하고 AI 진전이 제한적이었던 5,261개의 기록 중, 모든 과학적 방법을 고려했을 때 47.2%에서 상당한 진전이 나타났습니다. AI에 대한 문헌 기반 제안의 대부분은 구체적인 과학적 하위 목표를 다루었습니다. AI 사이언스 내비게이터가 수집한 작업 특화(task-specific) 증거는 모델이 생성한 연구 계획의 평가를 향상시켰습니다. 후보 목록에서 선정한 4가지 질문에 대한 연구를 통해 측정 가능한 성능 향상을 도출했습니다. 우리의 접근 방식은 과학적 목표 설정을 AI 기반 발견에서 체계적이고 증거에 기반한(evidence-informed) 단계로 만듭니다."
+      },
+      "sentences": [
+        {
+          "en": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging.",
+          "ko": "인공지능(AI)은 주로 사전에 정의된 작업을 해결함으로써 과학을 발전시켜 왔지만, AI가 과학적 지식을 더욱 발전시킬 수 있는 영역을 찾아내는 것은 여전히 어려운 과제로 남아 있습니다."
+        },
+        {
+          "en": "We developed AI Science Navigator to identify research opportunities in the scientific literature.",
+          "ko": "우리는 과학 문헌에서 연구 기회를 식별하기 위해 AI 사이언스 내비게이터(AI Science Navigator)를 개발했습니다."
+        },
+        {
+          "en": "Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation.",
+          "ko": "24개 분야의 24,349개 질문 기록을 분석한 결과, 대부분의 연구 계획은 학습 및 검증을 위한 조건 확립을 우선시했습니다."
+        },
+        {
+          "en": "Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered.",
+          "ko": "AI 준비도(readiness) 기준을 충족하고 AI 진전이 제한적이었던 5,261개의 기록 중, 모든 과학적 방법을 고려했을 때 47.2%에서 상당한 진전이 나타났습니다."
+        },
+        {
+          "en": "Most literature-supported proposals for AI addressed specific scientific subgoals.",
+          "ko": "AI에 대한 문헌 기반 제안의 대부분은 구체적인 과학적 하위 목표를 다루었습니다."
+        },
+        {
+          "en": "Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans.",
+          "ko": "AI 사이언스 내비게이터가 수집한 작업 특화(task-specific) 증거는 모델이 생성한 연구 계획의 평가를 향상시켰습니다."
+        },
+        {
+          "en": "Studies of four questions selected from its candidate list yielded measurable performance gains.",
+          "ko": "후보 목록에서 선정한 4가지 질문에 대한 연구를 통해 측정 가능한 성능 향상을 도출했습니다."
+        },
+        {
+          "en": "Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+          "ko": "우리의 접근 방식은 과학적 목표 설정을 AI 기반 발견에서 체계적이고 증거에 기반한(evidence-informed) 단계로 만듭니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging.",
+            "ko": "인공지능(AI)은 주로 사전에 정의된 작업을 해결함으로써 과학을 발전시켜 왔지만, AI가 과학적 지식을 더욱 발전시킬 수 있는 영역을 찾아내는 것은 여전히 어려운 과제로 남아 있습니다."
+          },
+          {
+            "en": "Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation.",
+            "ko": "24개 분야의 24,349개 질문 기록을 분석한 결과, 대부분의 연구 계획은 학습 및 검증을 위한 조건 확립을 우선시했습니다."
+          },
+          {
+            "en": "Most literature-supported proposals for AI addressed specific scientific subgoals.",
+            "ko": "AI에 대한 문헌 기반 제안의 대부분은 구체적인 과학적 하위 목표를 다루었습니다."
+          },
+          {
+            "en": "Studies of four questions selected from its candidate list yielded measurable performance gains.",
+            "ko": "후보 목록에서 선정한 4가지 질문에 대한 연구를 통해 측정 가능한 성능 향상을 도출했습니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We developed AI Science Navigator to identify research opportunities in the scientific literature.",
+            "ko": "우리는 과학 문헌에서 연구 기회를 식별하기 위해 AI 사이언스 내비게이터(AI Science Navigator)를 개발했습니다."
+          },
+          {
+            "en": "Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+            "ko": "우리의 접근 방식은 과학적 목표 설정을 AI 기반 발견에서 체계적이고 증거에 기반한(evidence-informed) 단계로 만듭니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered.",
+            "ko": "AI 준비도(readiness) 기준을 충족하고 AI 진전이 제한적이었던 5,261개의 기록 중, 모든 과학적 방법을 고려했을 때 47.2%에서 상당한 진전이 나타났습니다."
+          },
+          {
+            "en": "Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans.",
+            "ko": "AI 사이언스 내비게이터가 수집한 작업 특화(task-specific) 증거는 모델이 생성한 연구 계획의 평가를 향상시켰습니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "scientific",
+          "ko": "과학적인",
+          "sentence": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging.",
+          "sentenceKo": "인공지능(AI)은 주로 사전에 정의된 작업을 해결함으로써 과학을 발전시켜 왔지만, AI가 과학적 지식을 더욱 발전시킬 수 있는 영역을 찾아내는 것은 여전히 어려운 과제로 남아 있습니다."
+        },
+        {
+          "word": "intelligence",
+          "ko": "지능",
+          "sentence": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging.",
+          "sentenceKo": "인공지능(AI)은 주로 사전에 정의된 작업을 해결함으로써 과학을 발전시켜 왔지만, AI가 과학적 지식을 더욱 발전시킬 수 있는 영역을 찾아내는 것은 여전히 어려운 과제로 남아 있습니다."
+        },
+        {
+          "word": "science",
+          "ko": "과학",
+          "sentence": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging.",
+          "sentenceKo": "인공지능(AI)은 주로 사전에 정의된 작업을 해결함으로써 과학을 발전시켜 왔지만, AI가 과학적 지식을 더욱 발전시킬 수 있는 영역을 찾아내는 것은 여전히 어려운 과제로 남아 있습니다."
+        },
+        {
+          "word": "opportunities",
+          "ko": "기회",
+          "sentence": "We developed AI Science Navigator to identify research opportunities in the scientific literature.",
+          "sentenceKo": "우리는 과학 문헌에서 연구 기회를 식별하기 위해 AI 사이언스 내비게이터(AI Science Navigator)를 개발했습니다."
+        },
+        {
+          "word": "validation",
+          "ko": "검증",
+          "sentence": "Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation.",
+          "sentenceKo": "24개 분야의 24,349개 질문 기록을 분석한 결과, 대부분의 연구 계획은 학습 및 검증을 위한 조건 확립을 우선시했습니다."
+        },
+        {
+          "word": "literature-supported",
+          "ko": "문헌 기반의",
+          "sentence": "Most literature-supported proposals for AI addressed specific scientific subgoals.",
+          "sentenceKo": "AI에 대한 문헌 기반 제안의 대부분은 구체적인 과학적 하위 목표를 다루었습니다."
+        },
+        {
+          "word": "task-specific",
+          "ko": "작업 특화된",
+          "sentence": "Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans.",
+          "sentenceKo": "AI 사이언스 내비게이터가 수집한 작업 특화(task-specific) 증거는 모델이 생성한 연구 계획의 평가를 향상시켰습니다."
+        },
+        {
+          "word": "model-generated",
+          "ko": "모델 생성",
+          "sentence": "Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans.",
+          "sentenceKo": "AI 사이언스 내비게이터가 수집한 작업 특화(task-specific) 증거는 모델이 생성한 연구 계획의 평가를 향상시켰습니다."
+        },
+        {
+          "word": "evidence-informed",
+          "ko": "증거 기반의",
+          "sentence": "Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+          "sentenceKo": "우리의 접근 방식은 과학적 목표 설정을 AI 기반 발견에서 체계적이고 증거에 기반한(evidence-informed) 단계로 만듭니다."
+        },
+        {
+          "word": "establishing",
+          "ko": "확립",
+          "sentence": "Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation.",
+          "sentenceKo": "24개 분야의 24,349개 질문 기록을 분석한 결과, 대부분의 연구 계획은 학습 및 검증을 위한 조건 확립을 우선시했습니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.23625",
+        "arxiv": "https://arxiv.org/abs/2612.23625",
+        "pdf": "https://arxiv.org/pdf/2612.23625",
+        "github": "https://github.com/Jeryi-Sun/ai-science-navigator"
+      },
+      "githubStars": 0,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-16T11:28:54.043Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
     {
       "id": "2612.21257",
       "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
@@ -33,7 +211,7 @@
         "Linfeng Zhang"
       ],
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "upvotes": 20,
+      "upvotes": 30,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -203,8 +381,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-16T05:27:48.320Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -428,8 +606,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-15T09:17:03.393Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -610,12 +788,12 @@
         "pdf": "https://arxiv.org/pdf/2612.18769",
         "github": "https://github.com/hypervolve-ai/rsi-compass"
       },
-      "githubStars": 24,
+      "githubStars": 27,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -802,7 +980,7 @@
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -978,7 +1156,7 @@
       "collectedAt": "2026-12-10T02:04:43.514Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1159,7 +1337,7 @@
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1372,7 +1550,7 @@
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1557,7 +1735,7 @@
       "collectedAt": "2026-12-05T06:58:39.511Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1738,7 +1916,7 @@
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1899,7 +2077,7 @@
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2084,7 +2262,7 @@
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2258,8 +2436,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2482,7 +2660,7 @@
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2664,7 +2842,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2840,7 +3018,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3034,7 +3212,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3231,7 +3409,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3422,7 +3600,7 @@
       "collectedAt": "2026-11-26T20:46:42.366Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3594,7 +3772,7 @@
       "collectedAt": "2026-11-20T19:29:13.158Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3805,7 +3983,7 @@
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
         "count": 4,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3982,7 +4160,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4157,7 +4335,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4366,7 +4544,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4618,7 +4796,7 @@
       "collectedAt": "2026-11-10T19:10:09.558Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4862,7 +5040,7 @@
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5041,8 +5219,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5240,7 +5418,7 @@
       "collectedAt": "2026-11-05T19:19:31.559Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5427,7 +5605,7 @@
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5626,7 +5804,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5804,7 +5982,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6000,7 +6178,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6227,7 +6405,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6440,7 +6618,7 @@
       "collectedAt": "2026-11-02T05:23:15.084Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6663,7 +6841,7 @@
       "collectedAt": "2026-11-01T05:24:05.713Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6865,8 +7043,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7064,7 +7242,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7258,7 +7436,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7476,8 +7654,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 3,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7652,7 +7830,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7863,8 +8041,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 10,
-        "source": "OpenAlex"
+        "count": 6,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8112,8 +8290,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 5,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8294,7 +8472,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8487,7 +8665,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8669,7 +8847,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8852,7 +9030,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9033,7 +9211,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9228,7 +9406,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9409,7 +9587,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9602,7 +9780,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 5,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9992,7 +10170,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10206,8 +10384,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 6,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10403,8 +10581,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10609,8 +10787,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 12,
-        "source": "OpenAlex"
+        "count": 9,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
     },
@@ -10805,7 +10983,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-26T04:08:48.950Z"
     },
@@ -10998,7 +11176,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11272,8 +11450,8 @@
       "githubStars": 608,
       "translatedBy": "gemini",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 3,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11452,7 +11630,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11661,8 +11839,8 @@
       "githubStars": 247,
       "translatedBy": "gemini",
       "citations": {
-        "count": 11,
-        "source": "OpenAlex"
+        "count": 10,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11870,8 +12048,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 10,
-        "source": "OpenAlex"
+        "count": 8,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     }
