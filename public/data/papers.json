@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:06:33.120Z",
+  "updatedAt": "2026-12-16T05:27:48.320Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -12,6 +12,202 @@
   ],
   "papers": [
     {
+      "id": "2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "authors": [
+        "Tianle Niu",
+        "Junjie Chen",
+        "Yuhang Han",
+        "Qinming Zhou",
+        "Delin Mao",
+        "Haocong He",
+        "Xi Fang",
+        "Qingyan Wei",
+        "Duo Xu",
+        "Kang An",
+        "Chenxu Du",
+        "Siheng Chen",
+        "Qibing Ren",
+        "Weinan E",
+        "Linfeng Zhang",
+        "Linfeng Zhang"
+      ],
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "upvotes": 20,
+      "keywords": [],
+      "categories": [
+        "AI 과학자",
+        "화학·소재",
+        "LLM 에이전트",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
+        "ko": "공개 멀티모달 코퍼스의 체계적인 큐레이션을 중심으로 하는 학습 파이프라인을 통해 일반 및 과학적 이해도를 모두 강화한 Qwen3.5-9B-Base 기반의 조밀한 9B 파라미터 멀티모달 모델인 InnovatorVL-v2를 소개합니다. 학습 파이프라인은 데이터 선택, 지시어 합성, 혼합 최적화, 토큰 수준 신용 할당을 결합합니다. 재귀적 자기 개선은 지속 사전 학습을 위한 데이터 채점 및 유지 범위 탐색을 안내합니다. 감독 미세 조정의 경우, 실패 유도 합성을 통해 개발 세트 오류에서 식별된 문제 유형에 대한 증거 기반 지시어를 생성합니다. 선택된 합성 예제는 동일한 큐레이션 절차를 사용한 공동 선택 전에 원본 지시어와 결합됩니다. 이어 순위 기반 혼합 최적화는 MergeMix의 모델 병합 프락시를 적용하여 벤치마크 내 순위를 사용하여 유지된 데이터의 비율을 선택합니다. 강화 학습을 위해 시퀀스 수준의 이점을 토큰 간에 재분배하는 결과 조건부 시각적 신용(Outcome-Conditioned Visual Credit, OVC)을 적용하는 시각적 증거 보정 강화 학습(VEC-RL)을 소개합니다. 22개의 벤치마크에서 InnovatorVL-v2는 일반, 과학, 공간 이해도에서 각각 80.18, 59.71, 61.56의 평균 점수를 달성하여 모든 비교 기준 모델을 모든 범주에서 앞섭니다. Qwen3.5-9B와 비교하여 InnovatorVL-v2는 일반 및 과학 평균을 각각 3.32점, 17.70점 향상시키며 22개 벤치마크 중 21개에서 성능을 능가합니다."
+      },
+      "sentences": [
+        {
+          "en": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora.",
+          "ko": "공개 멀티모달 코퍼스의 체계적인 큐레이션을 중심으로 하는 학습 파이프라인을 통해 일반 및 과학적 이해도를 모두 강화한 Qwen3.5-9B-Base 기반의 조밀한 9B 파라미터 멀티모달 모델인 InnovatorVL-v2를 소개합니다."
+        },
+        {
+          "en": "The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment.",
+          "ko": "학습 파이프라인은 데이터 선택, 지시어 합성, 혼합 최적화, 토큰 수준 신용 할당을 결합합니다."
+        },
+        {
+          "en": "Recursive self-improvement guides data scoring and retention-range search for continued pre-training.",
+          "ko": "재귀적 자기 개선은 지속 사전 학습을 위한 데이터 채점 및 유지 범위 탐색을 안내합니다."
+        },
+        {
+          "en": "For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors.",
+          "ko": "감독 미세 조정의 경우, 실패 유도 합성을 통해 개발 세트 오류에서 식별된 문제 유형에 대한 증거 기반 지시어를 생성합니다."
+        },
+        {
+          "en": "Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure.",
+          "ko": "선택된 합성 예제는 동일한 큐레이션 절차를 사용한 공동 선택 전에 원본 지시어와 결합됩니다."
+        },
+        {
+          "en": "Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks.",
+          "ko": "이어 순위 기반 혼합 최적화는 MergeMix의 모델 병합 프락시를 적용하여 벤치마크 내 순위를 사용하여 유지된 데이터의 비율을 선택합니다."
+        },
+        {
+          "en": "For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens.",
+          "ko": "강화 학습을 위해 시퀀스 수준의 이점을 토큰 간에 재분배하는 결과 조건부 시각적 신용(Outcome-Conditioned Visual Credit, OVC)을 적용하는 시각적 증거 보정 강화 학습(VEC-RL)을 소개합니다."
+        },
+        {
+          "en": "Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category.",
+          "ko": "22개의 벤치마크에서 InnovatorVL-v2는 일반, 과학, 공간 이해도에서 각각 80.18, 59.71, 61.56의 평균 점수를 달성하여 모든 비교 기준 모델을 모든 범주에서 앞섭니다."
+        },
+        {
+          "en": "Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
+          "ko": "Qwen3.5-9B와 비교하여 InnovatorVL-v2는 일반 및 과학 평균을 각각 3.32점, 17.70점 향상시키며 22개 벤치마크 중 21개에서 성능을 능가합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure.",
+            "ko": "선택된 합성 예제는 동일한 큐레이션 절차를 사용한 공동 선택 전에 원본 지시어와 결합됩니다."
+          },
+          {
+            "en": "Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks.",
+            "ko": "이어 순위 기반 혼합 최적화는 MergeMix의 모델 병합 프락시를 적용하여 벤치마크 내 순위를 사용하여 유지된 데이터의 비율을 선택합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora.",
+            "ko": "공개 멀티모달 코퍼스의 체계적인 큐레이션을 중심으로 하는 학습 파이프라인을 통해 일반 및 과학적 이해도를 모두 강화한 Qwen3.5-9B-Base 기반의 조밀한 9B 파라미터 멀티모달 모델인 InnovatorVL-v2를 소개합니다."
+          },
+          {
+            "en": "The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment.",
+            "ko": "학습 파이프라인은 데이터 선택, 지시어 합성, 혼합 최적화, 토큰 수준 신용 할당을 결합합니다."
+          },
+          {
+            "en": "For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors.",
+            "ko": "감독 미세 조정의 경우, 실패 유도 합성을 통해 개발 세트 오류에서 식별된 문제 유형에 대한 증거 기반 지시어를 생성합니다."
+          },
+          {
+            "en": "For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens.",
+            "ko": "강화 학습을 위해 시퀀스 수준의 이점을 토큰 간에 재분배하는 결과 조건부 시각적 신용(Outcome-Conditioned Visual Credit, OVC)을 적용하는 시각적 증거 보정 강화 학습(VEC-RL)을 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Recursive self-improvement guides data scoring and retention-range search for continued pre-training.",
+            "ko": "재귀적 자기 개선은 지속 사전 학습을 위한 데이터 채점 및 유지 범위 탐색을 안내합니다."
+          },
+          {
+            "en": "Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category.",
+            "ko": "22개의 벤치마크에서 InnovatorVL-v2는 일반, 과학, 공간 이해도에서 각각 80.18, 59.71, 61.56의 평균 점수를 달성하여 모든 비교 기준 모델을 모든 범주에서 앞섭니다."
+          },
+          {
+            "en": "Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
+            "ko": "Qwen3.5-9B와 비교하여 InnovatorVL-v2는 일반 및 과학 평균을 각각 3.32점, 17.70점 향상시키며 22개 벤치마크 중 21개에서 성능을 능가합니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "reinforcement",
+          "ko": "강화",
+          "sentence": "For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens.",
+          "sentenceKo": "강화 학습을 위해 시퀀스 수준의 이점을 토큰 간에 재분배하는 결과 조건부 시각적 신용(Outcome-Conditioned Visual Credit, OVC)을 적용하는 시각적 증거 보정 강화 학습(VEC-RL)을 소개합니다."
+        },
+        {
+          "word": "optimisation",
+          "ko": "최적화",
+          "sentence": "The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment.",
+          "sentenceKo": "학습 파이프라인은 데이터 선택, 지시어 합성, 혼합 최적화, 토큰 수준 신용 할당을 결합합니다."
+        },
+        {
+          "word": "self-improvement",
+          "ko": "자기 개선",
+          "sentence": "Recursive self-improvement guides data scoring and retention-range search for continued pre-training.",
+          "sentenceKo": "재귀적 자기 개선은 지속 사전 학습을 위한 데이터 채점 및 유지 범위 탐색을 안내합니다."
+        },
+        {
+          "word": "understanding",
+          "ko": "이해",
+          "sentence": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora.",
+          "sentenceKo": "공개 멀티모달 코퍼스의 체계적인 큐레이션을 중심으로 하는 학습 파이프라인을 통해 일반 및 과학적 이해도를 모두 강화한 Qwen3.5-9B-Base 기반의 조밀한 9B 파라미터 멀티모달 모델인 InnovatorVL-v2를 소개합니다."
+        },
+        {
+          "word": "scientific",
+          "ko": "과학적",
+          "sentence": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora.",
+          "sentenceKo": "공개 멀티모달 코퍼스의 체계적인 큐레이션을 중심으로 하는 학습 파이프라인을 통해 일반 및 과학적 이해도를 모두 강화한 Qwen3.5-9B-Base 기반의 조밀한 9B 파라미터 멀티모달 모델인 InnovatorVL-v2를 소개합니다."
+        },
+        {
+          "word": "selection",
+          "ko": "선택",
+          "sentence": "The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment.",
+          "sentenceKo": "학습 파이프라인은 데이터 선택, 지시어 합성, 혼합 최적화, 토큰 수준 신용 할당을 결합합니다."
+        },
+        {
+          "word": "instruction",
+          "ko": "지시어",
+          "sentence": "The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment.",
+          "sentenceKo": "학습 파이프라인은 데이터 선택, 지시어 합성, 혼합 최적화, 토큰 수준 신용 할당을 결합합니다."
+        },
+        {
+          "word": "respectively",
+          "ko": "각각",
+          "sentence": "Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category.",
+          "sentenceKo": "22개의 벤치마크에서 InnovatorVL-v2는 일반, 과학, 공간 이해도에서 각각 80.18, 59.71, 61.56의 평균 점수를 달성하여 모든 비교 기준 모델을 모든 범주에서 앞섭니다."
+        },
+        {
+          "word": "innovator",
+          "ko": "혁신가",
+          "sentence": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora.",
+          "sentenceKo": "공개 멀티모달 코퍼스의 체계적인 큐레이션을 중심으로 하는 학습 파이프라인을 통해 일반 및 과학적 이해도를 모두 강화한 Qwen3.5-9B-Base 기반의 조밀한 9B 파라미터 멀티모달 모델인 InnovatorVL-v2를 소개합니다."
+        },
+        {
+          "word": "curation",
+          "ko": "큐레이션",
+          "sentence": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora.",
+          "sentenceKo": "공개 멀티모달 코퍼스의 체계적인 큐레이션을 중심으로 하는 학습 파이프라인을 통해 일반 및 과학적 이해도를 모두 강화한 Qwen3.5-9B-Base 기반의 조밀한 9B 파라미터 멀티모달 모델인 InnovatorVL-v2를 소개합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.21257",
+        "arxiv": "https://arxiv.org/abs/2612.21257",
+        "pdf": "https://arxiv.org/pdf/2612.21257",
+        "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness"
+      },
+      "githubStars": 3,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-16T05:27:48.320Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
+    {
       "id": "2612.21234",
       "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
       "authors": [
@@ -22,7 +218,7 @@
         "Shafiq Joty"
       ],
       "publishedAt": "2026-12-13T00:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 10,
       "keywords": [
         "LLM judges",
         "autonomous coding agents",
@@ -255,7 +451,7 @@
         "Kai Chen"
       ],
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "upvotes": 18,
+      "upvotes": 19,
       "keywords": [
         "recursive self-improvement",
         "self-improvement",
@@ -958,7 +1154,7 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 24,
+      "githubStars": 29,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
@@ -10006,7 +10202,7 @@
         "pdf": "https://arxiv.org/pdf/2610.35385",
         "github": "https://github.com/HexaFuture/EmbodiedLab"
       },
-      "githubStars": 78,
+      "githubStars": 77,
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
