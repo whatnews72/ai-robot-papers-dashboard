@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:46:20.714Z",
+  "updatedAt": "2026-12-18T17:13:05.506Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,246 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.09490",
+      "title": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery",
+      "authors": [
+        "Gan Zhang",
+        "Xu Huang",
+        "Hubert He",
+        "JiaEn Yee",
+        "Taoyuze Lv",
+        "Sen Yang",
+        "Han Hao",
+        "Suman Raj",
+        "Bin Cao",
+        "Zijian Zhang",
+        "Bram Hoex",
+        "David Ming Segura",
+        "Gabriel Gibberd",
+        "Huichi Zhou",
+        "Matthew Hart",
+        "Qibin Sun",
+        "Shixiang Tang",
+        "Wenjie Zhang",
+        "Yan Song",
+        "Yang Cao",
+        "Yingheng Wang",
+        "Yuchen Zeng",
+        "Qianxiao Li",
+        "Tianyu Shi",
+        "Kedar Hippalgaonkar",
+        "Tomasz Bednarz",
+        "Anton van den Hengel",
+        "Jun Wang",
+        "Carla P. Gomes",
+        "Tonio Buonassisi",
+        "Gerbrand Ceder",
+        "Philip Torr",
+        "Jessica Yajie Jiang",
+        "Varinia Bernales",
+        "Dong Gong",
+        "Zekun Ren",
+        "Alán Aspuru-Guzik",
+        "Ian Foster",
+        "Philippe Schwaller",
+        "Tong Xie"
+      ],
+      "publishedAt": "2026-12-06T07:57:21.000Z",
+      "upvotes": 1,
+      "keywords": [
+        "language models",
+        "closed-loop experimental tasks",
+        "multimodal spectral reasoning",
+        "sim-to-bench gap",
+        "agent-proposed experiments"
+      ],
+      "categories": [
+        "AI 과학자",
+        "자율 실험실"
+      ],
+      "aiSummary": {
+        "en": "AISLE evaluates language models on real closed-loop laboratory experiments, revealing a large simulation-to-hardware gap and failures in safety, fault diagnosis, and replication despite strong simulated performance.",
+        "ko": "AISLE은 실제 폐루프 실험실 실험을 통해 언어 모델을 평가하며, 뛰어난 시뮬레이션 성능에도 불구하고 큰 시뮬레이션-하드웨어 격차와 안전성, 결함 진단, 재현에서의 실패를 드러냅니다."
+      },
+      "abstract": {
+        "en": "Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments. Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware. Here we introduce AI Scientists' Last Exam (AISLE), an open, distributed network of automated laboratories that executes agent-proposed experiments on real instruments and returns live measurements to guide every subsequent decision. We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time. We find that digital proficiency does not certify laboratory readiness. Models faced a steep sim-to-bench gap: on comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware, because the simulator lacks the saturation and measurement noise of physical hardware. Even runs that reached their target often failed on safety or diagnosis. In simulated safety tests, 73% of the runs that reached the target violated the safety constraint at least once, and in 35% of all runs the first proposal violated it before any feedback was available. When hardware was perturbed without warning, 62% of runs recovered the target, yet none diagnosed an instrument fault; most attributed the change to sample chemistry instead. No model led across tasks, performance often did not transfer between them, and single-run successes frequently failed to replicate. By scoring complete, repeated trajectories of live laboratory experiments, AISLE makes nature the last verifier on the path towards closed-loop scientific discovery.",
+        "ko": "인공지능(AI)은 이제 건식 실험실(dry-lab) 벤치마크에서 뛰어난 성능을 보이며, AI 과학자가 실제 실험을 설계하고 실행할 수 있을 것이라는 기대를 높이고 있습니다. 그러나 이러한 벤치마크는 저렴하고 결정론적이며 초기화 가능한 피드백을 제공하는 반면, 물리적 발견은 유한한 예산, 노이즈가 많은 센서, 성능이 저하되는 하드웨어의 제약을 받는 비가역적인 폐루프(closed-loop)를 통해 진행됩니다. 여기서 우리는 에이전트가 제안한 실험을 실제 장비에서 실행하고 실시간 측정값을 반환하여 모든 후속 결정을 유도하는 개방형 분산 자동화 실험실 네트워크인 'AI 과학자의 최종 시험(AISLE)'을 소개합니다. 저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다. 그 결과, 디지털 숙련도가 실험실 준비 상태를 보증하지 않는다는 사실을 발견했습니다. 모델들은 가파른 시뮬레이션-실험실(sim-to-bench) 격차에 직면했습니다. 유사한 최적화 작업에서 성공률은 시뮬레이션의 87%에서 물리적 하드웨어의 7%로 떨어졌는데, 이는 시뮬레이터가 물리적 하드웨어의 포화 현상과 측정 노이즈를 반영하지 못하기 때문입니다. 목표에 도달한 실행조차도 안전성이나 진단에서 실패하는 경우가 많았습니다. 시뮬레이션된 안전성 테스트에서 목표에 도달한 실행의 73%가 안전 제약 조건을 최소 한 번 이상 위반했으며, 전체 실행의 35%에서는 피드백이 제공되기도 전에 첫 번째 제안부터 제약 조건을 위반했습니다. 경고 없이 하드웨어에 교란이 발생했을 때 62%의 실행이 목표를 회복했으나, 장비 결함을 진단한 경우는 전혀 없었으며, 대부분 그 변화를 시료의 화학적 성질 탓으로 돌렸습니다. 어떤 모델도 모든 작업에서 우위를 차지하지 못했고, 성능은 작업 간에 잘 전이되지 않았으며, 단일 실행의 성공은 자주 재현에 실패했습니다. 실제 실험의 완전하고 반복적인 궤적을 평가함으로써, AISLE은 폐루프 과학적 발견을 향한 경로에서 자연을 최종 검증자로 만듭니다."
+      },
+      "sentences": [
+        {
+          "en": "Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments.",
+          "ko": "인공지능(AI)은 이제 건식 실험실(dry-lab) 벤치마크에서 뛰어난 성능을 보이며, AI 과학자가 실제 실험을 설계하고 실행할 수 있을 것이라는 기대를 높이고 있습니다."
+        },
+        {
+          "en": "Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware.",
+          "ko": "그러나 이러한 벤치마크는 저렴하고 결정론적이며 초기화 가능한 피드백을 제공하는 반면, 물리적 발견은 유한한 예산, 노이즈가 많은 센서, 성능이 저하되는 하드웨어의 제약을 받는 비가역적인 폐루프(closed-loop)를 통해 진행됩니다."
+        },
+        {
+          "en": "Here we introduce AI Scientists' Last Exam (AISLE), an open, distributed network of automated laboratories that executes agent-proposed experiments on real instruments and returns live measurements to guide every subsequent decision.",
+          "ko": "여기서 우리는 에이전트가 제안한 실험을 실제 장비에서 실행하고 실시간 측정값을 반환하여 모든 후속 결정을 유도하는 개방형 분산 자동화 실험실 네트워크인 'AI 과학자의 최종 시험(AISLE)'을 소개합니다."
+        },
+        {
+          "en": "We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time.",
+          "ko": "저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다."
+        },
+        {
+          "en": "We find that digital proficiency does not certify laboratory readiness.",
+          "ko": "그 결과, 디지털 숙련도가 실험실 준비 상태를 보증하지 않는다는 사실을 발견했습니다."
+        },
+        {
+          "en": "Models faced a steep sim-to-bench gap: on comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware, because the simulator lacks the saturation and measurement noise of physical hardware.",
+          "ko": "모델들은 가파른 시뮬레이션-실험실(sim-to-bench) 격차에 직면했습니다. 유사한 최적화 작업에서 성공률은 시뮬레이션의 87%에서 물리적 하드웨어의 7%로 떨어졌는데, 이는 시뮬레이터가 물리적 하드웨어의 포화 현상과 측정 노이즈를 반영하지 못하기 때문입니다."
+        },
+        {
+          "en": "Even runs that reached their target often failed on safety or diagnosis.",
+          "ko": "목표에 도달한 실행조차도 안전성이나 진단에서 실패하는 경우가 많았습니다."
+        },
+        {
+          "en": "In simulated safety tests, 73% of the runs that reached the target violated the safety constraint at least once, and in 35% of all runs the first proposal violated it before any feedback was available.",
+          "ko": "시뮬레이션된 안전성 테스트에서 목표에 도달한 실행의 73%가 안전 제약 조건을 최소 한 번 이상 위반했으며, 전체 실행의 35%에서는 피드백이 제공되기도 전에 첫 번째 제안부터 제약 조건을 위반했습니다."
+        },
+        {
+          "en": "When hardware was perturbed without warning, 62% of runs recovered the target, yet none diagnosed an instrument fault; most attributed the change to sample chemistry instead.",
+          "ko": "경고 없이 하드웨어에 교란이 발생했을 때 62%의 실행이 목표를 회복했으나, 장비 결함을 진단한 경우는 전혀 없었으며, 대부분 그 변화를 시료의 화학적 성질 탓으로 돌렸습니다."
+        },
+        {
+          "en": "No model led across tasks, performance often did not transfer between them, and single-run successes frequently failed to replicate.",
+          "ko": "어떤 모델도 모든 작업에서 우위를 차지하지 못했고, 성능은 작업 간에 잘 전이되지 않았으며, 단일 실행의 성공은 자주 재현에 실패했습니다."
+        },
+        {
+          "en": "By scoring complete, repeated trajectories of live laboratory experiments, AISLE makes nature the last verifier on the path towards closed-loop scientific discovery.",
+          "ko": "실제 실험의 완전하고 반복적인 궤적을 평가함으로써, AISLE은 폐루프 과학적 발견을 향한 경로에서 자연을 최종 검증자로 만듭니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments.",
+            "ko": "인공지능(AI)은 이제 건식 실험실(dry-lab) 벤치마크에서 뛰어난 성능을 보이며, AI 과학자가 실제 실험을 설계하고 실행할 수 있을 것이라는 기대를 높이고 있습니다."
+          },
+          {
+            "en": "Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware.",
+            "ko": "그러나 이러한 벤치마크는 저렴하고 결정론적이며 초기화 가능한 피드백을 제공하는 반면, 물리적 발견은 유한한 예산, 노이즈가 많은 센서, 성능이 저하되는 하드웨어의 제약을 받는 비가역적인 폐루프(closed-loop)를 통해 진행됩니다."
+          },
+          {
+            "en": "We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time.",
+            "ko": "저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다."
+          },
+          {
+            "en": "Even runs that reached their target often failed on safety or diagnosis.",
+            "ko": "목표에 도달한 실행조차도 안전성이나 진단에서 실패하는 경우가 많았습니다."
+          },
+          {
+            "en": "No model led across tasks, performance often did not transfer between them, and single-run successes frequently failed to replicate.",
+            "ko": "어떤 모델도 모든 작업에서 우위를 차지하지 못했고, 성능은 작업 간에 잘 전이되지 않았으며, 단일 실행의 성공은 자주 재현에 실패했습니다."
+          },
+          {
+            "en": "By scoring complete, repeated trajectories of live laboratory experiments, AISLE makes nature the last verifier on the path towards closed-loop scientific discovery.",
+            "ko": "실제 실험의 완전하고 반복적인 궤적을 평가함으로써, AISLE은 폐루프 과학적 발견을 향한 경로에서 자연을 최종 검증자로 만듭니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "Here we introduce AI Scientists' Last Exam (AISLE), an open, distributed network of automated laboratories that executes agent-proposed experiments on real instruments and returns live measurements to guide every subsequent decision.",
+            "ko": "여기서 우리는 에이전트가 제안한 실험을 실제 장비에서 실행하고 실시간 측정값을 반환하여 모든 후속 결정을 유도하는 개방형 분산 자동화 실험실 네트워크인 'AI 과학자의 최종 시험(AISLE)'을 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "We find that digital proficiency does not certify laboratory readiness.",
+            "ko": "그 결과, 디지털 숙련도가 실험실 준비 상태를 보증하지 않는다는 사실을 발견했습니다."
+          },
+          {
+            "en": "Models faced a steep sim-to-bench gap: on comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware, because the simulator lacks the saturation and measurement noise of physical hardware.",
+            "ko": "모델들은 가파른 시뮬레이션-실험실(sim-to-bench) 격차에 직면했습니다. 유사한 최적화 작업에서 성공률은 시뮬레이션의 87%에서 물리적 하드웨어의 7%로 떨어졌는데, 이는 시뮬레이터가 물리적 하드웨어의 포화 현상과 측정 노이즈를 반영하지 못하기 때문입니다."
+          },
+          {
+            "en": "In simulated safety tests, 73% of the runs that reached the target violated the safety constraint at least once, and in 35% of all runs the first proposal violated it before any feedback was available.",
+            "ko": "시뮬레이션된 안전성 테스트에서 목표에 도달한 실행의 73%가 안전 제약 조건을 최소 한 번 이상 위반했으며, 전체 실행의 35%에서는 피드백이 제공되기도 전에 첫 번째 제안부터 제약 조건을 위반했습니다."
+          },
+          {
+            "en": "When hardware was perturbed without warning, 62% of runs recovered the target, yet none diagnosed an instrument fault; most attributed the change to sample chemistry instead.",
+            "ko": "경고 없이 하드웨어에 교란이 발생했을 때 62%의 실행이 목표를 회복했으나, 장비 결함을 진단한 경우는 전혀 없었으며, 대부분 그 변화를 시료의 화학적 성질 탓으로 돌렸습니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "experiments",
+          "ko": "실험",
+          "sentence": "Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments.",
+          "sentenceKo": "인공지능(AI)은 이제 건식 실험실(dry-lab) 벤치마크에서 뛰어난 성능을 보이며, AI 과학자가 실제 실험을 설계하고 실행할 수 있을 것이라는 기대를 높이고 있습니다."
+        },
+        {
+          "word": "optimization",
+          "ko": "최적화",
+          "sentence": "We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time.",
+          "sentenceKo": "저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다."
+        },
+        {
+          "word": "multimodal",
+          "ko": "다중 모달",
+          "sentence": "We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time.",
+          "sentenceKo": "저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다."
+        },
+        {
+          "word": "intelligence",
+          "ko": "지능",
+          "sentence": "Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments.",
+          "sentenceKo": "인공지능(AI)은 이제 건식 실험실(dry-lab) 벤치마크에서 뛰어난 성능을 보이며, AI 과학자가 실제 실험을 설계하고 실행할 수 있을 것이라는 기대를 높이고 있습니다."
+        },
+        {
+          "word": "physical",
+          "ko": "물리적",
+          "sentence": "Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware.",
+          "sentenceKo": "그러나 이러한 벤치마크는 저렴하고 결정론적이며 초기화 가능한 피드백을 제공하는 반면, 물리적 발견은 유한한 예산, 노이즈가 많은 센서, 성능이 저하되는 하드웨어의 제약을 받는 비가역적인 폐루프(closed-loop)를 통해 진행됩니다."
+        },
+        {
+          "word": "reasoning",
+          "ko": "추론",
+          "sentence": "We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time.",
+          "sentenceKo": "저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다."
+        },
+        {
+          "word": "hardware",
+          "ko": "하드웨어",
+          "sentence": "Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware.",
+          "sentenceKo": "그러나 이러한 벤치마크는 저렴하고 결정론적이며 초기화 가능한 피드백을 제공하는 반면, 물리적 발견은 유한한 예산, 노이즈가 많은 센서, 성능이 저하되는 하드웨어의 제약을 받는 비가역적인 폐루프(closed-loop)를 통해 진행됩니다."
+        },
+        {
+          "word": "language",
+          "ko": "언어",
+          "sentence": "We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time.",
+          "sentenceKo": "저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다."
+        },
+        {
+          "word": "spectral",
+          "ko": "분광",
+          "sentence": "We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time.",
+          "sentenceKo": "저희는 4,303회의 실제 실험과 49,033분의 실험 시간을 바탕으로 최적화, 안전성, 적응형 강건성, 다중 모달 분광 추론을 아우르는 폐루프 실험 작업에 대해 9개의 언어 모델을 평가했습니다."
+        },
+        {
+          "word": "measurement",
+          "ko": "측정",
+          "sentence": "Models faced a steep sim-to-bench gap: on comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware, because the simulator lacks the saturation and measurement noise of physical hardware.",
+          "sentenceKo": "모델들은 가파른 시뮬레이션-실험실(sim-to-bench) 격차에 직면했습니다. 유사한 최적화 작업에서 성공률은 시뮬레이션의 87%에서 물리적 하드웨어의 7%로 떨어졌는데, 이는 시뮬레이터가 물리적 하드웨어의 포화 현상과 측정 노이즈를 반영하지 못하기 때문입니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.09490",
+        "arxiv": "https://arxiv.org/abs/2612.09490",
+        "pdf": "https://arxiv.org/pdf/2612.09490",
+        "github": "https://github.com/MasterAI-EAM/ai-scientists-last-exam"
+      },
+      "githubStars": 4,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-18T17:13:05.506Z",
+      "citations": {
+        "count": 0,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2612.25628",
       "title": "FEAL: The First Exam for Agentic Laboratories",
@@ -120,7 +360,7 @@
         "Yuan \"Emily\" Xue"
       ],
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -337,8 +577,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-17T05:20:00.169Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -511,12 +751,12 @@
         "pdf": "https://arxiv.org/pdf/2612.23625",
         "github": "https://github.com/Jeryi-Sun/ai-science-navigator"
       },
-      "githubStars": 3,
+      "githubStars": 4,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-16T11:28:54.043Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -541,7 +781,7 @@
         "Linfeng Zhang"
       ],
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "upvotes": 40,
+      "upvotes": 39,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -712,7 +952,7 @@
       "collectedAt": "2026-12-16T05:27:48.320Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -937,7 +1177,7 @@
       "collectedAt": "2026-12-15T09:17:03.393Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1118,12 +1358,12 @@
         "pdf": "https://arxiv.org/pdf/2612.18769",
         "github": "https://github.com/hypervolve-ai/rsi-compass"
       },
-      "githubStars": 33,
+      "githubStars": 34,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1310,7 +1550,7 @@
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1486,7 +1726,7 @@
       "collectedAt": "2026-12-10T02:04:43.514Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1662,12 +1902,12 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 44,
+      "githubStars": 52,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1880,7 +2120,7 @@
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2065,7 +2305,7 @@
       "collectedAt": "2026-12-05T06:58:39.511Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2246,7 +2486,7 @@
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2407,7 +2647,7 @@
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2592,7 +2832,7 @@
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2766,8 +3006,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2990,7 +3230,7 @@
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3172,7 +3412,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3348,7 +3588,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3542,7 +3782,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3571,7 +3811,7 @@
         "Weihao Xuan"
       ],
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "upvotes": 31,
+      "upvotes": 29,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -3739,7 +3979,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3930,7 +4170,7 @@
       "collectedAt": "2026-11-26T20:46:42.366Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4102,7 +4342,7 @@
       "collectedAt": "2026-11-20T19:29:13.158Z",
       "citations": {
         "count": 3,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4124,7 +4364,7 @@
         "Tao Yu"
       ],
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "upvotes": 147,
+      "upvotes": 144,
       "keywords": [
         "agentic robotics",
         "foundation model",
@@ -4313,7 +4553,7 @@
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
         "count": 5,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4490,7 +4730,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4665,7 +4905,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4874,7 +5114,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5126,7 +5366,7 @@
       "collectedAt": "2026-11-10T19:10:09.558Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5157,7 +5397,7 @@
         "Sergios Gatidis"
       ],
       "publishedAt": "2026-11-06T00:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 12,
       "keywords": [
         "foundation models",
         "latent embeddings",
@@ -5370,7 +5610,7 @@
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5549,8 +5789,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5748,7 +5988,7 @@
       "collectedAt": "2026-11-05T19:19:31.559Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5935,7 +6175,7 @@
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6134,7 +6374,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6312,7 +6552,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6508,7 +6748,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6735,7 +6975,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6948,7 +7188,7 @@
       "collectedAt": "2026-11-02T05:23:15.084Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7171,7 +7411,7 @@
       "collectedAt": "2026-11-01T05:24:05.713Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7373,8 +7613,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7572,7 +7812,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7766,7 +8006,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7984,8 +8224,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8160,7 +8400,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8371,8 +8611,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 10,
-        "source": "OpenAlex"
+        "count": 6,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8620,8 +8860,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 5,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8802,7 +9042,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8995,7 +9235,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9177,7 +9417,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9360,7 +9600,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9541,7 +9781,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9736,7 +9976,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9917,7 +10157,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10110,7 +10350,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 5,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10500,7 +10740,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10714,8 +10954,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 6,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10911,8 +11151,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11117,8 +11357,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 13,
-        "source": "OpenAlex"
+        "count": 10,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
     },
@@ -11312,8 +11552,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 3,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-26T04:08:48.950Z"
     },
@@ -11506,7 +11746,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11781,7 +12021,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 3,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -11960,7 +12200,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12169,8 +12409,8 @@
       "githubStars": 249,
       "translatedBy": "gemini",
       "citations": {
-        "count": 12,
-        "source": "OpenAlex"
+        "count": 10,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12378,8 +12618,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 11,
-        "source": "OpenAlex"
+        "count": 8,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     }
