@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:26:47.088Z",
+  "updatedAt": "2026-12-20T16:37:41.104Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,185 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.29183",
+      "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+      "authors": [
+        "Hao Chen",
+        "Zhe Jiang",
+        "Jun Zhu",
+        "Feng Liu",
+        "Fenghua Ling",
+        "Peiqin Zhuang",
+        "Haobo Li",
+        "Xinyu Gu",
+        "Lei Bai"
+      ],
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "upvotes": 1,
+      "keywords": [],
+      "categories": [
+        "LLM 에이전트",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research. Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-science data remains insufficiently assessed. We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types. Tasks require agents to complete long-horizon scientific workflows, integrating heterogeneous data and implementing domain-specific methods to produce research-quality datasets. Unlike existing QA benchmarks that rely on matching reference answers, our evaluation combines comparisons with expert products and validation against independent observations, enabling assessment of whether agent-generated products match or surpass expert-reference quality. Across 11 LLMs and 17 model--harness configurations, 59.2\\% of outcomes pass scientific-consistency checks, but only 15.0\\% reach expert-reference quality or higher and 0.7\\% outperform expert references on independent validation. Our empirical results suggest that reliable execution remains a key bottleneck in scientific data production, even when methods are prescribed. EarthDataBench provides a testbed for advancing research-ready data production in Earth science and assessing improvements beyond expert references.",
+        "ko": "이질적인 지구 데이터를 신뢰할 수 있는 과학적 산출물로 변환하는 작업은 복잡하고 노동 집약적인 처리를 요구하며, 이는 연구의 속도와 규모를 제한합니다. 대형 언어 모델(LLM) 에이전트가 다양한 과학적 작업 자동화에서 성공을 거두었음에도 불구하고, 연구 수준의 지구과학 데이터를 생성하는 능력은 아직 충분히 평가되지 않았습니다. 본 연구에서는 7가지 지구과학 주제와 다양한 데이터 소스, 처리 메커니즘, 산출물 유형을 아우르는 40개의 실행 가능한 논문 기반 작업 벤치마크인 EarthDataBench를 소개합니다. 작업은 에이전트가 이질적 데이터를 통합하고 도메인 특화 기법을 구현하여 연구 수준의 데이터셋을 생성하는 장기(long-horizon) 과학적 워크플로우를 완수할 것을 요구합니다. 참조 정답과의 일치 여부에 의존하는 기존의 QA 벤치마크와 달리, 우리의 평가는 전문가 산출물과의 비교 및 독립적 관측값에 대한 검증을 결합하여 에이전트가 생성한 산출물이 전문가 참조 품질과 같거나 이를 상회하는지 평가할 수 있게 합니다. 11개의 LLM과 17개의 모델-하네스 조합에 걸쳐, 결과의 59.2\\%가 과학적 일관성 검증을 통과했으나, 전문가 참조 품질 이상에 도달한 경우는 15.0\\%에 불과했고 독립적 검증에서 전문가 참조를 능가한 경우는 0.7\\%에 그쳤습니다. 우리의 실증적 결과는 방법이 주어져 있을 때조차도 신뢰할 수 있는 실행이 과학적 데이터 생산에서 여전히 핵심적인 병목 현상임을 시사합니다. EarthDataBench는 지구과학에서 연구용 데이터 생산을 발전시키고 전문가 참조를 넘어선 개선을 평가하기 위한 테스트베드를 제공합니다."
+      },
+      "sentences": [
+        {
+          "en": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research.",
+          "ko": "이질적인 지구 데이터를 신뢰할 수 있는 과학적 산출물로 변환하는 작업은 복잡하고 노동 집약적인 처리를 요구하며, 이는 연구의 속도와 규모를 제한합니다."
+        },
+        {
+          "en": "Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-science data remains insufficiently assessed.",
+          "ko": "대형 언어 모델(LLM) 에이전트가 다양한 과학적 작업 자동화에서 성공을 거두었음에도 불구하고, 연구 수준의 지구과학 데이터를 생성하는 능력은 아직 충분히 평가되지 않았습니다."
+        },
+        {
+          "en": "We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types.",
+          "ko": "본 연구에서는 7가지 지구과학 주제와 다양한 데이터 소스, 처리 메커니즘, 산출물 유형을 아우르는 40개의 실행 가능한 논문 기반 작업 벤치마크인 EarthDataBench를 소개합니다."
+        },
+        {
+          "en": "Tasks require agents to complete long-horizon scientific workflows, integrating heterogeneous data and implementing domain-specific methods to produce research-quality datasets.",
+          "ko": "작업은 에이전트가 이질적 데이터를 통합하고 도메인 특화 기법을 구현하여 연구 수준의 데이터셋을 생성하는 장기(long-horizon) 과학적 워크플로우를 완수할 것을 요구합니다."
+        },
+        {
+          "en": "Unlike existing QA benchmarks that rely on matching reference answers, our evaluation combines comparisons with expert products and validation against independent observations, enabling assessment of whether agent-generated products match or surpass expert-reference quality.",
+          "ko": "참조 정답과의 일치 여부에 의존하는 기존의 QA 벤치마크와 달리, 우리의 평가는 전문가 산출물과의 비교 및 독립적 관측값에 대한 검증을 결합하여 에이전트가 생성한 산출물이 전문가 참조 품질과 같거나 이를 상회하는지 평가할 수 있게 합니다."
+        },
+        {
+          "en": "Across 11 LLMs and 17 model--harness configurations, 59.2\\% of outcomes pass scientific-consistency checks, but only 15.0\\% reach expert-reference quality or higher and 0.7\\% outperform expert references on independent validation.",
+          "ko": "11개의 LLM과 17개의 모델-하네스 조합에 걸쳐, 결과의 59.2\\%가 과학적 일관성 검증을 통과했으나, 전문가 참조 품질 이상에 도달한 경우는 15.0\\%에 불과했고 독립적 검증에서 전문가 참조를 능가한 경우는 0.7\\%에 그쳤습니다."
+        },
+        {
+          "en": "Our empirical results suggest that reliable execution remains a key bottleneck in scientific data production, even when methods are prescribed.",
+          "ko": "우리의 실증적 결과는 방법이 주어져 있을 때조차도 신뢰할 수 있는 실행이 과학적 데이터 생산에서 여전히 핵심적인 병목 현상임을 시사합니다."
+        },
+        {
+          "en": "EarthDataBench provides a testbed for advancing research-ready data production in Earth science and assessing improvements beyond expert references.",
+          "ko": "EarthDataBench는 지구과학에서 연구용 데이터 생산을 발전시키고 전문가 참조를 넘어선 개선을 평가하기 위한 테스트베드를 제공합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research.",
+            "ko": "이질적인 지구 데이터를 신뢰할 수 있는 과학적 산출물로 변환하는 작업은 복잡하고 노동 집약적인 처리를 요구하며, 이는 연구의 속도와 규모를 제한합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types.",
+            "ko": "본 연구에서는 7가지 지구과학 주제와 다양한 데이터 소스, 처리 메커니즘, 산출물 유형을 아우르는 40개의 실행 가능한 논문 기반 작업 벤치마크인 EarthDataBench를 소개합니다."
+          },
+          {
+            "en": "Tasks require agents to complete long-horizon scientific workflows, integrating heterogeneous data and implementing domain-specific methods to produce research-quality datasets.",
+            "ko": "작업은 에이전트가 이질적 데이터를 통합하고 도메인 특화 기법을 구현하여 연구 수준의 데이터셋을 생성하는 장기(long-horizon) 과학적 워크플로우를 완수할 것을 요구합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-science data remains insufficiently assessed.",
+            "ko": "대형 언어 모델(LLM) 에이전트가 다양한 과학적 작업 자동화에서 성공을 거두었음에도 불구하고, 연구 수준의 지구과학 데이터를 생성하는 능력은 아직 충분히 평가되지 않았습니다."
+          },
+          {
+            "en": "Unlike existing QA benchmarks that rely on matching reference answers, our evaluation combines comparisons with expert products and validation against independent observations, enabling assessment of whether agent-generated products match or surpass expert-reference quality.",
+            "ko": "참조 정답과의 일치 여부에 의존하는 기존의 QA 벤치마크와 달리, 우리의 평가는 전문가 산출물과의 비교 및 독립적 관측값에 대한 검증을 결합하여 에이전트가 생성한 산출물이 전문가 참조 품질과 같거나 이를 상회하는지 평가할 수 있게 합니다."
+          },
+          {
+            "en": "Across 11 LLMs and 17 model--harness configurations, 59.2\\% of outcomes pass scientific-consistency checks, but only 15.0\\% reach expert-reference quality or higher and 0.7\\% outperform expert references on independent validation.",
+            "ko": "11개의 LLM과 17개의 모델-하네스 조합에 걸쳐, 결과의 59.2\\%가 과학적 일관성 검증을 통과했으나, 전문가 참조 품질 이상에 도달한 경우는 15.0\\%에 불과했고 독립적 검증에서 전문가 참조를 능가한 경우는 0.7\\%에 그쳤습니다."
+          },
+          {
+            "en": "Our empirical results suggest that reliable execution remains a key bottleneck in scientific data production, even when methods are prescribed.",
+            "ko": "우리의 실증적 결과는 방법이 주어져 있을 때조차도 신뢰할 수 있는 실행이 과학적 데이터 생산에서 여전히 핵심적인 병목 현상임을 시사합니다."
+          },
+          {
+            "en": "EarthDataBench provides a testbed for advancing research-ready data production in Earth science and assessing improvements beyond expert references.",
+            "ko": "EarthDataBench는 지구과학에서 연구용 데이터 생산을 발전시키고 전문가 참조를 넘어선 개선을 평가하기 위한 테스트베드를 제공합니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "heterogeneous",
+          "ko": "이질적인",
+          "sentence": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research.",
+          "sentenceKo": "이질적인 지구 데이터를 신뢰할 수 있는 과학적 산출물로 변환하는 작업은 복잡하고 노동 집약적인 처리를 요구하며, 이는 연구의 속도와 규모를 제한합니다."
+        },
+        {
+          "word": "research-quality",
+          "ko": "연구 수준의",
+          "sentence": "Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-science data remains insufficiently assessed.",
+          "sentenceKo": "대형 언어 모델(LLM) 에이전트가 다양한 과학적 작업 자동화에서 성공을 거두었음에도 불구하고, 연구 수준의 지구과학 데이터를 생성하는 능력은 아직 충분히 평가되지 않았습니다."
+        },
+        {
+          "word": "earth-science",
+          "ko": "지구과학",
+          "sentence": "Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-science data remains insufficiently assessed.",
+          "sentenceKo": "대형 언어 모델(LLM) 에이전트가 다양한 과학적 작업 자동화에서 성공을 거두었음에도 불구하고, 연구 수준의 지구과학 데이터를 생성하는 능력은 아직 충분히 평가되지 않았습니다."
+        },
+        {
+          "word": "expert-reference",
+          "ko": "전문가 참조",
+          "sentence": "Unlike existing QA benchmarks that rely on matching reference answers, our evaluation combines comparisons with expert products and validation against independent observations, enabling assessment of whether agent-generated products match or surpass expert-reference quality.",
+          "sentenceKo": "참조 정답과의 일치 여부에 의존하는 기존의 QA 벤치마크와 달리, 우리의 평가는 전문가 산출물과의 비교 및 독립적 관측값에 대한 검증을 결합하여 에이전트가 생성한 산출물이 전문가 참조 품질과 같거나 이를 상회하는지 평가할 수 있게 합니다."
+        },
+        {
+          "word": "scientific",
+          "ko": "과학적인",
+          "sentence": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research.",
+          "sentenceKo": "이질적인 지구 데이터를 신뢰할 수 있는 과학적 산출물로 변환하는 작업은 복잡하고 노동 집약적인 처리를 요구하며, 이는 연구의 속도와 규모를 제한합니다."
+        },
+        {
+          "word": "labor-intensive",
+          "ko": "노동 집약적인",
+          "sentence": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research.",
+          "sentenceKo": "이질적인 지구 데이터를 신뢰할 수 있는 과학적 산출물로 변환하는 작업은 복잡하고 노동 집약적인 처리를 요구하며, 이는 연구의 속도와 규모를 제한합니다."
+        },
+        {
+          "word": "validation",
+          "ko": "검증",
+          "sentence": "Unlike existing QA benchmarks that rely on matching reference answers, our evaluation combines comparisons with expert products and validation against independent observations, enabling assessment of whether agent-generated products match or surpass expert-reference quality.",
+          "sentenceKo": "참조 정답과의 일치 여부에 의존하는 기존의 QA 벤치마크와 달리, 우리의 평가는 전문가 산출물과의 비교 및 독립적 관측값에 대한 검증을 결합하여 에이전트가 생성한 산출물이 전문가 참조 품질과 같거나 이를 상회하는지 평가할 수 있게 합니다."
+        },
+        {
+          "word": "production",
+          "ko": "생산",
+          "sentence": "Our empirical results suggest that reliable execution remains a key bottleneck in scientific data production, even when methods are prescribed.",
+          "sentenceKo": "우리의 실증적 결과는 방법이 주어져 있을 때조차도 신뢰할 수 있는 실행이 과학적 데이터 생산에서 여전히 핵심적인 병목 현상임을 시사합니다."
+        },
+        {
+          "word": "insufficiently",
+          "ko": "불충분하게",
+          "sentence": "Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce research-quality Earth-science data remains insufficiently assessed.",
+          "sentenceKo": "대형 언어 모델(LLM) 에이전트가 다양한 과학적 작업 자동화에서 성공을 거두었음에도 불구하고, 연구 수준의 지구과학 데이터를 생성하는 능력은 아직 충분히 평가되지 않았습니다."
+        },
+        {
+          "word": "paper-derived",
+          "ko": "논문 기반의",
+          "sentence": "We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types.",
+          "sentenceKo": "본 연구에서는 7가지 지구과학 주제와 다양한 데이터 소스, 처리 메커니즘, 산출물 유형을 아우르는 40개의 실행 가능한 논문 기반 작업 벤치마크인 EarthDataBench를 소개합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.29183",
+        "arxiv": "https://arxiv.org/abs/2612.29183",
+        "pdf": "https://arxiv.org/pdf/2612.29183",
+        "github": null
+      },
+      "githubStars": null,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-20T16:37:41.104Z",
+      "citations": {
+        "count": 0,
+        "source": "OpenAlex"
+      }
+    },
     {
       "id": "2612.09490",
       "title": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery",
@@ -248,7 +427,7 @@
       "collectedAt": "2026-12-18T17:13:05.506Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -578,7 +757,7 @@
       "collectedAt": "2026-12-17T05:20:00.169Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -756,7 +935,7 @@
       "collectedAt": "2026-12-16T11:28:54.043Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -952,7 +1131,7 @@
       "collectedAt": "2026-12-16T05:27:48.320Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1177,7 +1356,7 @@
       "collectedAt": "2026-12-15T09:17:03.393Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1363,7 +1542,7 @@
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1549,8 +1728,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -1726,7 +1905,7 @@
       "collectedAt": "2026-12-10T02:04:43.514Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1902,12 +2081,12 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 75,
+      "githubStars": 82,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2120,7 +2299,7 @@
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2305,7 +2484,7 @@
       "collectedAt": "2026-12-05T06:58:39.511Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2486,7 +2665,7 @@
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2646,8 +2825,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -2832,7 +3011,7 @@
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3006,8 +3185,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -3230,7 +3409,7 @@
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3412,7 +3591,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3588,7 +3767,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3781,8 +3960,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -3979,7 +4158,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -4170,7 +4349,7 @@
       "collectedAt": "2026-11-26T20:46:42.366Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -4341,8 +4520,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-20T19:29:13.158Z",
       "citations": {
-        "count": 3,
-        "source": "Semantic Scholar"
+        "count": 4,
+        "source": "OpenAlex"
       }
     },
     {
@@ -4552,8 +4731,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 5,
-        "source": "Semantic Scholar"
+        "count": 6,
+        "source": "OpenAlex"
       }
     },
     {
@@ -4729,8 +4908,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -4905,7 +5084,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -5114,7 +5293,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -5366,7 +5545,7 @@
       "collectedAt": "2026-11-10T19:10:09.558Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -5610,7 +5789,7 @@
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -5789,8 +5968,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -5987,8 +6166,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-05T19:19:31.559Z",
       "citations": {
-        "count": 1,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -6175,7 +6354,7 @@
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -6374,7 +6553,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -6552,7 +6731,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -6747,8 +6926,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -6974,8 +7153,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 2,
-        "source": "Semantic Scholar"
+        "count": 4,
+        "source": "OpenAlex"
       }
     },
     {
@@ -7188,7 +7367,7 @@
       "collectedAt": "2026-11-02T05:23:15.084Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -7410,8 +7589,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T05:24:05.713Z",
       "citations": {
-        "count": 1,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -7613,8 +7792,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -7812,7 +7991,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -8006,7 +8185,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -8224,8 +8403,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 2,
-        "source": "Semantic Scholar"
+        "count": 4,
+        "source": "OpenAlex"
       }
     },
     {
@@ -8400,7 +8579,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 2,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -8611,8 +8790,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 6,
-        "source": "Semantic Scholar"
+        "count": 16,
+        "source": "OpenAlex"
       }
     },
     {
@@ -8860,8 +9039,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 4,
-        "source": "Semantic Scholar"
+        "count": 7,
+        "source": "OpenAlex"
       }
     },
     {
@@ -9041,8 +9220,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 2,
-        "source": "Semantic Scholar"
+        "count": 3,
+        "source": "OpenAlex"
       }
     },
     {
@@ -9235,7 +9414,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -9417,7 +9596,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -9600,7 +9779,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -9781,7 +9960,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -9976,7 +10155,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -10157,7 +10336,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -10349,8 +10528,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 5,
-        "source": "Semantic Scholar"
+        "count": 6,
+        "source": "OpenAlex"
       }
     },
     {
@@ -10740,7 +10919,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -10954,8 +11133,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 4,
-        "source": "Semantic Scholar"
+        "count": 7,
+        "source": "OpenAlex"
       }
     },
     {
@@ -11152,7 +11331,7 @@
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
         "count": 4,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -11357,8 +11536,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 10,
-        "source": "Semantic Scholar"
+        "count": 13,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
     },
@@ -11552,8 +11731,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 2,
-        "source": "Semantic Scholar"
+        "count": 4,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-26T04:08:48.950Z"
     },
@@ -11746,7 +11925,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12021,7 +12200,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 4,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12200,7 +12379,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12409,8 +12588,8 @@
       "githubStars": 249,
       "translatedBy": "gemini",
       "citations": {
-        "count": 10,
-        "source": "Semantic Scholar"
+        "count": 16,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12618,8 +12797,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 8,
-        "source": "Semantic Scholar"
+        "count": 16,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     }
