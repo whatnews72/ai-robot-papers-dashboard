@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:22:23.213Z",
+  "updatedAt": "2026-12-20T04:26:47.088Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -360,7 +360,7 @@
         "Yuan \"Emily\" Xue"
       ],
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "upvotes": 49,
+      "upvotes": 52,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -596,7 +596,7 @@
         "Ji-Rong Wen"
       ],
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "upvotes": 23,
+      "upvotes": 24,
       "keywords": [],
       "categories": [
         "기타"
@@ -1902,7 +1902,7 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 67,
+      "githubStars": 75,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
