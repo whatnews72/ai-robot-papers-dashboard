@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:37:41.104Z",
+  "updatedAt": "2026-12-21T04:53:16.305Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -539,7 +539,7 @@
         "Yuan \"Emily\" Xue"
       ],
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "upvotes": 52,
+      "upvotes": 54,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -2081,7 +2081,7 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 82,
+      "githubStars": 90,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
