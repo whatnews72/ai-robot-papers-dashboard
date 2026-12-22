@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:08:49.840Z",
+  "updatedAt": "2026-12-22T18:36:28.129Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,634 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.34082",
+      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+      "authors": [
+        "Xuanhe Zhou",
+        "Tianjie Hu",
+        "Xusheng Xu",
+        "Xiaoxiao Hu",
+        "Yukai Wu",
+        "Ding Wang",
+        "Buke Hu",
+        "Hongxu Liu",
+        "Jianqiao Deng",
+        "Hongtao Xue",
+        "Runqing Zhang",
+        "Zhixin Cui",
+        "Mingyu Gao",
+        "Nuozhou Fang",
+        "Shixuan Zhu",
+        "Jiaxin Tian",
+        "Fan Wu",
+        "Hongbin Liu",
+        "Zhenghao Fang",
+        "Gui-Lu Long"
+      ],
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "upvotes": 15,
+      "keywords": [],
+      "categories": [
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observe and which resources it can use. Executable verifiers check solutions against mathematical constraints and physical tolerances. We evaluate 14 model-harness configurations across 308 scored runs. The mean overall score across configurations is 0.3109. GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans). On the three inference tasks, even the best configuration averages only 0.2393.",
+        "ko": "양자 실험을 자율적으로 수행하기 위해, AI 에이전트는 회로를 설계하고, 하드웨어 제약 조건에 맞게 적응시키며, 노이즈가 있는 측정값을 사용하여 다음에 테스트할 내용을 결정해야 합니다. 기존의 벤치마크는 회로 설계에 뛰어난 에이전트가 실험 데이터로부터 물리적 파라미터도 추론할 수 있는지는 거의 평가하지 않습니다. 저희는 8개의 태스크 패밀리에 걸쳐 20개의 양자 실험실 워크플로우로 구성된 벤치마크인 RealQ-Bench를 소개합니다. 7개의 시뮬레이션 및 13개의 하드웨어 지향 워크플로우는 큐비트 그리드에 회로 매핑하기부터 스펙트럼에서 들뜬 에너지 추정하기까지 다양합니다. 각 태스크는 에이전트가 관찰할 수 있는 것과 사용할 수 있는 리소스를 명시합니다. 실행 가능한 검증기는 수학적 제약 조건과 물리적 허용 오차에 대해 솔루션을 확인합니다. 저희는 308회의 채점된 실행에 걸쳐 14개의 모델-하네스 구성을 평가합니다. 구성 전체의 평균 전체 점수는 0.3109입니다. Codex를 탑재한 GPT-6.3 Astra가 전체 1위(0.5869)를 차지하고 4개의 컴파일 태스크 모두에서 만점을 받았지만, 아카이브된 스캔을 통한 펄스 캘리브레이션에서는 13위에 그쳤습니다. 3개의 추론 태스크에서는 가장 우수한 구성조차도 평균 0.2393에 불과합니다."
+      },
+      "sentences": [
+        {
+          "en": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next.",
+          "ko": "양자 실험을 자율적으로 수행하기 위해, AI 에이전트는 회로를 설계하고, 하드웨어 제약 조건에 맞게 적응시키며, 노이즈가 있는 측정값을 사용하여 다음에 테스트할 내용을 결정해야 합니다."
+        },
+        {
+          "en": "Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data.",
+          "ko": "기존의 벤치마크는 회로 설계에 뛰어난 에이전트가 실험 데이터로부터 물리적 파라미터도 추론할 수 있는지는 거의 평가하지 않습니다."
+        },
+        {
+          "en": "We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families.",
+          "ko": "저희는 8개의 태스크 패밀리에 걸쳐 20개의 양자 실험실 워크플로우로 구성된 벤치마크인 RealQ-Bench를 소개합니다."
+        },
+        {
+          "en": "The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra.",
+          "ko": "7개의 시뮬레이션 및 13개의 하드웨어 지향 워크플로우는 큐비트 그리드에 회로 매핑하기부터 스펙트럼에서 들뜬 에너지 추정하기까지 다양합니다."
+        },
+        {
+          "en": "Each task specifies what the agent can observe and which resources it can use.",
+          "ko": "각 태스크는 에이전트가 관찰할 수 있는 것과 사용할 수 있는 리소스를 명시합니다."
+        },
+        {
+          "en": "Executable verifiers check solutions against mathematical constraints and physical tolerances.",
+          "ko": "실행 가능한 검증기는 수학적 제약 조건과 물리적 허용 오차에 대해 솔루션을 확인합니다."
+        },
+        {
+          "en": "We evaluate 14 model-harness configurations across 308 scored runs.",
+          "ko": "저희는 308회의 채점된 실행에 걸쳐 14개의 모델-하네스 구성을 평가합니다."
+        },
+        {
+          "en": "The mean overall score across configurations is 0.3109.",
+          "ko": "구성 전체의 평균 전체 점수는 0.3109입니다."
+        },
+        {
+          "en": "GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans).",
+          "ko": "Codex를 탑재한 GPT-6.3 Astra가 전체 1위(0.5869)를 차지하고 4개의 컴파일 태스크 모두에서 만점을 받았지만, 아카이브된 스캔을 통한 펄스 캘리브레이션에서는 13위에 그쳤습니다."
+        },
+        {
+          "en": "On the three inference tasks, even the best configuration averages only 0.2393.",
+          "ko": "3개의 추론 태스크에서는 가장 우수한 구성조차도 평균 0.2393에 불과합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next.",
+            "ko": "양자 실험을 자율적으로 수행하기 위해, AI 에이전트는 회로를 설계하고, 하드웨어 제약 조건에 맞게 적응시키며, 노이즈가 있는 측정값을 사용하여 다음에 테스트할 내용을 결정해야 합니다."
+          },
+          {
+            "en": "Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data.",
+            "ko": "기존의 벤치마크는 회로 설계에 뛰어난 에이전트가 실험 데이터로부터 물리적 파라미터도 추론할 수 있는지는 거의 평가하지 않습니다."
+          },
+          {
+            "en": "The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra.",
+            "ko": "7개의 시뮬레이션 및 13개의 하드웨어 지향 워크플로우는 큐비트 그리드에 회로 매핑하기부터 스펙트럼에서 들뜬 에너지 추정하기까지 다양합니다."
+          },
+          {
+            "en": "Each task specifies what the agent can observe and which resources it can use.",
+            "ko": "각 태스크는 에이전트가 관찰할 수 있는 것과 사용할 수 있는 리소스를 명시합니다."
+          },
+          {
+            "en": "Executable verifiers check solutions against mathematical constraints and physical tolerances.",
+            "ko": "실행 가능한 검증기는 수학적 제약 조건과 물리적 허용 오차에 대해 솔루션을 확인합니다."
+          },
+          {
+            "en": "We evaluate 14 model-harness configurations across 308 scored runs.",
+            "ko": "저희는 308회의 채점된 실행에 걸쳐 14개의 모델-하네스 구성을 평가합니다."
+          },
+          {
+            "en": "The mean overall score across configurations is 0.3109.",
+            "ko": "구성 전체의 평균 전체 점수는 0.3109입니다."
+          },
+          {
+            "en": "GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans).",
+            "ko": "Codex를 탑재한 GPT-6.3 Astra가 전체 1위(0.5869)를 차지하고 4개의 컴파일 태스크 모두에서 만점을 받았지만, 아카이브된 스캔을 통한 펄스 캘리브레이션에서는 13위에 그쳤습니다."
+          },
+          {
+            "en": "On the three inference tasks, even the best configuration averages only 0.2393.",
+            "ko": "3개의 추론 태스크에서는 가장 우수한 구성조차도 평균 0.2393에 불과합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families.",
+            "ko": "저희는 8개의 태스크 패밀리에 걸쳐 20개의 양자 실험실 워크플로우로 구성된 벤치마크인 RealQ-Bench를 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "On the three inference tasks, even the best configuration averages only 0.2393.",
+            "ko": "3개의 추론 태스크에서는 가장 우수한 구성조차도 평균 0.2393에 불과합니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "configuration",
+          "ko": "구성",
+          "sentence": "On the three inference tasks, even the best configuration averages only 0.2393.",
+          "sentenceKo": "3개의 추론 태스크에서는 가장 우수한 구성조차도 평균 0.2393에 불과합니다."
+        },
+        {
+          "word": "mathematical",
+          "ko": "수학적",
+          "sentence": "Executable verifiers check solutions against mathematical constraints and physical tolerances.",
+          "sentenceKo": "실행 가능한 검증기는 수학적 제약 조건과 물리적 허용 오차에 대해 솔루션을 확인합니다."
+        },
+        {
+          "word": "compilation",
+          "ko": "컴파일",
+          "sentence": "GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans).",
+          "sentenceKo": "Codex를 탑재한 GPT-6.3 Astra가 전체 1위(0.5869)를 차지하고 4개의 컴파일 태스크 모두에서 만점을 받았지만, 아카이브된 스캔을 통한 펄스 캘리브레이션에서는 13위에 그쳤습니다."
+        },
+        {
+          "word": "calibration",
+          "ko": "보정",
+          "sentence": "GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans).",
+          "sentenceKo": "Codex를 탑재한 GPT-6.3 Astra가 전체 1위(0.5869)를 차지하고 4개의 컴파일 태스크 모두에서 만점을 받았지만, 아카이브된 스캔을 통한 펄스 캘리브레이션에서는 13위에 그쳤습니다."
+        },
+        {
+          "word": "constraints",
+          "ko": "제약 조건",
+          "sentence": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next.",
+          "sentenceKo": "양자 실험을 자율적으로 수행하기 위해, AI 에이전트는 회로를 설계하고, 하드웨어 제약 조건에 맞게 적응시키며, 노이즈가 있는 측정값을 사용하여 다음에 테스트할 내용을 결정해야 합니다."
+        },
+        {
+          "word": "physical",
+          "ko": "물리적",
+          "sentence": "Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data.",
+          "sentenceKo": "기존의 벤치마크는 회로 설계에 뛰어난 에이전트가 실험 데이터로부터 물리적 파라미터도 추론할 수 있는지는 거의 평가하지 않습니다."
+        },
+        {
+          "word": "simulation",
+          "ko": "시뮬레이션",
+          "sentence": "The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra.",
+          "sentenceKo": "7개의 시뮬레이션 및 13개의 하드웨어 지향 워크플로우는 큐비트 그리드에 회로 매핑하기부터 스펙트럼에서 들뜬 에너지 추정하기까지 다양합니다."
+        },
+        {
+          "word": "hardware-oriented",
+          "ko": "하드웨어 지향",
+          "sentence": "The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra.",
+          "sentenceKo": "7개의 시뮬레이션 및 13개의 하드웨어 지향 워크플로우는 큐비트 그리드에 회로 매핑하기부터 스펙트럼에서 들뜬 에너지 추정하기까지 다양합니다."
+        },
+        {
+          "word": "excitation",
+          "ko": "들뜬",
+          "sentence": "The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra.",
+          "sentenceKo": "7개의 시뮬레이션 및 13개의 하드웨어 지향 워크플로우는 큐비트 그리드에 회로 매핑하기부터 스펙트럼에서 들뜬 에너지 추정하기까지 다양합니다."
+        },
+        {
+          "word": "model-harness",
+          "ko": "모델-하네스",
+          "sentence": "We evaluate 14 model-harness configurations across 308 scored runs.",
+          "sentenceKo": "저희는 308회의 채점된 실행에 걸쳐 14개의 모델-하네스 구성을 평가합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.34082",
+        "arxiv": "https://arxiv.org/abs/2612.34082",
+        "pdf": "https://arxiv.org/pdf/2612.34082",
+        "github": null
+      },
+      "githubStars": null,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-22T18:36:28.129Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
+    {
+      "id": "2612.35038",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "authors": [
+        "Yuming Fu",
+        "Yiming Luo",
+        "Lirong Zeng",
+        "Feifei Chen",
+        "Jiahao Tang",
+        "Yixuan Ye",
+        "Linjie Li",
+        "Yang Bai",
+        "Haochen Han",
+        "Wenci Xin",
+        "Xuehao Tian",
+        "Weijia Wu",
+        "Alex Jinpeng Wang"
+      ],
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "upvotes": 6,
+      "keywords": [],
+      "categories": [
+        "AI 과학자",
+        "로봇 조작",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus-control criteria lack at least one required observation. The gap persists in 20.0% of trials that also meet all applicable sample-processing criteria. Even trials with identical partial scores can differ in whether they yield the measurements needed to answer the scientific question. Pooling successes across all eight agents increases coverage from 26 to 29 protocols. Evaluating autonomous experimentation therefore requires tracking both the steps agents complete and the evidence their actions produce.",
+        "ko": "인공지능은 문헌과 코드를 추론하는 연산 AI 과학자와 맞춤형 자동화 기반의 자율주행 실험실이라는 두 가지 단절된 트랙을 따라 과학적 발견을 발전시키고 있습니다. 신체화된 에이전트(embodied agent)가 규정된 실험을 실행하고 과학적 질문에 답하는 데 필요한 증거를 생성할 수 있습니까? 여기서 우리는 기능적 기기, 물리화학적 공정 모델, 그리고 독립적인 검증이 가능한 다양한 로봇을 결합한 8개 분야의 45가지 재현 가능한 시뮬레이션 실험 기반 벤치마크인 LabAtlas를 소개합니다. 8개의 최첨단 코딩 에이전트를 평가한 결과, 명확한 실행-증거 간극(execution-evidence gap)이 드러났습니다. 최고 성능의 시스템은 45개 중 57.8%(26개)의 프로토콜을 완료합니다. 관측이 요구되는 프로토콜의 경우, 모든 객체 조작 및 장치 제어 기준을 충족한 시도의 29.6%에 최소한 하나의 필수 관측이 누락되어 있습니다. 이 간극은 해당되는 모든 시료 처리 기준을 충족하는 시도의 20.0%에서도 여전히 지속됩니다. 부분 점수가 동일한 시조차도 과학적 질문에 답하는 데 필요한 측정을 산출하는지 여부에서는 차이가 날 수 있습니다. 8개 에이전트모두의 성공 사례를 통합해도 커버리지는 26개에서 29개 프로토콜로 늘어나는 데 그칩니다. 따라서 자율 실험을 평가하려면 에이전트가 완료하는 단계와 그들의 행동이 산출하는 증거를 모두 추적해야 합니다."
+      },
+      "sentences": [
+        {
+          "en": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+          "ko": "인공지능은 문헌과 코드를 추론하는 연산 AI 과학자와 맞춤형 자동화 기반의 자율주행 실험실이라는 두 가지 단절된 트랙을 따라 과학적 발견을 발전시키고 있습니다."
+        },
+        {
+          "en": "Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question?",
+          "ko": "신체화된 에이전트(embodied agent)가 규정된 실험을 실행하고 과학적 질문에 답하는 데 필요한 증거를 생성할 수 있습니까?"
+        },
+        {
+          "en": "Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification.",
+          "ko": "여기서 우리는 기능적 기기, 물리화학적 공정 모델, 그리고 독립적인 검증이 가능한 다양한 로봇을 결합한 8개 분야의 45가지 재현 가능한 시뮬레이션 실험 기반 벤치마크인 LabAtlas를 소개합니다."
+        },
+        {
+          "en": "Evaluating eight frontier coding agents reveals a clear execution-evidence gap.",
+          "ko": "8개의 최첨단 코딩 에이전트를 평가한 결과, 명확한 실행-증거 간극(execution-evidence gap)이 드러났습니다."
+        },
+        {
+          "en": "The leading system completes 57.8% of protocols (26 of 45).",
+          "ko": "최고 성능의 시스템은 45개 중 57.8%(26개)의 프로토콜을 완료합니다."
+        },
+        {
+          "en": "On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus-control criteria lack at least one required observation.",
+          "ko": "관측이 요구되는 프로토콜의 경우, 모든 객체 조작 및 장치 제어 기준을 충족한 시도의 29.6%에 최소한 하나의 필수 관측이 누락되어 있습니다."
+        },
+        {
+          "en": "The gap persists in 20.0% of trials that also meet all applicable sample-processing criteria.",
+          "ko": "이 간극은 해당되는 모든 시료 처리 기준을 충족하는 시도의 20.0%에서도 여전히 지속됩니다."
+        },
+        {
+          "en": "Even trials with identical partial scores can differ in whether they yield the measurements needed to answer the scientific question.",
+          "ko": "부분 점수가 동일한 시조차도 과학적 질문에 답하는 데 필요한 측정을 산출하는지 여부에서는 차이가 날 수 있습니다."
+        },
+        {
+          "en": "Pooling successes across all eight agents increases coverage from 26 to 29 protocols.",
+          "ko": "8개 에이전트모두의 성공 사례를 통합해도 커버리지는 26개에서 29개 프로토콜로 늘어나는 데 그칩니다."
+        },
+        {
+          "en": "Evaluating autonomous experimentation therefore requires tracking both the steps agents complete and the evidence their actions produce.",
+          "ko": "따라서 자율 실험을 평가하려면 에이전트가 완료하는 단계와 그들의 행동이 산출하는 증거를 모두 추적해야 합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+            "ko": "인공지능은 문헌과 코드를 추론하는 연산 AI 과학자와 맞춤형 자동화 기반의 자율주행 실험실이라는 두 가지 단절된 트랙을 따라 과학적 발견을 발전시키고 있습니다."
+          },
+          {
+            "en": "Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question?",
+            "ko": "신체화된 에이전트(embodied agent)가 규정된 실험을 실행하고 과학적 질문에 답하는 데 필요한 증거를 생성할 수 있습니까?"
+          },
+          {
+            "en": "Evaluating eight frontier coding agents reveals a clear execution-evidence gap.",
+            "ko": "8개의 최첨단 코딩 에이전트를 평가한 결과, 명확한 실행-증거 간극(execution-evidence gap)이 드러났습니다."
+          },
+          {
+            "en": "Even trials with identical partial scores can differ in whether they yield the measurements needed to answer the scientific question.",
+            "ko": "부분 점수가 동일한 시조차도 과학적 질문에 답하는 데 필요한 측정을 산출하는지 여부에서는 차이가 날 수 있습니다."
+          },
+          {
+            "en": "Pooling successes across all eight agents increases coverage from 26 to 29 protocols.",
+            "ko": "8개 에이전트모두의 성공 사례를 통합해도 커버리지는 26개에서 29개 프로토콜로 늘어나는 데 그칩니다."
+          },
+          {
+            "en": "Evaluating autonomous experimentation therefore requires tracking both the steps agents complete and the evidence their actions produce.",
+            "ko": "따라서 자율 실험을 평가하려면 에이전트가 완료하는 단계와 그들의 행동이 산출하는 증거를 모두 추적해야 합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification.",
+            "ko": "여기서 우리는 기능적 기기, 물리화학적 공정 모델, 그리고 독립적인 검증이 가능한 다양한 로봇을 결합한 8개 분야의 45가지 재현 가능한 시뮬레이션 실험 기반 벤치마크인 LabAtlas를 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "The leading system completes 57.8% of protocols (26 of 45).",
+            "ko": "최고 성능의 시스템은 45개 중 57.8%(26개)의 프로토콜을 완료합니다."
+          },
+          {
+            "en": "On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus-control criteria lack at least one required observation.",
+            "ko": "관측이 요구되는 프로토콜의 경우, 모든 객체 조작 및 장치 제어 기준을 충족한 시도의 29.6%에 최소한 하나의 필수 관측이 누락되어 있습니다."
+          },
+          {
+            "en": "The gap persists in 20.0% of trials that also meet all applicable sample-processing criteria.",
+            "ko": "이 간극은 해당되는 모든 시료 처리 기준을 충족하는 시도의 20.0%에서도 여전히 지속됩니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "physical-chemical",
+          "ko": "물리화학적",
+          "sentence": "Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification.",
+          "sentenceKo": "여기서 우리는 기능적 기기, 물리화학적 공정 모델, 그리고 독립적인 검증이 가능한 다양한 로봇을 결합한 8개 분야의 45가지 재현 가능한 시뮬레이션 실험 기반 벤치마크인 LabAtlas를 소개합니다."
+        },
+        {
+          "word": "execution-evidence",
+          "ko": "실행-증거",
+          "sentence": "Evaluating eight frontier coding agents reveals a clear execution-evidence gap.",
+          "sentenceKo": "8개의 최첨단 코딩 에이전트를 평가한 결과, 명확한 실행-증거 간극(execution-evidence gap)이 드러났습니다."
+        },
+        {
+          "word": "experimentation",
+          "ko": "실험",
+          "sentence": "Evaluating autonomous experimentation therefore requires tracking both the steps agents complete and the evidence their actions produce.",
+          "sentenceKo": "따라서 자율 실험을 평가하려면 에이전트가 완료하는 단계와 그들의 행동이 산출하는 증거를 모두 추적해야 합니다."
+        },
+        {
+          "word": "intelligence",
+          "ko": "지능",
+          "sentence": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+          "sentenceKo": "인공지능은 문헌과 코드를 추론하는 연산 AI 과학자와 맞춤형 자동화 기반의 자율주행 실험실이라는 두 가지 단절된 트랙을 따라 과학적 발견을 발전시키고 있습니다."
+        },
+        {
+          "word": "verification",
+          "ko": "검증",
+          "sentence": "Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification.",
+          "sentenceKo": "여기서 우리는 기능적 기기, 물리화학적 공정 모델, 그리고 독립적인 검증이 가능한 다양한 로봇을 결합한 8개 분야의 45가지 재현 가능한 시뮬레이션 실험 기반 벤치마크인 LabAtlas를 소개합니다."
+        },
+        {
+          "word": "scientific",
+          "ko": "과학적",
+          "sentence": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+          "sentenceKo": "인공지능은 문헌과 코드를 추론하는 연산 AI 과학자와 맞춤형 자동화 기반의 자율주행 실험실이라는 두 가지 단절된 트랙을 따라 과학적 발견을 발전시키고 있습니다."
+        },
+        {
+          "word": "observation",
+          "ko": "관측",
+          "sentence": "On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus-control criteria lack at least one required observation.",
+          "sentenceKo": "관측이 요구되는 프로토콜의 경우, 모든 객체 조작 및 장치 제어 기준을 충족한 시도의 29.6%에 최소한 하나의 필수 관측이 누락되어 있습니다."
+        },
+        {
+          "word": "computational",
+          "ko": "연산",
+          "sentence": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+          "sentenceKo": "인공지능은 문헌과 코드를 추론하는 연산 AI 과학자와 맞춤형 자동화 기반의 자율주행 실험실이라는 두 가지 단절된 트랙을 따라 과학적 발견을 발전시키고 있습니다."
+        },
+        {
+          "word": "automation",
+          "ko": "자동화",
+          "sentence": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+          "sentenceKo": "인공지능은 문헌과 코드를 추론하는 연산 AI 과학자와 맞춤형 자동화 기반의 자율주행 실험실이라는 두 가지 단절된 트랙을 따라 과학적 발견을 발전시키고 있습니다."
+        },
+        {
+          "word": "evidence",
+          "ko": "증거",
+          "sentence": "Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question?",
+          "sentenceKo": "신체화된 에이전트(embodied agent)가 규정된 실험을 실행하고 과학적 질문에 답하는 데 필요한 증거를 생성할 수 있습니까?"
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.35038",
+        "arxiv": "https://arxiv.org/abs/2612.35038",
+        "pdf": "https://arxiv.org/pdf/2612.35038",
+        "github": "https://github.com/CSU-JPG/LabAtlas"
+      },
+      "githubStars": 5,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-22T18:36:28.129Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
+    {
+      "id": "2606.31037",
+      "title": "Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories",
+      "authors": [
+        "Yuhan Wu",
+        "Yan Xia",
+        "Zhao Jin",
+        "Tao Li",
+        "Yuheng Zhang",
+        "Zhen Zhao",
+        "Pei Ren",
+        "Rui Jian",
+        "Huirong Cai",
+        "Yanyu Nie",
+        "Enwen Hu",
+        "Haowen Wang",
+        "Wuyang Zhang",
+        "Xiaobo Li",
+        "Yanyong Zhang",
+        "Jian Tang",
+        "Zhengping Che"
+      ],
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "upvotes": 0,
+      "keywords": [],
+      "categories": [
+        "로봇 조작",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Chemical laboratories are designed for human use, motivating humanoid robots that can work at existing workstations and dexterously operate laboratory tools. Laboratory tasks require both quantitative precision and multistep execution, yet existing benchmarks do not jointly assess these requirements and operation completion. We introduce Labimus, a simulation platform and benchmark for humanoid dexterous manipulation in chemical laboratories. Labimus reconstructs laboratory scenes and 110 assets from real workstations with high geometric and physical fidelity. It supports articulated instruments, particle-based powder simulation, and real-time instrument readouts. Based on real laboratory standard operating procedures, the task suite includes ten procedures spanning 19 skills across seven categories. Instrument states separately measure operation completion and quantitative target attainment, while checkpoints track progress through multistep procedures. We evaluate six representative policies on nine atomic tasks and three multistep procedures. On stirrer setup, Fast-WAM achieves 96.0% operation completion, but only 64.7% of trials meet the specified tolerance. The best procedure success rates are 0% for balance preparation and taring, 8.7% for pipetting, and 32.0% for bimanual handover. On real-robot stirrer setup, adding our simulated data improves π_{0.5}'s completion rate from 44% to 80% and precision pass rate from 8% to 16%. Our benchmark and code will be publicly available upon acceptance.",
+        "ko": "화학 실험실은 인간이 사용하도록 설계되었으며, 기존 작업장에서 일하고 실험실 도구를 능숙하게 조작할 수 있는 휴머노이드 로봇의 개발 동기가 됩니다. 실험실 작업은 정량적 정밀성과 다단계 실행을 모두 요구하지만, 기존 벤치마크는 이러한 요구 사항과 작업 완료 여부를 함께 평가하지 않습니다. 저희는 화학 실험실에서의 휴머노이드 정밀 조작을 위한 시뮬레이션 플랫폼이자 벤치마크인 Labimus를 소개합니다. Labimus는 실제 작업장의 실험실 장면과 110개의 자산을 높은 기하학적 및 물리적 충실도로 재구축합니다. 관절형 기기, 입자 기반 분말 시뮬레이션, 실시간 계기 판독값을 지원합니다. 실제 실험실 표준 운영 절차를 바탕으로, 이 작업 스위트는 7개 카테고리에 걸쳐 19개의 기술을 아우르는 10가지 절차를 포함합니다. 기기 상태는 작업 완료와 정량적 목표 달성 여부를 별도로 측정하며, 체크포인트는 다단계 절차를 통한 진행 상황을 추적합니다. 저희는 9개의 원자적 작업과 3개의 다단계 절차에 대해 6가지 대표적인 정책을 평가합니다. 교반기 설정에서 Fast-WAM은 96.0%의 작업 완료율을 달성했지만, 지정된 허용 오차를 충족한 시도는 64.7%에 불과했습니다. 최고의 절차 성공률은 저울 준비 및 영점 조절(taring)의 경우 0%, 피펫팅의 경우 8.7%, 양손 핸드오버의 경우 32.0%입니다. 실제 로봇 교반기 설정에서, 시뮬레이션된 데이터를 추가하면 $\\pi_{0.5}$의 완료율이 44%에서 80%로, 정밀도 통과율이 8%에서 16%로 향상됩니다. 저희의 벤치마크와 코드는 생수락 시 공개될 예정입니다."
+      },
+      "sentences": [
+        {
+          "en": "Chemical laboratories are designed for human use, motivating humanoid robots that can work at existing workstations and dexterously operate laboratory tools.",
+          "ko": "화학 실험실은 인간이 사용하도록 설계되었으며, 기존 작업장에서 일하고 실험실 도구를 능숙하게 조작할 수 있는 휴머노이드 로봇의 개발 동기가 됩니다."
+        },
+        {
+          "en": "Laboratory tasks require both quantitative precision and multistep execution, yet existing benchmarks do not jointly assess these requirements and operation completion.",
+          "ko": "실험실 작업은 정량적 정밀성과 다단계 실행을 모두 요구하지만, 기존 벤치마크는 이러한 요구 사항과 작업 완료 여부를 함께 평가하지 않습니다."
+        },
+        {
+          "en": "We introduce Labimus, a simulation platform and benchmark for humanoid dexterous manipulation in chemical laboratories.",
+          "ko": "저희는 화학 실험실에서의 휴머노이드 정밀 조작을 위한 시뮬레이션 플랫폼이자 벤치마크인 Labimus를 소개합니다."
+        },
+        {
+          "en": "Labimus reconstructs laboratory scenes and 110 assets from real workstations with high geometric and physical fidelity.",
+          "ko": "Labimus는 실제 작업장의 실험실 장면과 110개의 자산을 높은 기하학적 및 물리적 충실도로 재구축합니다."
+        },
+        {
+          "en": "It supports articulated instruments, particle-based powder simulation, and real-time instrument readouts.",
+          "ko": "관절형 기기, 입자 기반 분말 시뮬레이션, 실시간 계기 판독값을 지원합니다."
+        },
+        {
+          "en": "Based on real laboratory standard operating procedures, the task suite includes ten procedures spanning 19 skills across seven categories.",
+          "ko": "실제 실험실 표준 운영 절차를 바탕으로, 이 작업 스위트는 7개 카테고리에 걸쳐 19개의 기술을 아우르는 10가지 절차를 포함합니다."
+        },
+        {
+          "en": "Instrument states separately measure operation completion and quantitative target attainment, while checkpoints track progress through multistep procedures.",
+          "ko": "기기 상태는 작업 완료와 정량적 목표 달성 여부를 별도로 측정하며, 체크포인트는 다단계 절차를 통한 진행 상황을 추적합니다."
+        },
+        {
+          "en": "We evaluate six representative policies on nine atomic tasks and three multistep procedures.",
+          "ko": "저희는 9개의 원자적 작업과 3개의 다단계 절차에 대해 6가지 대표적인 정책을 평가합니다."
+        },
+        {
+          "en": "On stirrer setup, Fast-WAM achieves 96.0% operation completion, but only 64.7% of trials meet the specified tolerance.",
+          "ko": "교반기 설정에서 Fast-WAM은 96.0%의 작업 완료율을 달성했지만, 지정된 허용 오차를 충족한 시도는 64.7%에 불과했습니다."
+        },
+        {
+          "en": "The best procedure success rates are 0% for balance preparation and taring, 8.7% for pipetting, and 32.0% for bimanual handover.",
+          "ko": "최고의 절차 성공률은 저울 준비 및 영점 조절(taring)의 경우 0%, 피펫팅의 경우 8.7%, 양손 핸드오버의 경우 32.0%입니다."
+        },
+        {
+          "en": "On real-robot stirrer setup, adding our simulated data improves π_{0.5}'s completion rate from 44% to 80% and precision pass rate from 8% to 16%.",
+          "ko": "실제 로봇 교반기 설정에서, 시뮬레이션된 데이터를 추가하면 $\\pi_{0.5}$의 완료율이 44%에서 80%로, 정밀도 통과율이 8%에서 16%로 향상됩니다."
+        },
+        {
+          "en": "Our benchmark and code will be publicly available upon acceptance.",
+          "ko": "저희의 벤치마크와 코드는 생수락 시 공개될 예정입니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Chemical laboratories are designed for human use, motivating humanoid robots that can work at existing workstations and dexterously operate laboratory tools.",
+            "ko": "화학 실험실은 인간이 사용하도록 설계되었으며, 기존 작업장에서 일하고 실험실 도구를 능숙하게 조작할 수 있는 휴머노이드 로봇의 개발 동기가 됩니다."
+          },
+          {
+            "en": "Laboratory tasks require both quantitative precision and multistep execution, yet existing benchmarks do not jointly assess these requirements and operation completion.",
+            "ko": "실험실 작업은 정량적 정밀성과 다단계 실행을 모두 요구하지만, 기존 벤치마크는 이러한 요구 사항과 작업 완료 여부를 함께 평가하지 않습니다."
+          },
+          {
+            "en": "Labimus reconstructs laboratory scenes and 110 assets from real workstations with high geometric and physical fidelity.",
+            "ko": "Labimus는 실제 작업장의 실험실 장면과 110개의 자산을 높은 기하학적 및 물리적 충실도로 재구축합니다."
+          },
+          {
+            "en": "It supports articulated instruments, particle-based powder simulation, and real-time instrument readouts.",
+            "ko": "관절형 기기, 입자 기반 분말 시뮬레이션, 실시간 계기 판독값을 지원합니다."
+          },
+          {
+            "en": "Based on real laboratory standard operating procedures, the task suite includes ten procedures spanning 19 skills across seven categories.",
+            "ko": "실제 실험실 표준 운영 절차를 바탕으로, 이 작업 스위트는 7개 카테고리에 걸쳐 19개의 기술을 아우르는 10가지 절차를 포함합니다."
+          },
+          {
+            "en": "Instrument states separately measure operation completion and quantitative target attainment, while checkpoints track progress through multistep procedures.",
+            "ko": "기기 상태는 작업 완료와 정량적 목표 달성 여부를 별도로 측정하며, 체크포인트는 다단계 절차를 통한 진행 상황을 추적합니다."
+          },
+          {
+            "en": "We evaluate six representative policies on nine atomic tasks and three multistep procedures.",
+            "ko": "저희는 9개의 원자적 작업과 3개의 다단계 절차에 대해 6가지 대표적인 정책을 평가합니다."
+          },
+          {
+            "en": "Our benchmark and code will be publicly available upon acceptance.",
+            "ko": "저희의 벤치마크와 코드는 생수락 시 공개될 예정입니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce Labimus, a simulation platform and benchmark for humanoid dexterous manipulation in chemical laboratories.",
+            "ko": "저희는 화학 실험실에서의 휴머노이드 정밀 조작을 위한 시뮬레이션 플랫폼이자 벤치마크인 Labimus를 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "On stirrer setup, Fast-WAM achieves 96.0% operation completion, but only 64.7% of trials meet the specified tolerance.",
+            "ko": "교반기 설정에서 Fast-WAM은 96.0%의 작업 완료율을 달성했지만, 지정된 허용 오차를 충족한 시도는 64.7%에 불과했습니다."
+          },
+          {
+            "en": "The best procedure success rates are 0% for balance preparation and taring, 8.7% for pipetting, and 32.0% for bimanual handover.",
+            "ko": "최고의 절차 성공률은 저울 준비 및 영점 조절(taring)의 경우 0%, 피펫팅의 경우 8.7%, 양손 핸드오버의 경우 32.0%입니다."
+          },
+          {
+            "en": "On real-robot stirrer setup, adding our simulated data improves π_{0.5}'s completion rate from 44% to 80% and precision pass rate from 8% to 16%.",
+            "ko": "실제 로봇 교반기 설정에서, 시뮬레이션된 데이터를 추가하면 $\\pi_{0.5}$의 완료율이 44%에서 80%로, 정밀도 통과율이 8%에서 16%로 향상됩니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "completion",
+          "ko": "완료",
+          "sentence": "Laboratory tasks require both quantitative precision and multistep execution, yet existing benchmarks do not jointly assess these requirements and operation completion.",
+          "sentenceKo": "실험실 작업은 정량적 정밀성과 다단계 실행을 모두 요구하지만, 기존 벤치마크는 이러한 요구 사항과 작업 완료 여부를 함께 평가하지 않습니다."
+        },
+        {
+          "word": "quantitative",
+          "ko": "정량적인",
+          "sentence": "Laboratory tasks require both quantitative precision and multistep execution, yet existing benchmarks do not jointly assess these requirements and operation completion.",
+          "sentenceKo": "실험실 작업은 정량적 정밀성과 다단계 실행을 모두 요구하지만, 기존 벤치마크는 이러한 요구 사항과 작업 완료 여부를 함께 평가하지 않습니다."
+        },
+        {
+          "word": "laboratory",
+          "ko": "실험실의",
+          "sentence": "Chemical laboratories are designed for human use, motivating humanoid robots that can work at existing workstations and dexterously operate laboratory tools.",
+          "sentenceKo": "화학 실험실은 인간이 사용하도록 설계되었으며, 기존 작업장에서 일하고 실험실 도구를 능숙하게 조작할 수 있는 휴머노이드 로봇의 개발 동기가 됩니다."
+        },
+        {
+          "word": "operation",
+          "ko": "작동",
+          "sentence": "Laboratory tasks require both quantitative precision and multistep execution, yet existing benchmarks do not jointly assess these requirements and operation completion.",
+          "sentenceKo": "실험실 작업은 정량적 정밀성과 다단계 실행을 모두 요구하지만, 기존 벤치마크는 이러한 요구 사항과 작업 완료 여부를 함께 평가하지 않습니다."
+        },
+        {
+          "word": "procedures",
+          "ko": "절차",
+          "sentence": "Based on real laboratory standard operating procedures, the task suite includes ten procedures spanning 19 skills across seven categories.",
+          "sentenceKo": "실제 실험실 표준 운영 절차를 바탕으로, 이 작업 스위트는 7개 카테고리에 걸쳐 19개의 기술을 아우르는 10가지 절차를 포함합니다."
+        },
+        {
+          "word": "representative",
+          "ko": "대표적인",
+          "sentence": "We evaluate six representative policies on nine atomic tasks and three multistep procedures.",
+          "sentenceKo": "저희는 9개의 원자적 작업과 3개의 다단계 절차에 대해 6가지 대표적인 정책을 평가합니다."
+        },
+        {
+          "word": "simulation",
+          "ko": "시뮬레이션",
+          "sentence": "We introduce Labimus, a simulation platform and benchmark for humanoid dexterous manipulation in chemical laboratories.",
+          "sentenceKo": "저희는 화학 실험실에서의 휴머노이드 정밀 조작을 위한 시뮬레이션 플랫폼이자 벤치마크인 Labimus를 소개합니다."
+        },
+        {
+          "word": "manipulation",
+          "ko": "조작",
+          "sentence": "We introduce Labimus, a simulation platform and benchmark for humanoid dexterous manipulation in chemical laboratories.",
+          "sentenceKo": "저희는 화학 실험실에서의 휴머노이드 정밀 조작을 위한 시뮬레이션 플랫폼이자 벤치마크인 Labimus를 소개합니다."
+        },
+        {
+          "word": "instrument",
+          "ko": "기기",
+          "sentence": "It supports articulated instruments, particle-based powder simulation, and real-time instrument readouts.",
+          "sentenceKo": "관절형 기기, 입자 기반 분말 시뮬레이션, 실시간 계기 판독값을 지원합니다."
+        },
+        {
+          "word": "workstations",
+          "ko": "작업장",
+          "sentence": "Chemical laboratories are designed for human use, motivating humanoid robots that can work at existing workstations and dexterously operate laboratory tools.",
+          "sentenceKo": "화학 실험실은 인간이 사용하도록 설계되었으며, 기존 작업장에서 일하고 실험실 도구를 능숙하게 조작할 수 있는 휴머노이드 로봇의 개발 동기가 됩니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2606.31037",
+        "arxiv": "https://arxiv.org/abs/2606.31037",
+        "pdf": "https://arxiv.org/pdf/2606.31037",
+        "github": null
+      },
+      "githubStars": null,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-22T18:36:28.129Z",
+      "citations": {
+        "count": 9,
+        "source": "Semantic Scholar"
+      }
+    },
     {
       "id": "2612.29183",
       "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
@@ -187,7 +815,7 @@
       "collectedAt": "2026-12-20T16:37:41.104Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -422,12 +1050,12 @@
         "pdf": "https://arxiv.org/pdf/2612.09490",
         "github": "https://github.com/MasterAI-EAM/ai-scientists-last-exam"
       },
-      "githubStars": 4,
+      "githubStars": 5,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-18T17:13:05.506Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -757,7 +1385,7 @@
       "collectedAt": "2026-12-17T05:20:00.169Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -935,7 +1563,7 @@
       "collectedAt": "2026-12-16T11:28:54.043Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1131,7 +1759,7 @@
       "collectedAt": "2026-12-16T05:27:48.320Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1356,7 +1984,7 @@
       "collectedAt": "2026-12-15T09:17:03.393Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1542,7 +2170,7 @@
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1724,12 +2352,12 @@
         "pdf": "https://arxiv.org/pdf/2612.13082",
         "github": "https://github.com/qhjqhj00/OpticsLab"
       },
-      "githubStars": 44,
+      "githubStars": 45,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1905,7 +2533,7 @@
       "collectedAt": "2026-12-10T02:04:43.514Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2081,12 +2709,12 @@
         "pdf": "https://arxiv.org/pdf/2612.10395",
         "github": "https://github.com/agentos-openlab/researchclaweval-arena"
       },
-      "githubStars": 102,
+      "githubStars": 110,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2299,7 +2927,7 @@
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2484,7 +3112,7 @@
       "collectedAt": "2026-12-05T06:58:39.511Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2665,7 +3293,7 @@
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2825,8 +3453,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3011,7 +3639,7 @@
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3185,8 +3813,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3409,7 +4037,7 @@
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3591,7 +4219,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3767,7 +4395,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3960,8 +4588,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4158,7 +4786,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4349,7 +4977,7 @@
       "collectedAt": "2026-11-26T20:46:42.366Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4521,7 +5149,7 @@
       "collectedAt": "2026-11-20T19:29:13.158Z",
       "citations": {
         "count": 4,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4731,8 +5359,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 7,
-        "source": "OpenAlex"
+        "count": 5,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4908,8 +5536,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5084,7 +5712,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5293,7 +5921,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5545,7 +6173,7 @@
       "collectedAt": "2026-11-10T19:10:09.558Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5789,7 +6417,7 @@
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5968,8 +6596,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6167,7 +6795,7 @@
       "collectedAt": "2026-11-05T19:19:31.559Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6354,7 +6982,7 @@
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6553,7 +7181,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6731,7 +7359,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6926,8 +7554,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7153,8 +7781,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7367,7 +7995,7 @@
       "collectedAt": "2026-11-02T05:23:15.084Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7589,8 +8217,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T05:24:05.713Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7792,8 +8420,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7991,7 +8619,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8185,7 +8813,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8403,8 +9031,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8579,7 +9207,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8790,8 +9418,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 16,
-        "source": "OpenAlex"
+        "count": 6,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9039,8 +9667,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 7,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9220,8 +9848,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 3,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9414,7 +10042,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9596,7 +10224,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9779,7 +10407,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9960,7 +10588,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10155,7 +10783,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10336,7 +10964,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10528,8 +11156,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 6,
-        "source": "OpenAlex"
+        "count": 5,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10919,7 +11547,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11133,8 +11761,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 7,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11331,7 +11959,7 @@
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
         "count": 4,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11536,8 +12164,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 13,
-        "source": "OpenAlex"
+        "count": 10,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
     },
@@ -11731,8 +12359,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 3,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-26T04:08:48.950Z"
     },
@@ -11925,7 +12553,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12200,7 +12828,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 4,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12379,7 +13007,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12588,8 +13216,8 @@
       "githubStars": 248,
       "translatedBy": "gemini",
       "citations": {
-        "count": 17,
-        "source": "OpenAlex"
+        "count": 12,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12797,8 +13425,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 16,
-        "source": "OpenAlex"
+        "count": 8,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     }
