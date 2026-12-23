@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:30:50.813Z",
+  "updatedAt": "2026-12-23T18:31:02.243Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,214 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "authors": [
+        "Wangyu Feng",
+        "Ziyu Chen",
+        "Zheyuan Yang",
+        "Caiyu Qu",
+        "Justice Ou",
+        "Arman Cohan",
+        "Yilun Zhao"
+      ],
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "upvotes": 28,
+      "keywords": [],
+      "categories": [
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+        "ko": "우리는 AI 에이전트가 자체 실험을 통해 새로운 과학 법칙을 발견할 수 있는지 평가하기 위한 벤치마크인 AlienLab을 소개합니다. AlienLab은 물리학, 화학, 생물학, 지구과학 분야의 대학교 수준 실험을 기반으로 구축된 116개의 광선 추적(ray-traced) 3D 실험실로 구성되어 있으며, 각 실험실마다 3개의 인스턴스가 있어 총 348개에 이릅니다. 기존 벤치마크와 비교하여 AlienLab은 세 가지 주요 발전 사항을 특징으로 합니다. 첫째, 각 인스턴스는 하나에서 세 개의 실제 법칙을 에이전트에게는 새롭지만 평가자에게는 알려진 외계 법칙(alien law)으로 대체합니다. 둘째, 에이전트는 실제 실험실에서처럼 기기를 조작하고 외계 법칙이 영향을 미치는 모든 결과를 이미지로 관찰하면서 법칙을 발견합니다. 마지막으로, AlienLab은 예측을 넘어선 발견을 평가합니다. 즉, 에이전트의 가설이 보류된(held-out) 테스트를 예측하고 에이전트 자신의 실험이 이를 뒷받침할 때만 법칙이 규명된(grounded) 것으로 간주합니다. 20개 모델에 대한 평가는 최고 성능의 상용 모델과 공개 가중치(open-weight) 모델 사이에 상당한 성능 격차가 있음을 보여줍니다. 시도는 에이전트가 모든 외계 법칙을 규명하고 실험실에 존재하지 않는 변경 사항을 주장하지 않을 때 완료됩니다. GPT-6.3-Astra는 인스턴스의 80.2%를 완료하는 반면, 최고의 공개 가중치 모델(예: DeepSeek-V4.1-Flash-1214)은 14.7%를 완료합니다. 오류 분석 및 제어 실험에 따르면 공개 가중치 모델은 종종 이미지를 잘못 읽고 실험실에 존재하지 않는 변경 사항을 주장하는 것으로 나타났습니다. 테스트 시간 스케일링(test-time scaling)은 더 많은 추론 노력이 테스트한 모든 모델에 도움이 된다는 것을 보여줍니다. 이러한 결과는 자체 실험을 통해 새로운 법칙을 발견하는 AI 과학자 개발을 위한 통찰력을 제공합니다."
+      },
+      "sentences": [
+        {
+          "en": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments.",
+          "ko": "우리는 AI 에이전트가 자체 실험을 통해 새로운 과학 법칙을 발견할 수 있는지 평가하기 위한 벤치마크인 AlienLab을 소개합니다."
+        },
+        {
+          "en": "AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total.",
+          "ko": "AlienLab은 물리학, 화학, 생물학, 지구과학 분야의 대학교 수준 실험을 기반으로 구축된 116개의 광선 추적(ray-traced) 3D 실험실로 구성되어 있으며, 각 실험실마다 3개의 인스턴스가 있어 총 348개에 이릅니다."
+        },
+        {
+          "en": "Compared to prior benchmarks, AlienLab features three key advancements.",
+          "ko": "기존 벤치마크와 비교하여 AlienLab은 세 가지 주요 발전 사항을 특징으로 합니다."
+        },
+        {
+          "en": "First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator.",
+          "ko": "첫째, 각 인스턴스는 하나에서 세 개의 실제 법칙을 에이전트에게는 새롭지만 평가자에게는 알려진 외계 법칙(alien law)으로 대체합니다."
+        },
+        {
+          "en": "Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects.",
+          "ko": "둘째, 에이전트는 실제 실험실에서처럼 기기를 조작하고 외계 법칙이 영향을 미치는 모든 결과를 이미지로 관찰하면서 법칙을 발견합니다."
+        },
+        {
+          "en": "Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it.",
+          "ko": "마지막으로, AlienLab은 예측을 넘어선 발견을 평가합니다. 즉, 에이전트의 가설이 보류된(held-out) 테스트를 예측하고 에이전트 자신의 실험이 이를 뒷받침할 때만 법칙이 규명된(grounded) 것으로 간주합니다."
+        },
+        {
+          "en": "Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models.",
+          "ko": "20개 모델에 대한 평가는 최고 성능의 상용 모델과 공개 가중치(open-weight) 모델 사이에 상당한 성능 격차가 있음을 보여줍니다."
+        },
+        {
+          "en": "An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have.",
+          "ko": "시도는 에이전트가 모든 외계 법칙을 규명하고 실험실에 존재하지 않는 변경 사항을 주장하지 않을 때 완료됩니다."
+        },
+        {
+          "en": "GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%.",
+          "ko": "GPT-6.3-Astra는 인스턴스의 80.2%를 완료하는 반면, 최고의 공개 가중치 모델(예: DeepSeek-V4.1-Flash-1214)은 14.7%를 완료합니다."
+        },
+        {
+          "en": "Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have.",
+          "ko": "오류 분석 및 제어 실험에 따르면 공개 가중치 모델은 종종 이미지를 잘못 읽고 실험실에 존재하지 않는 변경 사항을 주장하는 것으로 나타났습니다."
+        },
+        {
+          "en": "Test-time scaling shows that more reasoning effort helps every model we test.",
+          "ko": "테스트 시간 스케일링(test-time scaling)은 더 많은 추론 노력이 테스트한 모든 모델에 도움이 된다는 것을 보여줍니다."
+        },
+        {
+          "en": "These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+          "ko": "이러한 결과는 자체 실험을 통해 새로운 법칙을 발견하는 AI 과학자 개발을 위한 통찰력을 제공합니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Compared to prior benchmarks, AlienLab features three key advancements.",
+            "ko": "기존 벤치마크와 비교하여 AlienLab은 세 가지 주요 발전 사항을 특징으로 합니다."
+          },
+          {
+            "en": "First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator.",
+            "ko": "첫째, 각 인스턴스는 하나에서 세 개의 실제 법칙을 에이전트에게는 새롭지만 평가자에게는 알려진 외계 법칙(alien law)으로 대체합니다."
+          },
+          {
+            "en": "Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects.",
+            "ko": "둘째, 에이전트는 실제 실험실에서처럼 기기를 조작하고 외계 법칙이 영향을 미치는 모든 결과를 이미지로 관찰하면서 법칙을 발견합니다."
+          },
+          {
+            "en": "Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it.",
+            "ko": "마지막으로, AlienLab은 예측을 넘어선 발견을 평가합니다. 즉, 에이전트의 가설이 보류된(held-out) 테스트를 예측하고 에이전트 자신의 실험이 이를 뒷받침할 때만 법칙이 규명된(grounded) 것으로 간주합니다."
+          },
+          {
+            "en": "Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models.",
+            "ko": "20개 모델에 대한 평가는 최고 성능의 상용 모델과 공개 가중치(open-weight) 모델 사이에 상당한 성능 격차가 있음을 보여줍니다."
+          },
+          {
+            "en": "An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have.",
+            "ko": "시도는 에이전트가 모든 외계 법칙을 규명하고 실험실에 존재하지 않는 변경 사항을 주장하지 않을 때 완료됩니다."
+          },
+          {
+            "en": "These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+            "ko": "이러한 결과는 자체 실험을 통해 새로운 법칙을 발견하는 AI 과학자 개발을 위한 통찰력을 제공합니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments.",
+            "ko": "우리는 AI 에이전트가 자체 실험을 통해 새로운 과학 법칙을 발견할 수 있는지 평가하기 위한 벤치마크인 AlienLab을 소개합니다."
+          },
+          {
+            "en": "AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total.",
+            "ko": "AlienLab은 물리학, 화학, 생물학, 지구과학 분야의 대학교 수준 실험을 기반으로 구축된 116개의 광선 추적(ray-traced) 3D 실험실로 구성되어 있으며, 각 실험실마다 3개의 인스턴스가 있어 총 348개에 이릅니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%.",
+            "ko": "GPT-6.3-Astra는 인스턴스의 80.2%를 완료하는 반면, 최고의 공개 가중치 모델(예: DeepSeek-V4.1-Flash-1214)은 14.7%를 완료합니다."
+          },
+          {
+            "en": "Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have.",
+            "ko": "오류 분석 및 제어 실험에 따르면 공개 가중치 모델은 종종 이미지를 잘못 읽고 실험실에 존재하지 않는 변경 사항을 주장하는 것으로 나타났습니다."
+          },
+          {
+            "en": "Test-time scaling shows that more reasoning effort helps every model we test.",
+            "ko": "테스트 시간 스케일링(test-time scaling)은 더 많은 추론 노력이 테스트한 모든 모델에 도움이 된다는 것을 보여줍니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "experiments",
+          "ko": "실험",
+          "sentence": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments.",
+          "sentenceKo": "우리는 AI 에이전트가 자체 실험을 통해 새로운 과학 법칙을 발견할 수 있는지 평가하기 위한 벤치마크인 AlienLab을 소개합니다."
+        },
+        {
+          "word": "open-weight",
+          "ko": "공개 가중치",
+          "sentence": "Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models.",
+          "sentenceKo": "20개 모델에 대한 평가는 최고 성능의 상용 모델과 공개 가중치(open-weight) 모델 사이에 상당한 성능 격차가 있음을 보여줍니다."
+        },
+        {
+          "word": "laboratory",
+          "ko": "실험실",
+          "sentence": "Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects.",
+          "sentenceKo": "둘째, 에이전트는 실제 실험실에서처럼 기기를 조작하고 외계 법칙이 영향을 미치는 모든 결과를 이미지로 관찰하면서 법칙을 발견합니다."
+        },
+        {
+          "word": "university-level",
+          "ko": "대학교 수준",
+          "sentence": "AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total.",
+          "sentenceKo": "AlienLab은 물리학, 화학, 생물학, 지구과학 분야의 대학교 수준 실험을 기반으로 구축된 116개의 광선 추적(ray-traced) 3D 실험실로 구성되어 있으며, 각 실험실마다 3개의 인스턴스가 있어 총 348개에 이릅니다."
+        },
+        {
+          "word": "prediction",
+          "ko": "예측",
+          "sentence": "Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it.",
+          "sentenceKo": "마지막으로, AlienLab은 예측을 넘어선 발견을 평가합니다. 즉, 에이전트의 가설이 보류된(held-out) 테스트를 예측하고 에이전트 자신의 실험이 이를 뒷받침할 때만 법칙이 규명된(grounded) 것으로 간주합니다."
+        },
+        {
+          "word": "evaluation",
+          "ko": "평가",
+          "sentence": "Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models.",
+          "sentenceKo": "20개 모델에 대한 평가는 최고 성능의 상용 모델과 공개 가중치(open-weight) 모델 사이에 상당한 성능 격차가 있음을 보여줍니다."
+        },
+        {
+          "word": "discover",
+          "ko": "발견",
+          "sentence": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments.",
+          "sentenceKo": "우리는 AI 에이전트가 자체 실험을 통해 새로운 과학 법칙을 발견할 수 있는지 평가하기 위한 벤치마크인 AlienLab을 소개합니다."
+        },
+        {
+          "word": "advancements",
+          "ko": "발전 사항",
+          "sentence": "Compared to prior benchmarks, AlienLab features three key advancements.",
+          "sentenceKo": "기존 벤치마크와 비교하여 AlienLab은 세 가지 주요 발전 사항을 특징으로 합니다."
+        },
+        {
+          "word": "instances",
+          "ko": "인스턴스",
+          "sentence": "AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total.",
+          "sentenceKo": "AlienLab은 물리학, 화학, 생물학, 지구과학 분야의 대학교 수준 실험을 기반으로 구축된 116개의 광선 추적(ray-traced) 3D 실험실로 구성되어 있으며, 각 실험실마다 3개의 인스턴스가 있어 총 348개에 이릅니다."
+        },
+        {
+          "word": "instruments",
+          "ko": "기기",
+          "sentence": "Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects.",
+          "sentenceKo": "둘째, 에이전트는 실제 실험실에서처럼 기기를 조작하고 외계 법칙이 영향을 미치는 모든 결과를 이미지로 관찰하면서 법칙을 발견합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.37602",
+        "arxiv": "https://arxiv.org/abs/2612.37602",
+        "pdf": "https://arxiv.org/pdf/2612.37602",
+        "github": "https://github.com/AlienLab-Bench/AlienLab"
+      },
+      "githubStars": 1,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-23T18:31:02.243Z",
+      "citations": {
+        "count": null,
+        "source": null
+      }
+    },
     {
       "id": "2612.34082",
       "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
@@ -216,8 +424,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-22T18:36:28.129Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -412,12 +620,12 @@
         "pdf": "https://arxiv.org/pdf/2612.35038",
         "github": "https://github.com/CSU-JPG/LabAtlas"
       },
-      "githubStars": 32,
+      "githubStars": 44,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-22T18:36:28.129Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -635,8 +843,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-22T18:36:28.129Z",
       "citations": {
-        "count": 8,
-        "source": "OpenAlex"
+        "count": 10,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -815,7 +1023,7 @@
       "collectedAt": "2026-12-20T16:37:41.104Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1055,7 +1263,7 @@
       "collectedAt": "2026-12-18T17:13:05.506Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1385,7 +1593,7 @@
       "collectedAt": "2026-12-17T05:20:00.169Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1563,7 +1771,7 @@
       "collectedAt": "2026-12-16T11:28:54.043Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1759,7 +1967,7 @@
       "collectedAt": "2026-12-16T05:27:48.320Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -1984,7 +2192,7 @@
       "collectedAt": "2026-12-15T09:17:03.393Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2170,7 +2378,7 @@
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2356,8 +2564,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2533,7 +2741,7 @@
       "collectedAt": "2026-12-10T02:04:43.514Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2714,7 +2922,7 @@
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -2927,7 +3135,7 @@
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3112,7 +3320,7 @@
       "collectedAt": "2026-12-05T06:58:39.511Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3292,8 +3500,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3453,8 +3661,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3639,7 +3847,7 @@
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -3813,8 +4021,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4037,7 +4245,7 @@
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4219,7 +4427,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4395,7 +4603,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4588,8 +4796,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4786,7 +4994,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -4977,7 +5185,7 @@
       "collectedAt": "2026-11-26T20:46:42.366Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5148,8 +5356,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-20T19:29:13.158Z",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 5,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5359,8 +5567,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 7,
-        "source": "OpenAlex"
+        "count": 6,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5536,8 +5744,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5712,7 +5920,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -5921,7 +6129,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6173,7 +6381,7 @@
       "collectedAt": "2026-11-10T19:10:09.558Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6417,7 +6625,7 @@
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6596,8 +6804,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 1,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6795,7 +7003,7 @@
       "collectedAt": "2026-11-05T19:19:31.559Z",
       "citations": {
         "count": 3,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -6982,7 +7190,7 @@
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7181,7 +7389,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7359,7 +7567,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7555,7 +7763,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7781,8 +7989,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -7995,7 +8203,7 @@
       "collectedAt": "2026-11-02T05:23:15.084Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8217,8 +8425,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T05:24:05.713Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 1,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8420,8 +8628,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 2,
-        "source": "OpenAlex"
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8619,7 +8827,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -8813,7 +9021,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9031,8 +9239,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9207,7 +9415,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9418,8 +9626,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 16,
-        "source": "OpenAlex"
+        "count": 6,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9667,8 +9875,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 7,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -9848,8 +10056,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 3,
-        "source": "OpenAlex"
+        "count": 2,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10042,7 +10250,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 1,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10224,7 +10432,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10407,7 +10615,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10588,7 +10796,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10783,7 +10991,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -10964,7 +11172,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11156,8 +11364,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 6,
-        "source": "OpenAlex"
+        "count": 5,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11547,7 +11755,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11761,8 +11969,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 7,
-        "source": "OpenAlex"
+        "count": 4,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -11959,7 +12167,7 @@
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
         "count": 4,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -12164,8 +12372,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 13,
-        "source": "OpenAlex"
+        "count": 10,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
     },
@@ -12359,8 +12567,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 5,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-26T04:08:48.950Z"
     },
@@ -12553,7 +12761,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -12827,8 +13035,8 @@
       "githubStars": 609,
       "translatedBy": "gemini",
       "citations": {
-        "count": 4,
-        "source": "OpenAlex"
+        "count": 6,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -13007,7 +13215,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "OpenAlex"
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -13216,8 +13424,8 @@
       "githubStars": 248,
       "translatedBy": "gemini",
       "citations": {
-        "count": 17,
-        "source": "OpenAlex"
+        "count": 12,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -13425,8 +13633,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 16,
-        "source": "OpenAlex"
+        "count": 9,
+        "source": "Semantic Scholar"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     }
