@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:31:02.243Z",
+  "updatedAt": "2026-12-24T05:35:32.988Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -11,6 +11,174 @@
     "automated scientific experiment robotics"
   ],
   "papers": [
+    {
+      "id": "2612.34691",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "authors": [
+        "Shuqi Lu",
+        "Hongwang Xiao",
+        "Hui Wang",
+        "Haotian Liu",
+        "Angxiao Yue",
+        "Chaofan Li",
+        "Si Cheng",
+        "Rong Liu",
+        "Minghui Jiang",
+        "Hongteng Xu",
+        "Qiwei Ye",
+        "Zheng Liu"
+      ],
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "upvotes": 26,
+      "keywords": [],
+      "categories": [
+        "AI 과학자",
+        "화학·소재",
+        "LLM 에이전트",
+        "벤치마크·평가"
+      ],
+      "aiSummary": {
+        "en": "",
+        "ko": ""
+      },
+      "abstract": {
+        "en": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+        "ko": "인간 유전적 연관성을 인과적 질병 유전자, 기능적 변이, 그리고 기전적 설명으로 전환하는 것은 유전체 의학(genomic medicine)과 약물 표적 발굴의 핵심에 자리 잡고 있습니다. LLM 기반의 자율형 AI 에이전트가 코딩과 연구 워크플로우를 빠르게 혁신하고 있지만, 인간 유전학 분야에서 이들이 엔드투엔드(end-to-end) 과학적 발견을 수행할 수 있는지 검증할 엄밀한 테스트는 여전히 부족합니다. 저희는 2022~2026년에 새로 발표된 습식 실험(wet-lab) 및 임상적 발견을 2022년 이전 시점으로 시간 동기화된 다중 오믹스(multi-omics) 샌드박스로 변환하고, 블라인드 처리된 GWAS 요약 통계량, 생물정보학 툴체인, 그리고 통제된 날짜 제한 웹 검색과 결합하여 전향적 에이전트 과제로 변환하는 지속적 확장형 벤치마크이자 표준화된 연구 환경인 LiveGeneBench를 소개합니다. 세밀한 변이 순위 지정, 궤적 기반 기전 검증, 표적 수준의 시간적 분할을 통해 산문 회상이 아닌 툴 기반 추론을 테스트하도록 설계된 이 벤치마크는, 신규 임상 질병 유전자의 전유전체 수준 지명을 다루는 Open-Discovery(어려움)와, 분리된 대조 기전 프로브를 통한 코딩 및 비코딩 변이-기능(V2F) 우선순위화를 다루는 Perturbation-V2F(중간)로 구성됩니다. 16개의 최첨단 플래그십 및 소형 오픈웨이트 에이전트 시스템을 대상으로 한 결과, 가장 강력한 에이전트(GPT-6.3-Astra)조차 전체 과제의 53.8%만을 엔드투엔드로 통과했으며(양성 변이 기전 기반 시 52.5%, 전유전체 발견 0.390 대 변이 우선순위화 0.642), 증거 가용성 감사 결과 대부분의 과제에서 절단 시점 이전의 앵커가 확인되었음에도 이러한 결과를 보였습니다. 진단 감사에 따르면 샌드박스 툴은 폐쇄형 북(closed-book) 추론 및 결정론적 비-LLM 베이스라인에 비해 기전적 충실도와 변이 우선순위화를 크게 향상시키지만, 원시 데이터로부터의 기전 증명, 비코딩 분석(assay) 추론, 모호성 하에서의 기권, 그리고 연산 효율성은 여전히 결정적인 병목 현상으로 남아 있습니다."
+      },
+      "sentences": [
+        {
+          "en": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery.",
+          "ko": "인간 유전적 연관성을 인과적 질병 유전자, 기능적 변이, 그리고 기전적 설명으로 전환하는 것은 유전체 의학(genomic medicine)과 약물 표적 발굴의 핵심에 자리 잡고 있습니다."
+        },
+        {
+          "en": "While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.",
+          "ko": "LLM 기반의 자율형 AI 에이전트가 코딩과 연구 워크플로우를 빠르게 혁신하고 있지만, 인간 유전학 분야에서 이들이 엔드투엔드(end-to-end) 과학적 발견을 수행할 수 있는지 검증할 엄밀한 테스트는 여전히 부족합니다."
+        },
+        {
+          "en": "We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search.",
+          "ko": "저희는 2022~2026년에 새로 발표된 습식 실험(wet-lab) 및 임상적 발견을 2022년 이전 시점으로 시간 동기화된 다중 오믹스(multi-omics) 샌드박스로 변환하고, 블라인드 처리된 GWAS 요약 통계량, 생물정보학 툴체인, 그리고 통제된 날짜 제한 웹 검색과 결합하여 전향적 에이전트 과제로 변환하는 지속적 확장형 벤치마크이자 표준화된 연구 환경인 LiveGeneBench를 소개합니다."
+        },
+        {
+          "en": "Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes.",
+          "ko": "세밀한 변이 순위 지정, 궤적 기반 기전 검증, 표적 수준의 시간적 분할을 통해 산문 회상이 아닌 툴 기반 추론을 테스트하도록 설계된 이 벤치마크는, 신규 임상 질병 유전자의 전유전체 수준 지명을 다루는 Open-Discovery(어려움)와, 분리된 대조 기전 프로브를 통한 코딩 및 비코딩 변이-기능(V2F) 우선순위화를 다루는 Perturbation-V2F(중간)로 구성됩니다."
+        },
+        {
+          "en": "Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks.",
+          "ko": "16개의 최첨단 플래그십 및 소형 오픈웨이트 에이전트 시스템을 대상으로 한 결과, 가장 강력한 에이전트(GPT-6.3-Astra)조차 전체 과제의 53.8%만을 엔드투엔드로 통과했으며(양성 변이 기전 기반 시 52.5%, 전유전체 발견 0.390 대 변이 우선순위화 0.642), 증거 가용성 감사 결과 대부분의 과제에서 절단 시점 이전의 앵커가 확인되었음에도 이러한 결과를 보였습니다."
+        },
+        {
+          "en": "Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+          "ko": "진단 감사에 따르면 샌드박스 툴은 폐쇄형 북(closed-book) 추론 및 결정론적 비-LLM 베이스라인에 비해 기전적 충실도와 변이 우선순위화를 크게 향상시키지만, 원시 데이터로부터의 기전 증명, 비코딩 분석(assay) 추론, 모호성 하에서의 기권, 그리고 연산 효율성은 여전히 결정적인 병목 현상으로 남아 있습니다."
+        }
+      ],
+      "sections": {
+        "background": [
+          {
+            "en": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery.",
+            "ko": "인간 유전적 연관성을 인과적 질병 유전자, 기능적 변이, 그리고 기전적 설명으로 전환하는 것은 유전체 의학(genomic medicine)과 약물 표적 발굴의 핵심에 자리 잡고 있습니다."
+          },
+          {
+            "en": "While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.",
+            "ko": "LLM 기반의 자율형 AI 에이전트가 코딩과 연구 워크플로우를 빠르게 혁신하고 있지만, 인간 유전학 분야에서 이들이 엔드투엔드(end-to-end) 과학적 발견을 수행할 수 있는지 검증할 엄밀한 테스트는 여전히 부족합니다."
+          },
+          {
+            "en": "Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes.",
+            "ko": "세밀한 변이 순위 지정, 궤적 기반 기전 검증, 표적 수준의 시간적 분할을 통해 산문 회상이 아닌 툴 기반 추론을 테스트하도록 설계된 이 벤치마크는, 신규 임상 질병 유전자의 전유전체 수준 지명을 다루는 Open-Discovery(어려움)와, 분리된 대조 기전 프로브를 통한 코딩 및 비코딩 변이-기능(V2F) 우선순위화를 다루는 Perturbation-V2F(중간)로 구성됩니다."
+          }
+        ],
+        "methodology": [
+          {
+            "en": "We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search.",
+            "ko": "저희는 2022~2026년에 새로 발표된 습식 실험(wet-lab) 및 임상적 발견을 2022년 이전 시점으로 시간 동기화된 다중 오믹스(multi-omics) 샌드박스로 변환하고, 블라인드 처리된 GWAS 요약 통계량, 생물정보학 툴체인, 그리고 통제된 날짜 제한 웹 검색과 결합하여 전향적 에이전트 과제로 변환하는 지속적 확장형 벤치마크이자 표준화된 연구 환경인 LiveGeneBench를 소개합니다."
+          }
+        ],
+        "results": [
+          {
+            "en": "Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks.",
+            "ko": "16개의 최첨단 플래그십 및 소형 오픈웨이트 에이전트 시스템을 대상으로 한 결과, 가장 강력한 에이전트(GPT-6.3-Astra)조차 전체 과제의 53.8%만을 엔드투엔드로 통과했으며(양성 변이 기전 기반 시 52.5%, 전유전체 발견 0.390 대 변이 우선순위화 0.642), 증거 가용성 감사 결과 대부분의 과제에서 절단 시점 이전의 앵커가 확인되었음에도 이러한 결과를 보였습니다."
+          },
+          {
+            "en": "Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+            "ko": "진단 감사에 따르면 샌드박스 툴은 폐쇄형 북(closed-book) 추론 및 결정론적 비-LLM 베이스라인에 비해 기전적 충실도와 변이 우선순위화를 크게 향상시키지만, 원시 데이터로부터의 기전 증명, 비코딩 분석(assay) 추론, 모호성 하에서의 기권, 그리고 연산 효율성은 여전히 결정적인 병목 현상으로 남아 있습니다."
+          }
+        ]
+      },
+      "vocab": [
+        {
+          "word": "prioritization",
+          "ko": "우선순위화",
+          "sentence": "Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes.",
+          "sentenceKo": "세밀한 변이 순위 지정, 궤적 기반 기전 검증, 표적 수준의 시간적 분할을 통해 산문 회상이 아닌 툴 기반 추론을 테스트하도록 설계된 이 벤치마크는, 신규 임상 질병 유전자의 전유전체 수준 지명을 다루는 Open-Discovery(어려움)와, 분리된 대조 기전 프로브를 통한 코딩 및 비코딩 변이-기능(V2F) 우선순위화를 다루는 Perturbation-V2F(중간)로 구성됩니다."
+        },
+        {
+          "word": "mechanistic",
+          "ko": "기전적인",
+          "sentence": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery.",
+          "sentenceKo": "인간 유전적 연관성을 인과적 질병 유전자, 기능적 변이, 그리고 기전적 설명으로 전환하는 것은 유전체 의학(genomic medicine)과 약물 표적 발굴의 핵심에 자리 잡고 있습니다."
+        },
+        {
+          "word": "evidence-availability",
+          "ko": "증거 가용성",
+          "sentence": "Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks.",
+          "sentenceKo": "16개의 최첨단 플래그십 및 소형 오픈웨이트 에이전트 시스템을 대상으로 한 결과, 가장 강력한 에이전트(GPT-6.3-Astra)조차 전체 과제의 53.8%만을 엔드투엔드로 통과했으며(양성 변이 기전 기반 시 52.5%, 전유전체 발견 0.390 대 변이 우선순위화 0.642), 증거 가용성 감사 결과 대부분의 과제에서 절단 시점 이전의 앵커가 확인되었음에도 이러한 결과를 보였습니다."
+        },
+        {
+          "word": "discovery",
+          "ko": "발견",
+          "sentence": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery.",
+          "sentenceKo": "인간 유전적 연관성을 인과적 질병 유전자, 기능적 변이, 그리고 기전적 설명으로 전환하는 것은 유전체 의학(genomic medicine)과 약물 표적 발굴의 핵심에 자리 잡고 있습니다."
+        },
+        {
+          "word": "verification",
+          "ko": "검증",
+          "sentence": "Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes.",
+          "sentenceKo": "세밀한 변이 순위 지정, 궤적 기반 기전 검증, 표적 수준의 시간적 분할을 통해 산문 회상이 아닌 툴 기반 추론을 테스트하도록 설계된 이 벤치마크는, 신규 임상 질병 유전자의 전유전체 수준 지명을 다루는 Open-Discovery(어려움)와, 분리된 대조 기전 프로브를 통한 코딩 및 비코딩 변이-기능(V2F) 우선순위화를 다루는 Perturbation-V2F(중간)로 구성됩니다."
+        },
+        {
+          "word": "perturbation",
+          "ko": "교란",
+          "sentence": "Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes.",
+          "sentenceKo": "세밀한 변이 순위 지정, 궤적 기반 기전 검증, 표적 수준의 시간적 분할을 통해 산문 회상이 아닌 툴 기반 추론을 테스트하도록 설계된 이 벤치마크는, 신규 임상 질병 유전자의 전유전체 수준 지명을 다루는 Open-Discovery(어려움)와, 분리된 대조 기전 프로브를 통한 코딩 및 비코딩 변이-기능(V2F) 우선순위화를 다루는 Perturbation-V2F(중간)로 구성됩니다."
+        },
+        {
+          "word": "environment",
+          "ko": "환경",
+          "sentence": "We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search.",
+          "sentenceKo": "저희는 2022~2026년에 새로 발표된 습식 실험(wet-lab) 및 임상적 발견을 2022년 이전 시점으로 시간 동기화된 다중 오믹스(multi-omics) 샌드박스로 변환하고, 블라인드 처리된 GWAS 요약 통계량, 생물정보학 툴체인, 그리고 통제된 날짜 제한 웹 검색과 결합하여 전향적 에이전트 과제로 변환하는 지속적 확장형 벤치마크이자 표준화된 연구 환경인 LiveGeneBench를 소개합니다."
+        },
+        {
+          "word": "prospective",
+          "ko": "전향적인",
+          "sentence": "We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search.",
+          "sentenceKo": "저희는 2022~2026년에 새로 발표된 습식 실험(wet-lab) 및 임상적 발견을 2022년 이전 시점으로 시간 동기화된 다중 오믹스(multi-omics) 샌드박스로 변환하고, 블라인드 처리된 GWAS 요약 통계량, 생물정보학 툴체인, 그리고 통제된 날짜 제한 웹 검색과 결합하여 전향적 에이전트 과제로 변환하는 지속적 확장형 벤치마크이자 표준화된 연구 환경인 LiveGeneBench를 소개합니다."
+        },
+        {
+          "word": "contrastive",
+          "ko": "대조적인",
+          "sentence": "Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes.",
+          "sentenceKo": "세밀한 변이 순위 지정, 궤적 기반 기전 검증, 표적 수준의 시간적 분할을 통해 산문 회상이 아닌 툴 기반 추론을 테스트하도록 설계된 이 벤치마크는, 신규 임상 질병 유전자의 전유전체 수준 지명을 다루는 Open-Discovery(어려움)와, 분리된 대조 기전 프로브를 통한 코딩 및 비코딩 변이-기능(V2F) 우선순위화를 다루는 Perturbation-V2F(중간)로 구성됩니다."
+        },
+        {
+          "word": "autonomous",
+          "ko": "자율적인",
+          "sentence": "While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.",
+          "sentenceKo": "LLM 기반의 자율형 AI 에이전트가 코딩과 연구 워크플로우를 빠르게 혁신하고 있지만, 인간 유전학 분야에서 이들이 엔드투엔드(end-to-end) 과학적 발견을 수행할 수 있는지 검증할 엄밀한 테스트는 여전히 부족합니다."
+        }
+      ],
+      "links": {
+        "hf": "https://huggingface.co/papers/2612.34691",
+        "arxiv": "https://arxiv.org/abs/2612.34691",
+        "pdf": "https://arxiv.org/pdf/2612.34691",
+        "github": "https://github.com/ShuqiLu/LiveGeneBench"
+      },
+      "githubStars": 18,
+      "translatedBy": "gemini",
+      "collectedAt": "2026-12-24T05:35:32.988Z",
+      "citations": {
+        "count": 0,
+        "source": "OpenAlex"
+      }
+    },
     {
       "id": "2612.37602",
       "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
@@ -24,7 +192,7 @@
         "Yilun Zhao"
       ],
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "upvotes": 28,
+      "upvotes": 29,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -620,12 +788,12 @@
         "pdf": "https://arxiv.org/pdf/2612.35038",
         "github": "https://github.com/CSU-JPG/LabAtlas"
       },
-      "githubStars": 44,
+      "githubStars": 47,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-22T18:36:28.129Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -843,8 +1011,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-22T18:36:28.129Z",
       "citations": {
-        "count": 10,
-        "source": "Semantic Scholar"
+        "count": 9,
+        "source": "OpenAlex"
       }
     },
     {
@@ -1023,7 +1191,7 @@
       "collectedAt": "2026-12-20T16:37:41.104Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1263,7 +1431,7 @@
       "collectedAt": "2026-12-18T17:13:05.506Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1593,7 +1761,7 @@
       "collectedAt": "2026-12-17T05:20:00.169Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1771,7 +1939,7 @@
       "collectedAt": "2026-12-16T11:28:54.043Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -1967,7 +2135,7 @@
       "collectedAt": "2026-12-16T05:27:48.320Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2192,7 +2360,7 @@
       "collectedAt": "2026-12-15T09:17:03.393Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2373,12 +2541,12 @@
         "pdf": "https://arxiv.org/pdf/2612.18769",
         "github": "https://github.com/hypervolve-ai/rsi-compass"
       },
-      "githubStars": 36,
+      "githubStars": 38,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2564,8 +2732,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
-        "count": 1,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -2741,7 +2909,7 @@
       "collectedAt": "2026-12-10T02:04:43.514Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -2922,7 +3090,7 @@
       "collectedAt": "2026-12-09T10:39:24.898Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3135,7 +3303,7 @@
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3320,7 +3488,7 @@
       "collectedAt": "2026-12-05T06:58:39.511Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3501,7 +3669,7 @@
       "collectedAt": "2026-12-04T20:11:31.578Z",
       "citations": {
         "count": 2,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -3661,8 +3829,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -3847,7 +4015,7 @@
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -4021,8 +4189,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T09:55:49.383Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -4245,7 +4413,7 @@
       "collectedAt": "2026-12-01T15:18:43.698Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -4427,7 +4595,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -4603,7 +4771,7 @@
       "collectedAt": "2026-11-30T07:24:08.928Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -4796,8 +4964,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -4994,7 +5162,7 @@
       "collectedAt": "2026-11-27T07:41:50.638Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -5185,7 +5353,7 @@
       "collectedAt": "2026-11-26T20:46:42.366Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -5357,7 +5525,7 @@
       "collectedAt": "2026-11-20T19:29:13.158Z",
       "citations": {
         "count": 5,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -5567,8 +5735,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 6,
-        "source": "Semantic Scholar"
+        "count": 8,
+        "source": "OpenAlex"
       }
     },
     {
@@ -5744,8 +5912,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
-        "count": 1,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -5920,7 +6088,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -6129,7 +6297,7 @@
       "collectedAt": "2026-11-11T19:06:15.853Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -6381,7 +6549,7 @@
       "collectedAt": "2026-11-10T19:10:09.558Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -6625,7 +6793,7 @@
       "collectedAt": "2026-11-09T21:48:58.600Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -6804,8 +6972,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 1,
+        "source": "OpenAlex"
       }
     },
     {
@@ -7003,7 +7171,7 @@
       "collectedAt": "2026-11-05T19:19:31.559Z",
       "citations": {
         "count": 3,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -7190,7 +7358,7 @@
       "collectedAt": "2026-11-04T19:12:40.058Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -7389,7 +7557,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -7567,7 +7735,7 @@
       "collectedAt": "2026-11-04T05:41:19.738Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -7763,7 +7931,7 @@
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -7989,8 +8157,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 2,
-        "source": "Semantic Scholar"
+        "count": 4,
+        "source": "OpenAlex"
       }
     },
     {
@@ -8203,7 +8371,7 @@
       "collectedAt": "2026-11-02T05:23:15.084Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -8425,8 +8593,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T05:24:05.713Z",
       "citations": {
-        "count": 1,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -8628,8 +8796,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 0,
-        "source": "Semantic Scholar"
+        "count": 2,
+        "source": "OpenAlex"
       }
     },
     {
@@ -8827,7 +8995,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -9021,7 +9189,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -9239,8 +9407,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 2,
-        "source": "Semantic Scholar"
+        "count": 4,
+        "source": "OpenAlex"
       }
     },
     {
@@ -9415,7 +9583,7 @@
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
         "count": 2,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -9626,8 +9794,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 6,
-        "source": "Semantic Scholar"
+        "count": 16,
+        "source": "OpenAlex"
       }
     },
     {
@@ -9875,8 +10043,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 4,
-        "source": "Semantic Scholar"
+        "count": 7,
+        "source": "OpenAlex"
       }
     },
     {
@@ -10056,8 +10224,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 2,
-        "source": "Semantic Scholar"
+        "count": 3,
+        "source": "OpenAlex"
       }
     },
     {
@@ -10250,7 +10418,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 1,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -10432,7 +10600,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 2,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -10615,7 +10783,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -10796,7 +10964,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -10991,7 +11159,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -11172,7 +11340,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -11364,8 +11532,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 5,
-        "source": "Semantic Scholar"
+        "count": 6,
+        "source": "OpenAlex"
       }
     },
     {
@@ -11755,7 +11923,7 @@
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -11969,8 +12137,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 4,
-        "source": "Semantic Scholar"
+        "count": 8,
+        "source": "OpenAlex"
       }
     },
     {
@@ -12167,7 +12335,7 @@
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
         "count": 4,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       }
     },
     {
@@ -12372,8 +12540,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 10,
-        "source": "Semantic Scholar"
+        "count": 13,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
     },
@@ -12568,7 +12736,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 5,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-26T04:08:48.950Z"
     },
@@ -12761,7 +12929,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -13035,8 +13203,8 @@
       "githubStars": 609,
       "translatedBy": "gemini",
       "citations": {
-        "count": 6,
-        "source": "Semantic Scholar"
+        "count": 5,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -13215,7 +13383,7 @@
       "translatedBy": "gemini",
       "citations": {
         "count": 0,
-        "source": "Semantic Scholar"
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -13421,11 +13589,11 @@
         "pdf": "https://arxiv.org/pdf/2610.20442",
         "github": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
       },
-      "githubStars": 248,
+      "githubStars": 249,
       "translatedBy": "gemini",
       "citations": {
-        "count": 12,
-        "source": "Semantic Scholar"
+        "count": 17,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     },
@@ -13633,8 +13801,8 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 9,
-        "source": "Semantic Scholar"
+        "count": 17,
+        "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
     }
