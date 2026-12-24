@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:35:32.988Z",
+  "updatedAt": "2026-12-24T18:09:24.002Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -29,7 +29,7 @@
         "Zheng Liu"
       ],
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "upvotes": 26,
+      "upvotes": 29,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -171,7 +171,7 @@
         "pdf": "https://arxiv.org/pdf/2612.34691",
         "github": "https://github.com/ShuqiLu/LiveGeneBench"
       },
-      "githubStars": 18,
+      "githubStars": 23,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-24T05:35:32.988Z",
       "citations": {
@@ -192,7 +192,7 @@
         "Yilun Zhao"
       ],
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "upvotes": 29,
+      "upvotes": 28,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -383,8 +383,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-23T18:31:02.243Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "OpenAlex"
       }
     },
     {
@@ -413,7 +413,7 @@
         "Gui-Lu Long"
       ],
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 14,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -788,7 +788,7 @@
         "pdf": "https://arxiv.org/pdf/2612.35038",
         "github": "https://github.com/CSU-JPG/LabAtlas"
       },
-      "githubStars": 47,
+      "githubStars": 51,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-22T18:36:28.129Z",
       "citations": {
@@ -1426,7 +1426,7 @@
         "pdf": "https://arxiv.org/pdf/2612.09490",
         "github": "https://github.com/MasterAI-EAM/ai-scientists-last-exam"
       },
-      "githubStars": 5,
+      "githubStars": 6,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-18T17:13:05.506Z",
       "citations": {
@@ -1543,7 +1543,7 @@
         "Yuan \"Emily\" Xue"
       ],
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "upvotes": 55,
+      "upvotes": 54,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -1760,7 +1760,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-17T05:20:00.169Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "OpenAlex"
       }
     },
@@ -1964,7 +1964,7 @@
         "Linfeng Zhang"
       ],
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "upvotes": 40,
+      "upvotes": 39,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -2382,7 +2382,7 @@
         "Kai Chen"
       ],
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "upvotes": 19,
+      "upvotes": 18,
       "keywords": [
         "recursive self-improvement",
         "self-improvement",
@@ -2541,7 +2541,7 @@
         "pdf": "https://arxiv.org/pdf/2612.18769",
         "github": "https://github.com/hypervolve-ai/rsi-compass"
       },
-      "githubStars": 38,
+      "githubStars": 39,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
@@ -2732,7 +2732,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-10T13:55:18.821Z",
       "citations": {
-        "count": 2,
+        "count": 3,
         "source": "OpenAlex"
       }
     },
@@ -5735,7 +5735,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-16T05:45:36.462Z",
       "citations": {
-        "count": 8,
+        "count": 10,
         "source": "OpenAlex"
       }
     },
@@ -12334,7 +12334,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-27T14:45:38.679Z",
       "citations": {
-        "count": 4,
+        "count": 5,
         "source": "OpenAlex"
       }
     },
@@ -12540,7 +12540,7 @@
       "githubStars": null,
       "translatedBy": "gemini",
       "citations": {
-        "count": 13,
+        "count": 15,
         "source": "OpenAlex"
       },
       "collectedAt": "2026-10-27T04:28:31.378Z"
@@ -13409,7 +13409,7 @@
         "Xiangyu Yue"
       ],
       "publishedAt": "2026-10-14T00:00:00.000Z",
-      "upvotes": 33,
+      "upvotes": 32,
       "keywords": [
         "vision-language-action models",
         "world models",
@@ -13592,7 +13592,7 @@
       "githubStars": 249,
       "translatedBy": "gemini",
       "citations": {
-        "count": 17,
+        "count": 18,
         "source": "OpenAlex"
       },
       "collectedAt": "2026-10-24T21:17:00.121Z"
