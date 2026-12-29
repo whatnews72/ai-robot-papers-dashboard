@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:52:55.329Z",
+  "updatedAt": "2026-12-29T06:38:40.102Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -175,7 +175,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-24T05:35:32.988Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -192,7 +192,7 @@
         "Yilun Zhao"
       ],
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "upvotes": 30,
+      "upvotes": 31,
       "keywords": [],
       "categories": [
         "벤치마크·평가"
@@ -1543,7 +1543,7 @@
         "Yuan \"Emily\" Xue"
       ],
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "upvotes": 55,
+      "upvotes": 57,
       "keywords": [],
       "categories": [
         "AI 과학자",
@@ -2545,7 +2545,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-14T13:23:33.970Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -3829,7 +3829,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-02T20:58:42.578Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -10043,7 +10043,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 4,
+        "count": 5,
         "source": "Semantic Scholar"
       }
     },
