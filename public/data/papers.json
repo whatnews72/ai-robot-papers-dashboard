@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:29:19.272Z",
+  "updatedAt": "2026-12-30T05:43:08.646Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -19,7 +19,7 @@
         "Danial Chitnis"
       ],
       "publishedAt": "2026-12-27T00:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 4,
       "keywords": [],
       "categories": [
         "기타"
@@ -210,8 +210,8 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-29T19:29:19.272Z",
       "citations": {
-        "count": null,
-        "source": null
+        "count": 0,
+        "source": "Semantic Scholar"
       }
     },
     {
@@ -231,7 +231,7 @@
         "Sheng Li"
       ],
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "keywords": [
         "LLM judges",
         "agent policy",
@@ -1856,7 +1856,7 @@
         "pdf": "https://arxiv.org/pdf/2612.09490",
         "github": "https://github.com/MasterAI-EAM/ai-scientists-last-exam"
       },
-      "githubStars": 6,
+      "githubStars": 7,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-18T17:13:05.506Z",
       "citations": {
@@ -3732,7 +3732,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-12-05T19:44:24.284Z",
       "citations": {
-        "count": 1,
+        "count": 2,
         "source": "Semantic Scholar"
       }
     },
@@ -7402,7 +7402,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-06T18:44:38.766Z",
       "citations": {
-        "count": 0,
+        "count": 1,
         "source": "Semantic Scholar"
       }
     },
@@ -8587,7 +8587,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-02T21:14:49.554Z",
       "citations": {
-        "count": 3,
+        "count": 4,
         "source": "Semantic Scholar"
       }
     },
@@ -10224,7 +10224,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-11-01T03:54:13.141Z",
       "citations": {
-        "count": 6,
+        "count": 7,
         "source": "Semantic Scholar"
       }
     },
@@ -11962,7 +11962,7 @@
       "translatedBy": "gemini",
       "collectedAt": "2026-10-29T20:30:04.733Z",
       "citations": {
-        "count": 5,
+        "count": 6,
         "source": "Semantic Scholar"
       }
     },
