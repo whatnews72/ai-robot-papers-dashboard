@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:55:38.448Z",
+  "updatedAt": "2026-12-31T05:45:08.417Z",
   "queries": [
     "AI scientist autonomous research",
     "robot scientist",
@@ -1218,11 +1218,11 @@
         "pdf": "https://arxiv.org/pdf/2612.35038",
         "github": "https://github.com/CSU-JPG/LabAtlas"
       },
-      "githubStars": 55,
+      "githubStars": 56,
       "translatedBy": "gemini",
       "collectedAt": "2026-12-22T18:36:28.129Z",
       "citations": {
-        "count": 0,
+        "count": 2,
         "source": "Semantic Scholar"
       }
     },
